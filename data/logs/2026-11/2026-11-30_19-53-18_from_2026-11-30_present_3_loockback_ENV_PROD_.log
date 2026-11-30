@@ -1,0 +1,637 @@
+2026-11-30 19:53:18,401 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-11-30 19:53:18,413 [INFO] Loaded 1755 existing deals for dedup matching
+2026-11-30 19:53:18,413 [INFO] Searching from 2026-11-30 to present with 3 loockback days
+2026-11-30 19:53:18,475 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-11-30 19:53:19,534 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-11-30 19:53:20,595 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-11-30 19:53:21,980 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-11-30&hl=en&gl=US&ceid=US:en: 20 results
+2026-11-30 19:53:24,284 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-11-30&hl=en&gl=US&ceid=US:en: 8 results
+2026-11-30 19:53:26,529 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-11-30&hl=de&gl=DE&ceid=DE:de: 2 results
+2026-11-30 19:53:28,766 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-11-30&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-11-30 19:53:31,013 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-11-30&hl=fr&gl=FR&ceid=FR:fr: 7 results
+2026-11-30 19:53:33,273 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-11-30&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-11-30 19:53:35,534 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-11-30&hl=es&gl=ES&ceid=ES:es: 4 results
+2026-11-30 19:53:37,779 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-11-30&hl=es&gl=ES&ceid=ES:es: 7 results
+2026-11-30 19:53:40,046 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-11-30&hl=it&gl=IT&ceid=IT:it: 1 results
+2026-11-30 19:53:42,310 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-11-30&hl=it&gl=IT&ceid=IT:it: 3 results
+2026-11-30 19:53:44,584 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-11-30&hl=pl&gl=PL&ceid=PL:pl: 1 results
+2026-11-30 19:53:46,824 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-11-30&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-11-30 19:53:49,050 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-11-30&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-11-30 19:53:51,409 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-11-30&hl=pt&gl=PT&ceid=PT:pt: 4 results
+2026-11-30 19:53:53,737 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-11-30&hl=pt&gl=PT&ceid=PT:pt: 0 results
+2026-11-30 19:53:55,737 [INFO] Total raw articles collected: 57
+2026-11-30 19:53:56,010 [INFO] Extra RSS [energymonitor.ai]: 1 results
+2026-11-30 19:53:57,544 [INFO] Extra RSS [elperiodicodelaenergia.com]: 4 results
+2026-11-30 19:53:58,558 [INFO] Unique unseen articles: 50
+2026-11-30 19:53:58,558 [INFO] ------- Processing article n. 0: Nobian signs solar power purchase agreement with ENGIE to support renewable hydr -------
+2026-11-30 19:53:58,658 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1hRNFQtTmstN3FNN2NNcXhXdkhQTjZpLVhEU3RlMTJRbnR5ZjBuZnBKYmsxLVJlel9lbUxQelBkZGxwc1Y2WjRoVFN0QmdGdEVCUjA1bldhQXNnWnhMNzRMcXlUZTgwM2FQOFRMM3Z1dWlPMnMtRXlVdnkwUHJGck4yTUwtQzh5NDIwSVd6NWtCX2hhSzlfQnZILTc3M2pMbWpSb1FpQnlfWUxxX2ltQmJJQjBxUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:53:59,744 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:53:59,744 [INFO] Resolved Google News URL: https://www.chemengonline.com/nobian-signs-solar-power-purchase-agreement-with-engie-to-support-rene
+2026-11-30 19:53:59,745 [INFO] URL: https://www.chemengonline.com/nobian-signs-solar-power-purchase-agreement-with-engie-to-support-renewable-hydrogen/
+2026-11-30 19:53:59,845 [INFO] Text length: 2124 chars | source: full
+2026-11-30 19:53:59,845 [INFO] Text preview: Nobian Industrial Chemicals B.V. (Amersfoort, the Netherlands) and ENGIE S.A. (Courbevoie, France), a key global player in the energy transition, have signed an 11-year agreement under which Nobian wi...
+2026-11-30 19:53:59,845 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:54:00,746 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nobian signs solar power purchase agreement with ENGIE to su
+2026-11-30 19:54:00,746 [INFO] LLM extracted 1 deals | Nobian signs solar power purchase agreement with E
+2026-11-30 19:54:00,764 [INFO] UPDATE: Nobian Industrial Chemicals B.V. / ENGIE S.A. (Netherlands, 110 MW) — canonical ID: 2140
+2026-11-30 19:54:05,766 [INFO] ------- Processing article n. 1: Wind Energy in Romania: Vestas Follows Nordex with Major Order - www.renewable-e -------
+2026-11-30 19:54:05,817 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmRYRFl5RFZSV3N2cFh0T093RlpQRXNIV0pKN2Vib0c3NVNlSW5yTmtzNE0ybW05TkFUN25kQnJRZ0FQdm8zTjVoemVXcTNOVkp3T3BqZ3gxWGpRMXo2clRtYlh5NE9ZLUNYZGJRUnFhbHE5cEdsQUxEOWxnTmZTOVNKNmZPS004b2dnaTAyTHUwWGxOSVZKT2Z6VGdiQnRFbnQtTmdZaVdUa3pBcmZWdWVQTXZDc01hVFVmOXhweGhGWVA3bWc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:54:06,912 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:54:06,913 [INFO] Resolved Google News URL: https://www.renewable-energy-industry.com/news/world/article-7791-wind-energy-in-romania-vestas-foll
+2026-11-30 19:54:06,913 [INFO] URL: https://www.renewable-energy-industry.com/news/world/article-7791-wind-energy-in-romania-vestas-follows-nordex-with-major-order
+2026-11-30 19:54:07,525 [INFO] Text length: 3030 chars | source: full
+2026-11-30 19:54:07,525 [INFO] Text preview: Wind Energy in Romania: Vestas Follows Nordex with Major Order
+Aarhus – Danish wind turbine manufacturer Vestas has received another major order from Romania. Project developer Rezolv Energy has order...
+2026-11-30 19:54:07,525 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:54:16,245 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Wind Energy in Romania: Vestas Follows Nordex with Major Ord
+2026-11-30 19:54:16,246 [INFO] LLM extracted 1 deals | Wind Energy in Romania: Vestas Follows Nordex with
+2026-11-30 19:54:16,262 [INFO] UPDATE: Ahold Delhaize / Rezolv Energy (Romania, None MW) — canonical ID: 2062
+2026-11-30 19:54:21,263 [INFO] ------- Processing article n. 2: Mexico’s largest battery storage project reaches financial close, with co-locate -------
+2026-11-30 19:54:21,319 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1p4MnlzWnlXY0tEZHVwc19mbE9MaU1TYUIzanVjRy16azJFQXdnNElfYXNBQ0Y2U2R4ZktVWndiNHlFOWNkY0d4S3RCNTFRcGdEM19idWl0WGxkclN0SUJtN1k1di0yc1RmWGlsQ2RWLUI3enNkUjR2YnpXOTMwbHMxZkZRMkhBc2c1QmNMUzI0RVExX194Y0k2WGxaYXJsME9NZ1Q0ZEZ0R0J1U2ZnQ1Vxbkk2MDRrUUhHQzVhUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:54:22,410 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:54:22,411 [INFO] Resolved Google News URL: https://www.ess-news.com/2026/11/30/mexicos-largest-battery-storage-project-reaches-financial-close-
+2026-11-30 19:54:22,411 [INFO] URL: https://www.ess-news.com/2026/11/30/mexicos-largest-battery-storage-project-reaches-financial-close-with-co-located-solar/
+2026-11-30 19:54:22,870 [INFO] Text length: 3065 chars | source: full
+2026-11-30 19:54:22,870 [INFO] Text preview: Copenhagen Infrastructure Partners (CIP) has reached financial close on its La Alegría Solar project in Mexico, with construction now underway.
+Located in Campeche, southeast Mexico, the project will ...
+2026-11-30 19:54:22,870 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:54:31,123 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Mexico’s largest battery storage project reaches financial c
+2026-11-30 19:54:31,123 [INFO] LLM extracted 2 deals | Mexico’s largest battery storage project reaches f
+2026-11-30 19:54:31,125 [INFO] Not a European deal — skipping: CFE Calficados / Copenhagen Infrastructure Partners (CIP) (Mexico, 864 MW)
+2026-11-30 19:54:31,125 [INFO] Not a European deal — skipping: CFE Calficados / Copenhagen Infrastructure Partners (CIP) (Mexico, 420 MW)
+2026-11-30 19:54:31,125 [INFO] ------- Processing article n. 2: Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is the Worst Over for Nu -------
+2026-11-30 19:54:31,181 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi-wFBVV95cUxObTljcHBBVThhaUNDM1p3RTN4NEMwMzVsVUR5M1R0bDYxQ3R3WHdnT1JpWTNKeG1PN0RKVlhaYjZHZC1sU2l1U3hHQ1J2M212TWY1T1FuNkNxb2pEZUdVTUFSVmJRX3hGZGllaXRpQVFJUFVHUGZqYS1fOFk0M1V6a3Y4aHBQTlNER3BDNFRVUDN6LVRqeWhjU3lJcVR3TGF4eG5TUlc3enI0aWZuWk1RTEFlM2szaVo0TjhrZDU5Q2Vudl9kTjRYUERWT1hRNFpWcGFNTHVGYVp2QUJSaUotMTZheU5wOFZyRUZPS0JIeHdIVFpFV3lLNnJZbw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:54:32,256 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:54:32,257 [INFO] Resolved Google News URL: https://247wallst.com/investing/2026/11/30/oklo-and-nuscale-power-climb-6-energy-fuels-rises-5-is-th
+2026-11-30 19:54:32,257 [INFO] URL: https://247wallst.com/investing/2026/11/30/oklo-and-nuscale-power-climb-6-energy-fuels-rises-5-is-the-worst-over-for-nuclear-stocks-after-losses-of-up-to-74-this-year/
+2026-11-30 19:54:32,359 [INFO] Text length: 4993 chars | source: full
+2026-11-30 19:54:32,359 [INFO] Text preview: Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is the Worst Over for Nuclear Stocks After Losses of Up to 74% This Year?
+This post may contain links from our sponsors and affiliates, and Flyw...
+2026-11-30 19:54:32,359 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:54:45,702 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is t
+2026-11-30 19:54:45,703 [INFO] LLM extracted 1 deals | Oklo and NuScale Power Climb 6%, Energy Fuels Rise
+2026-11-30 19:54:45,704 [INFO] Non-electricity energy deal — skipping: Oklo and NuScale Power Climb 6%, Energy Fuels Rises 5%: Is t
+2026-11-30 19:54:45,704 [INFO] ------- Processing article n. 2: bp and Iberdrola start operation of green hydrogen plant at Castellón refinery - -------
+2026-11-30 19:54:45,757 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiygFBVV95cUxNdGhXUFItSlc4aExTdVlINjVWU3BpSXBhU0lUa3Z4UDI0a3RGOFNZaVZkT25QTVhRMXNuZTNCVmNpUjc1RUkzbjNGc1ZsclF3OWp2X2FrbE9XcnB1S2xMZmdHckxMVUtHUS1uNWtRbG5zd09aY2JOS1BIcnphZldTYkU3MEgtWDRuRExzTjNnQzBRQWtzY0Nxb1B5NElNUmxRZy01RVV0bkU1b1hxZzdnaHZ1WENOSFJYTUhyZmhGQzdMVi12Z2E3MkpR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:54:46,844 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:54:46,844 [INFO] Resolved Google News URL: https://www.hydrocarbonprocessing.com/news/2026/11/bp-and-iberdrola-start-operation-of-green-hydroge
+2026-11-30 19:54:46,844 [INFO] URL: https://www.hydrocarbonprocessing.com/news/2026/11/bp-and-iberdrola-start-operation-of-green-hydrogen-plant-at-castellon-refinery/
+2026-11-30 19:54:47,528 [INFO] Text length: 1980 chars | source: full
+2026-11-30 19:54:47,528 [INFO] Text preview: bp and Iberdrola start operation of green hydrogen plant at Castellón refinery
+bp and Iberdrola have started operations at their 25-MW green hydrogen plant at bp's Castellón refinery, which supplies f...
+2026-11-30 19:54:47,528 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:55:00,907 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: bp and Iberdrola start operation of green hydrogen plant at 
+2026-11-30 19:55:00,908 [INFO] LLM extracted 1 deals | bp and Iberdrola start operation of green hydrogen
+2026-11-30 19:55:00,924 [INFO] NEW: Iberdrola / bp (Spain, None MW)
+2026-11-30 19:55:05,926 [INFO] ------- Processing article n. 3: BP, Iberdrola Launch Spain’s Largest Operating Green Hydrogen Plant - ChemAnalys -------
+2026-11-30 19:55:05,981 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVo2djcycXdtczhaZF9sNlZLT2g0WmszWmVSUkN6RUI2NmVYTUFMNlZ6V0FqUEtZYmxEdWV1am1vMFRJRmE1cmQxbXNMQkdqYUJzRlVrcjk0dmtpSFIwRWxGenBjZTFXbzNIMlBBZFdPa0lZUW5JZmFoME9iZGhWOVlfVGtWS0NDQTU4Zml0bDlGQk9zdWg1NHUxa3Y1bnRobEdrTERvLUp2RmI2SXBMU3A1NTRzZ3NUUXc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:55:07,099 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:55:07,100 [INFO] Resolved Google News URL: https://www.chemanalyst.com/NewsAndDeals/NewsDetails/bp-iberdrola-launch-spains-largest-operating-gr
+2026-11-30 19:55:07,100 [INFO] URL: https://www.chemanalyst.com/NewsAndDeals/NewsDetails/bp-iberdrola-launch-spains-largest-operating-green-hydrogen-45673
+2026-11-30 19:55:07,268 [INFO] Text length: 4065 chars | source: full
+2026-11-30 19:55:07,268 [INFO] Text preview: Welcome To ChemAnalyst
+BP and Iberdrola have officially started operations at their 25 MW green hydrogen plant at BP’s Castellón refinery in Spain, marking a significant milestone in the country's ind...
+2026-11-30 19:55:07,268 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:55:15,932 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: BP, Iberdrola Launch Spain’s Largest Operating Green Hydroge
+2026-11-30 19:55:15,933 [INFO] LLM extracted 1 deals | BP, Iberdrola Launch Spain’s Largest Operating Gre
+2026-11-30 19:55:15,934 [INFO] UPDATE: BP / Iberdrola (Spain, None MW) — canonical ID: 58
+2026-11-30 19:55:20,936 [INFO] ------- Processing article n. 4: EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt - pv mag -------
+2026-11-30 19:55:20,997 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXFjeFhEX2dDT2JSaU5yRzl0ZnJFTmxlVzBkMG1EWUZCUkdORWtxX2lkazJfQ2pZZ2Z4OGk1SDlOYVpJTWRoRG1FMnNONXdmeHpkWnNsU05QcmJ5NXpzeTRwSnZlSnlNeGI5TVRZUnhaMnZGaTZqcmllRFVRa0lqejg4QnEwSmNMZUhoWkg1T25RbzBESTlucmc2dTg5b0M0dE56NWpJZUtUSWlZT2sw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:55:22,164 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:55:22,165 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project
+2026-11-30 19:55:22,165 [INFO] URL: https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt/
+2026-11-30 19:55:23,012 [INFO] Text length: 3779 chars | source: full
+2026-11-30 19:55:23,012 [INFO] Text preview: EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt
+The European Bank for Reconstruction and Development (EBRD) is considering financing a planned 1.95 GW solar project with 3.9 GW...
+2026-11-30 19:55:23,012 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:55:31,595 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery proje
+2026-11-30 19:55:31,596 [INFO] LLM extracted 2 deals | EBRD weighs funding for 1.95 GW solar, 3.9 GWh bat
+2026-11-30 19:55:31,597 [INFO] Not a European deal — skipping: Egyptian Electricity Transmission Company / Scatec (Egypt, 1950 MW)
+2026-11-30 19:55:31,597 [INFO] Not a European deal — skipping: None / Scatec (Egypt, 1100 MW)
+2026-11-30 19:55:31,597 [INFO] ------- Processing article n. 4: Nobian and ENGIE sign long-term solar deal to power renewable hydrogen productio -------
+2026-11-30 19:55:31,656 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiygFBVV95cUxNUWo1X3lnVzZXX3dkeEJTZUd3TjdrSU9ZOS1SUEVkRUNJWGhJVTVhbFRuVVVZdE1LZW9HNFdwNkZDUm80T2hNVEhzcG5tZ2ZDZFMyUHJZbmF5b29DMnU4NkdtM1BVSExiWHllU2M2eWlReXJJenZPZS1UcHNySnJWZHV6VC1ldU9JZEtLY1VUSUZLUl9rY2lzWi1oQmxNQjAwSG9PS1VCTW1ZbWlZRVVOeEp4N0g4N3hsSmlyRXM4NnFLUEppLXc0Rldn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:55:32,747 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:55:32,748 [INFO] Resolved Google News URL: https://hydrogen-central.com/nobian-and-engie-sign-long-term-solar-deal-to-power-renewable-hydrogen-
+2026-11-30 19:55:32,748 [INFO] URL: https://hydrogen-central.com/nobian-and-engie-sign-long-term-solar-deal-to-power-renewable-hydrogen-production-in-the-netherlands/
+2026-11-30 19:55:32,891 [INFO] Text length: 3040 chars | source: full
+2026-11-30 19:55:32,891 [INFO] Text preview: Nobian and ENGIE sign long-term solar deal to power renewable hydrogen production in the Netherlands
+Nobian to source solar power directly from a solar park near Stadskanaal (Groningen, the Netherland...
+2026-11-30 19:55:32,891 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:55:45,713 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nobian and ENGIE sign long-term solar deal to power renewabl
+2026-11-30 19:55:45,713 [INFO] LLM extracted 1 deals | Nobian and ENGIE sign long-term solar deal to powe
+2026-11-30 19:55:45,729 [INFO] UPDATE: Nobian / ENGIE (Netherlands, 110 MW) — canonical ID: 2140
+2026-11-30 19:55:50,731 [INFO] ------- Processing article n. 5: European Energy CEO wants power sales to play a bigger role - EnergyWatch -------
+2026-11-30 19:55:50,800 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiakFVX3lxTE5vQUt1MEo5NDljVFZ2Si1ac193S0Zac0IzUnRERTRvYUdBS2pDU1dBMXVuZThxRmFfQTlJdjhQdFU4aTdaSmtZaW9rQ3EtM1JLZzBqVjlZdTlfcVpvcm1CTDdjSkItSkV4RGc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:55:51,882 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:55:51,883 [INFO] Resolved Google News URL: https://energywatch.com/EnergyNews/sun/article19879182.ece
+2026-11-30 19:55:51,883 [INFO] URL: https://energywatch.com/EnergyNews/sun/article19879182.ece
+2026-11-30 19:55:52,639 [INFO] Text length: 229 chars | source: full
+2026-11-30 19:55:52,639 [INFO] Text preview: European Energy CEO wants power sales to play a bigger role
+Recurring revenue should make up a larger share of European Energy’s business, says CEO Knud Erik Andersen, who declines to comment on quest...
+2026-11-30 19:55:52,639 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:56:00,477 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: European Energy CEO wants power sales to play a bigger role 
+2026-11-30 19:56:00,478 [INFO] LLM extracted 1 deals | European Energy CEO wants power sales to play a bi
+2026-11-30 19:56:00,482 [INFO] Not a signed deal — skipping: European Energy CEO wants power sales to play a bigger role 
+2026-11-30 19:56:00,482 [INFO] ------- Processing article n. 5: ERG, D.Trading, seal 650-GWh wind PPA in Romania - Renewables Now -------
+2026-11-30 19:56:00,529 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3R3NG9wZm10d1JVSHJlZDNfRkN1bTB3OWlUTlJtMnZRbm9tZ3RZdkxQSktsQ3N2bUU4bU9VSGxSWEJ0bE1PMW9wMFhUUXZDUmdZdVFpOEhfOFlPcHprbENfRm1zM3FQQUttWUhmeTRhdnc1Q2dlSURLX3FYa3ktTW5MQ3lQTXBuQkJubC10NA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:56:01,619 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:56:01,619 [INFO] Resolved Google News URL: https://renewablesnow.com/news/erg-d-trading-seal-650-gwh-wind-ppa-in-romania-1305844/
+2026-11-30 19:56:01,620 [INFO] URL: https://renewablesnow.com/news/erg-d-trading-seal-650-gwh-wind-ppa-in-romania-1305844/
+2026-11-30 19:56:01,773 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/erg-d-trading-seal-650-gwh-wind-ppa-in-romania-13
+2026-11-30 19:56:01,773 [INFO] Text length: 143 chars | source: fallback
+2026-11-30 19:56:01,773 [INFO] Text preview: ERG, D.Trading, seal 650-GWh wind PPA in Romania - Renewables Now
+
+ERG, D.Trading, seal 650-GWh wind PPA in Romania &nbsp;&nbsp; Renewables Now...
+2026-11-30 19:56:01,773 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:56:16,294 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ERG, D.Trading, seal 650-GWh wind PPA in Romania - Renewable
+2026-11-30 19:56:16,294 [INFO] LLM extracted 1 deals | ERG, D.Trading, seal 650-GWh wind PPA in Romania -
+2026-11-30 19:56:16,310 [INFO] NEW: D.Trading / ERG (Romania, None MW)
+2026-11-30 19:56:21,312 [INFO] ------- Processing article n. 6: BP & Iberdrola Start a 25-MW Green Hydrogen Plant in Spain - Yahoo Finance UK -------
+2026-11-30 19:56:21,366 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE85VkNaaEdBOWNhSTJiamdqN0xVbUN4V1VGNFdyNjdaSkQ4UnNwbkszeTRwajktUGduVXVOYXJpdzMycEpNVGFQb2pQQXVMSUxRVFptc1JQbm1LcHVXMTJLMXM4dFhpQW8zbklLQUs4WnlxLTR1SkRSc2NvczVxQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:56:22,447 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:56:22,448 [INFO] Resolved Google News URL: https://uk.finance.yahoo.com/news/bp-iberdrola-start-25-mw-121900032.html
+2026-11-30 19:56:22,448 [INFO] URL: https://uk.finance.yahoo.com/news/bp-iberdrola-start-25-mw-121900032.html
+2026-11-30 19:56:22,685 [INFO] Text length: 2568 chars | source: full
+2026-11-30 19:56:22,686 [INFO] Text preview: BP plc BP has begun operating a green hydrogen facility at its Castellon refinery, advancing an investment that connects renewable electricity with its refining business. Developed through a 50/50 joi...
+2026-11-30 19:56:22,686 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:56:31,011 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: BP & Iberdrola Start a 25-MW Green Hydrogen Plant in Spain -
+2026-11-30 19:56:31,011 [INFO] LLM extracted 1 deals | BP & Iberdrola Start a 25-MW Green Hydrogen Plant 
+2026-11-30 19:56:31,013 [INFO] UPDATE: BP plc / Iberdrola (Spain, None MW) — canonical ID: 58
+2026-11-30 19:56:36,014 [INFO] ------- Processing article n. 7: ERG seals five-year Romanian wind PPA - reNEWS -------
+2026-11-30 19:56:36,071 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMif0FVX3lxTFBkZjhDc2tnRmhrRnhwMmV0NVE4VVRickx2SGlNUE12QnNoNnJLckxQSE05NzlWY1d4TVY3d2ZsZVJ6Rm5ZV2xzd0tfMHRIa3VrMXE4U3ZpNVRHaXNhUE9SQ2pvNW9zMVVtdXpxdEwyN19wM1pzQVBVT0V4a1FMZDA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:56:37,162 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:56:37,163 [INFO] Resolved Google News URL: https://www.renews.biz/onshore-wind/erg-seals-five-year-romanian-wind-ppa/
+2026-11-30 19:56:37,163 [INFO] URL: https://www.renews.biz/onshore-wind/erg-seals-five-year-romanian-wind-ppa/
+2026-11-30 19:56:37,415 [INFO] Text length: 1044 chars | source: full
+2026-11-30 19:56:37,415 [INFO] Text preview: ERG has signed a five-year power purchase agreement (PPA) with D.TRADING for electricity generated at its Corni Eolian wind farm in Romania.
+ERG said the baseload agreement, signed through its subsidi...
+2026-11-30 19:56:37,415 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:56:45,657 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ERG seals five-year Romanian wind PPA - reNEWS
+2026-11-30 19:56:45,658 [INFO] LLM extracted 1 deals | ERG seals five-year Romanian wind PPA - reNEWS
+2026-11-30 19:56:45,674 [INFO] NEW: D.TRADING / ERG (Romania, None MW)
+2026-11-30 19:56:50,676 [INFO] ------- Processing article n. 8: Deepbloo tracks 30 shore power tenders across Europe - Port Technology -------
+2026-11-30 19:56:50,727 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikwFBVV95cUxPRnc5V3JNcjQ5RXFvQjBscVkwLWpESDBaNEN6eTE0SmdydFRNUFc2cDQtc1FfQS10d3FHb3ltM0Z3bk1NMERzTEFEcjV3bFlhb3lYQU4yWC00X2VrU2M3cjNJMjg2cDNPXy03S3RJNS1WSi1MRjRxRWlNS0NvdC1Sblh0S0MzaElKNDYwTngtcWV6bUU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:56:51,829 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:56:51,830 [INFO] Resolved Google News URL: https://www.porttechnology.org/news/green-technology/shore-power-tenders-europe-deepbloo/
+2026-11-30 19:56:51,830 [INFO] URL: https://www.porttechnology.org/news/green-technology/shore-power-tenders-europe-deepbloo/
+2026-11-30 19:56:51,937 [INFO] Full text skipped (status 403): https://www.porttechnology.org/news/green-technology/shore-power-tenders-europe-
+2026-11-30 19:56:51,937 [INFO] Text length: 153 chars | source: fallback
+2026-11-30 19:56:51,938 [INFO] Text preview: Deepbloo tracks 30 shore power tenders across Europe - Port Technology
+
+Deepbloo tracks 30 shore power tenders across Europe &nbsp;&nbsp; Port Technology...
+2026-11-30 19:56:51,938 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:57:00,726 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Deepbloo tracks 30 shore power tenders across Europe - Port 
+2026-11-30 19:57:00,726 [INFO] LLM extracted 1 deals | Deepbloo tracks 30 shore power tenders across Euro
+2026-11-30 19:57:00,728 [INFO] Not a signed deal — skipping: Deepbloo tracks 30 shore power tenders across Europe - Port 
+2026-11-30 19:57:00,728 [INFO] ------- Processing article n. 8: BYD Signs Qatar Deal Listing Energy Storage Assembly, Manufacturing as Options - -------
+2026-11-30 19:57:00,788 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3ExeXd1VWJBY1hrdnRGMEZuZERvZHNyNEp4c0N5YUVIc0tZbVNPZ3VhOEZXbE9WREVyU1lNNEhyanY2YlZWakFJMGhpNFVxNi1KRGlkU2tMWU56cXJnZmNtREMxendUUkEyb3I1R05fOTRsU08xUEtNcElpVmtjQko0MmROZ3BrNlBSME51X2FZN2cyWEdubWFDRTZvR0Izdm9WUVAzM0hTQ21wWlNKRw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:57:01,893 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:57:01,894 [INFO] Resolved Google News URL: https://eletric-vehicles.com/byd/byd-signs-qatar-deal-listing-energy-storage-assembly-manufacturing-
+2026-11-30 19:57:01,894 [INFO] URL: https://eletric-vehicles.com/byd/byd-signs-qatar-deal-listing-energy-storage-assembly-manufacturing-as-options/
+2026-11-30 19:57:01,961 [INFO] Full text skipped (status 403): https://eletric-vehicles.com/byd/byd-signs-qatar-deal-listing-energy-storage-ass
+2026-11-30 19:57:01,961 [INFO] Text length: 209 chars | source: fallback
+2026-11-30 19:57:01,961 [INFO] Text preview: BYD Signs Qatar Deal Listing Energy Storage Assembly, Manufacturing as Options - Electric Vehicles
+
+BYD Signs Qatar Deal Listing Energy Storage Assembly, Manufacturing as Options &nbsp;&nbsp; Electric...
+2026-11-30 19:57:01,961 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:57:16,350 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: BYD Signs Qatar Deal Listing Energy Storage Assembly, Manufa
+2026-11-30 19:57:16,351 [INFO] LLM extracted 1 deals | BYD Signs Qatar Deal Listing Energy Storage Assemb
+2026-11-30 19:57:16,352 [INFO] Not a signed deal — skipping: BYD Signs Qatar Deal Listing Energy Storage Assembly, Manufa
+2026-11-30 19:57:16,352 [INFO] ------- Processing article n. 8: Earnings call transcript: ONE Nuclear Q3 2026 loss drives sharp stock drop - Inv -------
+2026-11-30 19:57:16,405 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHRSaHhfQkhOekJnWnEwbVV4dFpFcDhwZWF2N0MtUGV5aTNoVVF3aHNFaUdYdDN1bUxoY09mN0ZOeFRCV2hJOHd0ZmNTcHU2anZTbGs2YW00UGpuM0hLN1NhS3MxVVNXM2dUUzk2UjdDWm9EUWNZTDlNOXRjQzlYaFFyTGlrSlFyaktOOU9JUUFENUFCZlV0WDlIRzRqdDYxclFzd3ltZWZYd2VOa2FlMmt5Q1ZfUnFzWG53WG1QREpCcWUzUW9BWjBrZ1JxN3c?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:57:17,509 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:57:17,510 [INFO] Resolved Google News URL: https://uk.investing.com/news/stock-market-news/earnings-call-transcript-one-nuclear-q3-2026-loss-dr
+2026-11-30 19:57:17,510 [INFO] URL: https://uk.investing.com/news/stock-market-news/earnings-call-transcript-one-nuclear-q3-2026-loss-drives-sharp-stock-drop-93CH-5009031
+2026-11-30 19:57:17,539 [INFO] Full text skipped (status 403): https://uk.investing.com/news/stock-market-news/earnings-call-transcript-one-nuc
+2026-11-30 19:57:17,540 [INFO] Text length: 199 chars | source: fallback
+2026-11-30 19:57:17,540 [INFO] Text preview: Earnings call transcript: ONE Nuclear Q3 2026 loss drives sharp stock drop - Investing.com UK
+
+Earnings call transcript: ONE Nuclear Q3 2026 loss drives sharp stock drop &nbsp;&nbsp; Investing.com UK...
+2026-11-30 19:57:17,540 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:57:30,506 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Earnings call transcript: ONE Nuclear Q3 2026 loss drives sh
+2026-11-30 19:57:30,506 [INFO] LLM extracted 1 deals | Earnings call transcript: ONE Nuclear Q3 2026 loss
+2026-11-30 19:57:30,508 [INFO] Not a signed deal — skipping: Earnings call transcript: ONE Nuclear Q3 2026 loss drives sh
+2026-11-30 19:57:30,508 [INFO] ------- Processing article n. 8: Copenhagen Infrastructure Partners reaches financial close on La Alegría Solar,  -------
+2026-11-30 19:57:30,565 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNHF5VG5aS2l0Y2d4S3NfRlM5VUVIVnNYV2ctSGg3NjNRVF94NXJHa1RpRlV4Q2hsaTVuYXBzRUVfSE4zNzI3V1I1MjhHdG5zeC00U3ZsVkQ5X01nYkM2Z0Y1NUFSQXQ5UVRvby1ycjIyZmU3cmVnbzhDaFpWODVzNnJKRTBIVE1fSnVpbnNpekJpVE1CYWtCNUw0MEJYTnNXbUlSVDR6eG1rS3VKUldRNlhrMmtVX3FjY3hmWHRhSGNUMWZmR2wtQUp4SXBzLWltY0VrWjVUSzRTemVRRVZKam5GbFc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:57:31,669 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:57:31,669 [INFO] Resolved Google News URL: https://bebeez.eu/2026/11/30/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegri
+2026-11-30 19:57:31,670 [INFO] URL: https://bebeez.eu/2026/11/30/copenhagen-infrastructure-partners-reaches-financial-close-on-la-alegria-solar-mexicos-largest-solar-and-battery-cluster/
+2026-11-30 19:57:32,735 [INFO] Text length: 4658 chars | source: full
+2026-11-30 19:57:32,735 [INFO] Text preview: La Alegría Solar will combine 864 MWdc of solar generation with 313 MW/1,501 MWh of battery energy storage. Together, La Alegría Solar and La Esperanza Solar represent a total investment of approximat...
+2026-11-30 19:57:32,735 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:57:46,256 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Copenhagen Infrastructure Partners reaches financial close o
+2026-11-30 19:57:46,256 [INFO] LLM extracted 2 deals | Copenhagen Infrastructure Partners reaches financi
+2026-11-30 19:57:46,257 [INFO] Not a European deal — skipping: CFE Calificados / Copenhagen Infrastructure Partners (Mexico, 864 MW)
+2026-11-30 19:57:46,258 [INFO] Not a European deal — skipping: CFE Calificados / Copenhagen Infrastructure Partners (Mexico, None MW)
+2026-11-30 19:57:46,258 [INFO] ------- Processing article n. 8: Wood wins FEED contract for first-of-its-kind subsea hydrogen pipeline - ChemEng -------
+2026-11-30 19:57:46,323 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3A0dU5KRU5IMFpHYm1ySE5Pc2dUR0VVTkEzaXpud1pURW00RzY4ZHFPN1RMOHc4MVB3d3poTVE3bGJQbXc0b1BFbzd2N1RHNDZrV3IzVndSNGdDVER6X1RGRmxoR2hJRV90QVFzemM0dkVqQVNmb1FEcUluUVZ1M19USGNqZ1RyZmlKYVZWeXNUaURqdTRCYTJJSExNd2dISWJN?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:57:47,422 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:57:47,422 [INFO] Resolved Google News URL: https://www.chemengonline.com/wood-wins-feed-contract-for-first-of-its-kind-subsea-hydrogen-pipeline
+2026-11-30 19:57:47,422 [INFO] URL: https://www.chemengonline.com/wood-wins-feed-contract-for-first-of-its-kind-subsea-hydrogen-pipeline/
+2026-11-30 19:57:47,464 [INFO] Text length: 2128 chars | source: full
+2026-11-30 19:57:47,464 [INFO] Text preview: John Wood Group PLC (Wood; Aberdeen, U.K.) has been awarded a front-end engineering design (FEED) contract by the BarMar consortium, comprising Spanish and French transmission system operators (TSOs) ...
+2026-11-30 19:57:47,465 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:58:00,521 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Wood wins FEED contract for first-of-its-kind subsea hydroge
+2026-11-30 19:58:00,521 [INFO] LLM extracted 1 deals | Wood wins FEED contract for first-of-its-kind subs
+2026-11-30 19:58:00,522 [INFO] Not a signed deal — skipping: Wood wins FEED contract for first-of-its-kind subsea hydroge
+2026-11-30 19:58:00,523 [INFO] ------- Processing article n. 8: L’incertezza sui target europei per gli RFNBO sta frenando lo sviluppo dei proge -------
+2026-11-30 19:58:00,576 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2tCWmRUQXN1dG9CU3hiQjludndjYldMMWJ4bFpHVEE4ZjN1cXhHcldZc3M2ZkpWUGItY3pTRXJlTDJ0S2JlYTZfMDdOZXdTeVhHYWdJSno2OElxeThiY2c4SE53dWt0Z25pM3VGUXQ1MERLY0hpeHVCTlVZU1NVbmlVX0VZeTNGaGloRHJNYVFKUVBubWJUdDgzZUk0ZWVwVXZjTFdMT0lFZzNwakNTYnFmMmJVUllsSXNZdW1ObnlQZDJUMTQ0RG5uSGpVb25WLWpIRmpPWHBtd9IB0AFBVV95cUxQNl92LTZ3clRFMHd4bzJIRDAya05BUlp2RUF5Z0U1YUJuM1gtYXh1M0R0ZFBVSnRaRndpcW15SENvN0VVeUhTWWJQZHFmb0FjRWZqWWFfdWRzVS1MdWUxeHY1ek9kaDdJQUFxR1BZSDY1dng3Q2NiZzhYMjBVVmtEbWN6T2ZuVXRDWHBfS3Y0Nm0ya3RfdGFQWlYybWJqTDdVaEloUVEzN3M5TkxzT2Vka3N6aUdRamJHcnREMEhaSE1UNXpLaXJkOFdzNm81VVlw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:58:01,650 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:58:01,650 [INFO] Resolved Google News URL: https://www.hydronews.it/en/uncertainty-surrounding-the-european-targets-for-rfnbo-is-holding-back-t
+2026-11-30 19:58:01,650 [INFO] URL: https://www.hydronews.it/en/uncertainty-surrounding-the-european-targets-for-rfnbo-is-holding-back-the-development-of-green-hydrogen-projects/
+2026-11-30 19:58:02,404 [INFO] Text length: 1875 chars | source: full
+2026-11-30 19:58:02,404 [INFO] Text preview: Uncertainty surrounding the European targets for RFNBO is holding back the development of green hydrogen projects
+30 November 2026
+Uncertainty surrounding the European targets for the roll-out of rene...
+2026-11-30 19:58:02,404 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:58:15,513 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L’incertezza sui target europei per gli RFNBO sta frenando l
+2026-11-30 19:58:15,513 [INFO] LLM extracted 1 deals | L’incertezza sui target europei per gli RFNBO sta 
+2026-11-30 19:58:15,515 [INFO] Not a signed deal — skipping: L’incertezza sui target europei per gli RFNBO sta frenando l
+2026-11-30 19:58:15,515 [INFO] ------- Processing article n. 8: MENA Weekly Round-Up: Almarai Signs PPA for 48 MW Solar, 200 MWh Storage - Merco -------
+2026-11-30 19:58:15,577 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzVzcGhMS0dyS1pEdVA1amx3T1FVSHRCbUlZLURSdGdXZGtMQjg5UHZjdklVNG1HdVU2aF9aMTd4bzhSWGFsQzZXbEZtdTUzOXJFTE04QldnaE9Gb2dmd0h2TWdLOWd4THRDMkVOOFpNQ3ZNcEJvZ0pBUFpncENKWVFCVmY3OGVPZ0JWeWViVlRNQy01MThWVE9GYTlQRm8?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:58:16,685 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:58:16,686 [INFO] Resolved Google News URL: https://www.mercomindia.com/mena-weekly-round-up-almarai-signs-ppa-for-48-mw-solar-200-mwh-storage
+2026-11-30 19:58:16,686 [INFO] URL: https://www.mercomindia.com/mena-weekly-round-up-almarai-signs-ppa-for-48-mw-solar-200-mwh-storage
+2026-11-30 19:58:17,505 [INFO] Text length: 2249 chars | source: full
+2026-11-30 19:58:17,505 [INFO] Text preview: MENA Weekly Round-Up: Almarai Signs PPA for 48 MW Solar, 200 MWh Storage
+Here are some noteworthy cleantech news and announcements from around the Middle East and North Africa region this week
+Follow ...
+2026-11-30 19:58:17,505 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:58:31,580 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: MENA Weekly Round-Up: Almarai Signs PPA for 48 MW Solar, 200
+2026-11-30 19:58:31,581 [INFO] LLM extracted 1 deals | MENA Weekly Round-Up: Almarai Signs PPA for 48 MW 
+2026-11-30 19:58:31,586 [INFO] Not a European deal — skipping: Almarui Company / X-Noor (Saudi Arabia, 48 MW)
+2026-11-30 19:58:31,586 [INFO] ------- Processing article n. 8: Ploiești becomes Romania’s first beneficiary of the European loan facility for a -------
+2026-11-30 19:58:31,666 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV3o3cXl4RHA5a0RLb1ZRMlI0Vi02cWNNN2lrZkV2SXZrRkVZY1loSUdWYXRwVEZpVW9CRGVZemV1RmRORXBZUTlHQmFlQjFySTVNT09nMUpySDhodjBWNmJSVzRENlYxWUFmYXloSC1RdUljY1liTm1RSzFVUjVkS016OGtWbjNIc1VDbEdib1Z6eE1iSndLbHNELWI0RXVnQ2pBczBvbVQtM1NaWGJQMTdDUTZPMTRNS1dMdmVHZHBrbE0xWXRGRHgxajVNc2NFWTJJWjhwMGRDZjJJcFdwazFSUjI5WjBfNHAzb1g4ZlY4Tl9YU1pKanNhMnBQQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:58:32,734 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:58:32,734 [INFO] Resolved Google News URL: https://informat.ro/en/eu/ploiesti-becomes-romanias-first-beneficiary-of-the-european-loan-facility-
+2026-11-30 19:58:32,735 [INFO] URL: https://informat.ro/en/eu/ploiesti-becomes-romanias-first-beneficiary-of-the-european-loan-facility-for-a-just-transition-with-a-eur50-million-investment-in-trams-150626
+2026-11-30 19:58:33,091 [INFO] Text length: 892 chars | source: full
+2026-11-30 19:58:33,091 [INFO] Text preview: In November, the European Investment Bank Group approved a €14 billion financing package for energy, companies’ competitiveness and public infrastructure, including an urban development component in R...
+2026-11-30 19:58:33,091 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:58:45,441 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ploiești becomes Romania’s first beneficiary of the European
+2026-11-30 19:58:45,442 [INFO] LLM extracted 1 deals | Ploiești becomes Romania’s first beneficiary of th
+2026-11-30 19:58:45,443 [INFO] Not a signed deal — skipping: Ploiești becomes Romania’s first beneficiary of the European
+2026-11-30 19:58:45,443 [INFO] ------- Processing article n. 8: EIB and UniCredit pledge investments to support wind energy in Europe - Energy G -------
+2026-11-30 19:58:45,504 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxQVlFyQVBTaXctQkcwc2o2MFFINDJxVUp1cmt6NzAwNzBQcS1GMmlXQUxQdF8zQkxRWE45blJ1cndHVkpuM08yYWtaVVJqbXVhemtNMlRFX2l5SUs0UUJOeEZ6OGdZU1RaQWU4V2pXQ0gzU0FpaVlPTzVoMTZjb0pMVjNfaURMWFkzYUJCcjVMRE1vTXFYYUp1SnVFMWRrbk51bG4xQVRtbU9weUpSUDVGa0hfRQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:58:46,584 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:58:46,584 [INFO] Resolved Google News URL: https://www.energyglobal.com/wind/30112026/eib-and-unicredit-pledge-investments-to-support-wind-ener
+2026-11-30 19:58:46,584 [INFO] URL: https://www.energyglobal.com/wind/30112026/eib-and-unicredit-pledge-investments-to-support-wind-energy-in-europe/
+2026-11-30 19:58:47,016 [INFO] Text length: 4109 chars | source: full
+2026-11-30 19:58:47,016 [INFO] Text preview: The European Investment Bank (EIB) and UniCredit have signed an agreement, supported by InvestEU, aimed at mobilising up to €1.6 billion of investment to support Europe's wind energy industry. The ini...
+2026-11-30 19:58:47,016 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:59:00,592 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EIB and UniCredit pledge investments to support wind energy 
+2026-11-30 19:59:00,593 [INFO] LLM extracted 1 deals | EIB and UniCredit pledge investments to support wi
+2026-11-30 19:59:00,594 [INFO] Not a signed deal — skipping: EIB and UniCredit pledge investments to support wind energy 
+2026-11-30 19:59:00,594 [INFO] ------- Processing article n. 8: Nobian, ENGIE Ink 11-Year Solar PPA for Renewable Hydrogen - News and Statistics -------
+2026-11-30 19:59:00,653 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWxNd2paWVpqcHNWeGdrZHBuNXVhNVdtY3N4MUNGMU4tOGE4ZWRLSDIzaWNTejlEOEtGbzZZSUI1X3ZoUmJmajBaeUxHT0w4S0FZT1BCUG85MThGR25nR3ZNY0NHTFJGZ0I3SVp1cFJmRmlORUxQd1RJd2E4MjRrTXA3b08xVFhSWTcyM0pQa2ZIeEFFMGtFdUdiSUYwRUlYSzVHNnZmeERYVWdPc2FSYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:59:01,762 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:59:01,762 [INFO] Resolved Google News URL: https://www.indexbox.io/blog/nobian-and-engie-sign-11-year-solar-ppa-for-renewable-hydrogen-in-the-n
+2026-11-30 19:59:01,763 [INFO] URL: https://www.indexbox.io/blog/nobian-and-engie-sign-11-year-solar-ppa-for-renewable-hydrogen-in-the-netherlands/
+2026-11-30 19:59:02,280 [INFO] Text length: 5965 chars | source: full
+2026-11-30 19:59:02,280 [INFO] Text preview: Nobian and ENGIE Sign 11-Year Solar PPA for Renewable Hydrogen in the Netherlands
+Nobian has entered an 11-year corporate power purchase agreement with ENGIE to source renewable electricity directly f...
+2026-11-30 19:59:02,280 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:59:16,102 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nobian, ENGIE Ink 11-Year Solar PPA for Renewable Hydrogen -
+2026-11-30 19:59:16,102 [INFO] LLM extracted 1 deals | Nobian, ENGIE Ink 11-Year Solar PPA for Renewable 
+2026-11-30 19:59:16,118 [INFO] UPDATE: Nobian / ENGIE (Netherlands, 110 MW) — canonical ID: 2140
+2026-11-30 19:59:21,120 [INFO] ------- Processing article n. 9: Siemens Energy und Saudi Energy unterzeichnen 1,4-Mrd.-Euro-Transformatorvertrag -------
+2026-11-30 19:59:21,193 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUxjX2g2SG9ITGl3THM0dzMyTjNnb3hsS3R2Rm1vTUZ2dWdNWnVlYWdvQndOR0c0Z0k2RWZRT1FOMjhJNFNwSUFtTTFrMEpEQlMzS1VxZjJaUUpDNTcxdFl3SXlDQzZCTEh6aWU4emswcjRwWU56VWFaanpSOGh5enF5VkVXWUxDMDgxV2ItSndjdlA5RkNXT1R6dWNoWnRkRGRQMnhJS3E?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:59:22,300 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:59:22,301 [INFO] Resolved Google News URL: https://www.indexbox.io/de/blog/siemens-energy-signs-eur14-billion-framework-agreement-with-saudi-en
+2026-11-30 19:59:22,301 [INFO] URL: https://www.indexbox.io/de/blog/siemens-energy-signs-eur14-billion-framework-agreement-with-saudi-energy/
+2026-11-30 19:59:22,913 [INFO] Text length: 2822 chars | source: full
+2026-11-30 19:59:22,913 [INFO] Text preview: Siemens Energy unterzeichnet 1,4-Milliarden-Euro-Rahmenvereinbarung mit Saudi Energy
+Siemens Energy hat nach Angaben des TradeArabia News Service eine siebenjährige Rahmenvereinbarung im Wert von 1,4 ...
+2026-11-30 19:59:22,913 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:59:30,545 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Siemens Energy und Saudi Energy unterzeichnen 1,4-Mrd.-Euro-
+2026-11-30 19:59:30,546 [INFO] LLM extracted 1 deals | Siemens Energy und Saudi Energy unterzeichnen 1,4-
+2026-11-30 19:59:30,547 [INFO] Not a signed deal — skipping: Siemens Energy und Saudi Energy unterzeichnen 1,4-Mrd.-Euro-
+2026-11-30 19:59:30,547 [INFO] ------- Processing article n. 9: Quaise plant Mikrowellenbohrungen für Geothermiekraft im Rahmen eines Google-Dea -------
+2026-11-30 19:59:30,603 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0dSVkhjR2RHbnR3MGVpMF9Sb3F1Q1c3LWJDM0lDQmlYbTA1OUJ0OG9HbFVoU2J2R0NKb0pwT1l0S043eHZ4OTdUdWpkQ00zVjlmRl94RmgtM0YwRy1IaEpmYW5YX19DWUdsSmt4bkZMWGVyOHBfdE1vM09JaHlDZ0NtX3hNNFlDV3hfN2xqSkxtSDJhQ3BnYlRoMXVQaVlLVlhxNXJKNnpFVEtSZ0djTDFjWUI?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:59:31,699 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:59:31,700 [INFO] Resolved Google News URL: https://news.lavx.hu/de/article/quaise-plant-mikrowellenbohrungen-fur-geothermiekraft-im-rahmen-eine
+2026-11-30 19:59:31,700 [INFO] URL: https://news.lavx.hu/de/article/quaise-plant-mikrowellenbohrungen-fur-geothermiekraft-im-rahmen-eines-google-deals
+2026-11-30 19:59:32,562 [INFO] Text length: 5009 chars | source: full
+2026-11-30 19:59:32,562 [INFO] Text preview: Quaise Energy hat einen Vertrag über 50 MW mit Google für Geothermiestrom aus einer Tiefbohrung in Oregon unterzeichnet. Das Projekt bietet eine erdgebundene Alternative zu Elon Musks Plan für Rechenz...
+2026-11-30 19:59:32,563 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 19:59:45,714 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Quaise plant Mikrowellenbohrungen für Geothermiekraft im Rah
+2026-11-30 19:59:45,714 [INFO] LLM extracted 1 deals | Quaise plant Mikrowellenbohrungen für Geothermiekr
+2026-11-30 19:59:45,716 [INFO] Not a European deal — skipping: Google / Quaise Energy (United States, 50 MW)
+2026-11-30 19:59:45,716 [INFO] ------- Processing article n. 9: ERG vend plus de 650 GWh d'éolien roumain à D.TRADING sur cinq ans - energynews. -------
+2026-11-30 19:59:45,772 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikAFBVV95cUxPaEROaTBEeDUtREd0UzNSX29VY1JtUVoycTZ6aDA4QkVSaFU5ZWlVWnVreG5hY2F0YVZqU0c4amV5Tmp0M2FjdlkyOEpzbUVoblVCQmZ1ampVZ2tGUjJlMXFfTWVpejRESTVBZ2gxWldMaTUwVzhFM0doOVg2T2hLTWc2RnVZbUdCbmdLS3RCck0?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 19:59:46,876 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 19:59:46,877 [INFO] Resolved Google News URL: https://energynews.pro/erg-vend-plus-de-650-gwh-deolien-roumain-a-dtrading-sur-cinq-ans
+2026-11-30 19:59:46,877 [INFO] URL: https://energynews.pro/erg-vend-plus-de-650-gwh-deolien-roumain-a-dtrading-sur-cinq-ans
+2026-11-30 19:59:47,397 [INFO] Text length: 54 chars | source: full
+2026-11-30 19:59:47,397 [INFO] Text preview: Your browser is being verified
+Consulting the crowd......
+2026-11-30 19:59:47,397 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:00:01,808 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ERG vend plus de 650 GWh d'éolien roumain à D.TRADING sur ci
+2026-11-30 20:00:01,808 [INFO] LLM extracted 1 deals | ERG vend plus de 650 GWh d'éolien roumain à D.TRAD
+2026-11-30 20:00:01,809 [INFO] Not a signed deal — skipping: ERG vend plus de 650 GWh d'éolien roumain à D.TRADING sur ci
+2026-11-30 20:00:01,810 [INFO] ------- Processing article n. 9: Le MIB consolide autour de 49 300 points ; Prysmian signe la meilleure performan -------
+2026-11-30 20:00:01,880 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdjBhY3BZNkpIcFpKSjdtWE12VXRua1pUMU5CZHprcnRodWtaN1JMT1d1UWM2ZzZfTWJaaUxkNmhGVzZHY1l0aVkteEVNdUZ1MmFRVmdmUTBOakVBZzBUYUU5OWNrdWwxZGg2NGJWQTBWcDZBemVWejRSQXlwaDRDVU8xSVBVaXA1OVNDMFA3LVh2ZzQ4YkRoUTE1REl5X0RPZkQwWjZKT0FCanNuWU5fXzNoOXloTUJDamdHbFpOSUlVTTZtak94cEk4LXZCMWVpRngtWWpZYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:00:03,041 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:00:03,042 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/le-mib-consolide-autour-de-49-300-points-prysmian-signe-l
+2026-11-30 20:00:03,042 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/le-mib-consolide-autour-de-49-300-points-prysmian-signe-la-meilleure-performance-ce7851dedc8bf725
+2026-11-30 20:00:03,252 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/le-mib-consolide-autour-de-49-300-poi
+2026-11-30 20:00:03,252 [INFO] Text length: 217 chars | source: fallback
+2026-11-30 20:00:03,252 [INFO] Text preview: Le MIB consolide autour de 49 300 points ; Prysmian signe la meilleure performance - Zonebourse Suisse
+
+Le MIB consolide autour de 49 300 points ; Prysmian signe la meilleure performance &nbsp;&nbsp; ...
+2026-11-30 20:00:03,252 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:00:15,762 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Le MIB consolide autour de 49 300 points ; Prysmian signe la
+2026-11-30 20:00:15,763 [INFO] LLM extracted 1 deals | Le MIB consolide autour de 49 300 points ; Prysmia
+2026-11-30 20:00:15,765 [INFO] Not a signed deal — skipping: Le MIB consolide autour de 49 300 points ; Prysmian signe la
+2026-11-30 20:00:15,765 [INFO] ------- Processing article n. 9: Salaise-sur-Sanne : nouveau pas décisif pour la future usine d'e-méthanol à 700  -------
+2026-11-30 20:00:15,823 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLVptakhQblVWRzZTVFU1Q2EzZ3FWTkowa01mVzBzRlFERUNHZkROdkZwMm1NdVVvSXF5aHoydUJrS1dIdDJWUTVMcWpjM19POWFaVWF6R091dGxJd0lqdmtNTjdyLWptcE8ya3lQT0ZYT2hQTi1sMFlTM3RJT2tZTy0xdWZNV3JqTW5uOHJLMW9Da3pZWFFhV1lJNUU1VmJ6dE45a1ZoWERUV0hRY1BRNW52dkRlaDZ2TUFtbGRWMGNEd1BWWlBRdDRraVhpUTZ3a2h0SW9kMVhxUnViam8yc0JSb1BxU1Q2WWRvM1dQelQ2bnllQmplZDZzVVFOZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:00:16,929 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:00:16,930 [INFO] Resolved Google News URL: https://www.ici.fr/auvergne-rhone-alpes/isere-38/salaise-sur-sanne/salaise-sur-sanne-nouveau-pas-dec
+2026-11-30 20:00:16,930 [INFO] URL: https://www.ici.fr/auvergne-rhone-alpes/isere-38/salaise-sur-sanne/salaise-sur-sanne-nouveau-pas-decisif-pour-la-future-usine-d-e-methanol-a-700-millions-d-euros-1151890
+2026-11-30 20:00:17,213 [INFO] Text length: 4186 chars | source: full
+2026-11-30 20:00:17,213 [INFO] Text preview: Publié le
+Elyse Energy, qui porte le projet d'usine d'e-méthanol sur la plateforme des Roches Roussillon, vient de signer, en marge du sommet Choose France, un méga contrat d'allocation d'électricité ...
+2026-11-30 20:00:17,213 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:00:31,337 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Salaise-sur-Sanne : nouveau pas décisif pour la future usine
+2026-11-30 20:00:31,338 [INFO] LLM extracted 1 deals | Salaise-sur-Sanne : nouveau pas décisif pour la fu
+2026-11-30 20:00:31,339 [INFO] Non-electricity energy deal — skipping: Salaise-sur-Sanne : nouveau pas décisif pour la future usine
+2026-11-30 20:00:31,339 [INFO] ------- Processing article n. 9: Maroc–Norvège : le détail de l’accord carbone signé à la COP31 - Telquel.ma -------
+2026-11-30 20:00:31,397 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxNclBuaFRFUVBiQi04LVpKZVVGZ2VYY1JpYUstXzJWNUl1NUcwOGZPYnoxTUZuZG5HU2NRQk95OTFMWVJWNFA5emNaZ2hMdHJzc2tDR0pkSG1YWXEtQjI5bjFHZFV0bkRIRUl2XzNqWVlINkZkWGRqZE10MzJUX1ZaNU1LcEtVQ0E0SjlQbWROcXZ1UUJVWUNIRTZBaXlodw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:00:32,490 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:00:32,491 [INFO] Resolved Google News URL: https://telquel.ma/2026/11/30/maroc-norvege-le-detail-de-laccord-carbone-signe-a-la-cop31_2020530
+2026-11-30 20:00:32,491 [INFO] URL: https://telquel.ma/2026/11/30/maroc-norvege-le-detail-de-laccord-carbone-signe-a-la-cop31_2020530
+2026-11-30 20:00:33,547 [INFO] Text length: 370 chars | source: full
+2026-11-30 20:00:33,547 [INFO] Text preview: La Norvège va payer pour le CO₂ que les centrales solaires et éoliennes marocaines éviteront, afin d'atteindre ses propres objectifs climatiques. Signé en marge de la COP31, l'accord porte sur près de...
+2026-11-30 20:00:33,547 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:00:45,742 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Maroc–Norvège : le détail de l’accord carbone signé à la COP
+2026-11-30 20:00:45,743 [INFO] LLM extracted 1 deals | Maroc–Norvège : le détail de l’accord carbone sign
+2026-11-30 20:00:45,744 [INFO] Not a signed deal — skipping: Maroc–Norvège : le détail de l’accord carbone signé à la COP
+2026-11-30 20:00:45,744 [INFO] ------- Processing article n. 9: CS Energy cède le parc éolien de Lotus Creek à Tilt Renewables - energynews.pro -------
+2026-11-30 20:00:45,792 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkFlS3RHVHFWSnNNNDh4YWl1d0F6bFZvRjU2VVFOcjQ3TjRVc2ozaG5aalpHc0tpdm12dTVBc0xJNTlmMDFtTzdsZDA3cFZndXJneU5ndG54Zm42NGp6UjZaY2ozZGluVUFKMnpXMGJvVlZLN0xoZDM3QlhlenBzeVdMSVItRGxvODhWWEFn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:00:47,011 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:00:47,012 [INFO] Resolved Google News URL: https://energynews.pro/cs-energy-cede-le-parc-eolien-de-lotus-creek-a-tilt-renewables
+2026-11-30 20:00:47,012 [INFO] URL: https://energynews.pro/cs-energy-cede-le-parc-eolien-de-lotus-creek-a-tilt-renewables
+2026-11-30 20:00:47,485 [INFO] Text length: 54 chars | source: full
+2026-11-30 20:00:47,485 [INFO] Text preview: Your browser is being verified
+Consulting the crowd......
+2026-11-30 20:00:47,485 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:01:00,566 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: CS Energy cède le parc éolien de Lotus Creek à Tilt Renewabl
+2026-11-30 20:01:00,566 [INFO] LLM extracted 1 deals | CS Energy cède le parc éolien de Lotus Creek à Til
+2026-11-30 20:01:00,568 [INFO] Not a signed deal — skipping: CS Energy cède le parc éolien de Lotus Creek à Tilt Renewabl
+2026-11-30 20:01:00,568 [INFO] ------- Processing article n. 9: Le MIB à 49 300 points, Prysmian au plus haut - Zonebourse Suisse -------
+2026-11-30 20:01:00,654 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnotcmdYQzh2UmlyaDhRX2RyZ1J6bFRqYmVKX054TDJzb3NqRlk0bGl1TGU0VXlJMXFBSk9jR2hkTmJkTVB6OUlOTjQ0RnhUMHpZd0Q5SXVmSjRrU0FFeHktMkNjZmpudDhZcmU0V3JCdEtfMHJ2VzNxNlBZa1hxa1dnWjVBbnJhajB0dGxlZ1NDeGpFTUR4bHluX2NwZWJoaENtdS1HRQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:01:01,809 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:01:01,810 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/le-mib-a-49-300-points-prysmian-au-plus-haut-ce7851dedc8d
+2026-11-30 20:01:01,810 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/le-mib-a-49-300-points-prysmian-au-plus-haut-ce7851dedc8df524
+2026-11-30 20:01:01,989 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/le-mib-a-49-300-points-prysmian-au-pl
+2026-11-30 20:01:01,989 [INFO] Text length: 143 chars | source: fallback
+2026-11-30 20:01:01,989 [INFO] Text preview: Le MIB à 49 300 points, Prysmian au plus haut - Zonebourse Suisse
+
+Le MIB à 49 300 points, Prysmian au plus haut &nbsp;&nbsp; Zonebourse Suisse...
+2026-11-30 20:01:01,990 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:01:15,926 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Le MIB à 49 300 points, Prysmian au plus haut - Zonebourse S
+2026-11-30 20:01:15,926 [INFO] LLM extracted 1 deals | Le MIB à 49 300 points, Prysmian au plus haut - Zo
+2026-11-30 20:01:15,928 [INFO] Not a signed deal — skipping: Le MIB à 49 300 points, Prysmian au plus haut - Zonebourse S
+2026-11-30 20:01:15,928 [INFO] ------- Processing article n. 9: Ploiești devient le premier bénéficiaire roumain du mécanisme européen de prêt p -------
+2026-11-30 20:01:15,982 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwJBVV95cUxOU3k0M0pIbnNENENZMDRKVjhMajYtVzdrYTBDM29fb2hfRUVBb0FxUHhiSlpYZ2RYYV9XeVBwTDc0ZHVvNkJvX2xSeWpWcThHSkM2aEZoeTVueTRhZ0xYVzVHQTBQS1M4ZEZuSG4yUUkyTWRhcE1OakE1dlloN0c0NHJab0hieXNjd1lJaEl4eFZUbjBqZm9JNmQ1ZDNJQ0t3NmJoUmttTDU5bTJpRWlkNE9PU1Z4UzlYaTRybWpNMGp5ek5JQnVqWEs4VjVXSnpyLW50TnpSazlaT19ULXRHUVpZZ0NORTNENHVtdXlRQ3VGX2lqa1lDWVRvbjNzcW8xZnk0Yk1NT3E2TE5MYmlXWnJXTEdFTW1OMzdsQ2Q0RnYyMzZHTkFR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:01:17,087 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:01:17,088 [INFO] Resolved Google News URL: https://informat.ro/fr/ue/ploiesti-devient-le-premier-beneficiaire-roumain-du-mecanisme-europeen-de-
+2026-11-30 20:01:17,088 [INFO] URL: https://informat.ro/fr/ue/ploiesti-devient-le-premier-beneficiaire-roumain-du-mecanisme-europeen-de-pret-pour-une-transition-juste-avec-un-investissement-de-50-millions-deuros-dans-des-tramways-150626
+2026-11-30 20:01:18,362 [INFO] Text length: 1070 chars | source: full
+2026-11-30 20:01:18,362 [INFO] Text preview: En novembre, le Groupe de la Banque européenne d’investissement a approuvé un ensemble de financements de 14 milliards d’euros pour l’énergie, la compétitivité des entreprises et les infrastructures p...
+2026-11-30 20:01:18,362 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:01:30,964 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ploiești devient le premier bénéficiaire roumain du mécanism
+2026-11-30 20:01:30,964 [INFO] LLM extracted 1 deals | Ploiești devient le premier bénéficiaire roumain d
+2026-11-30 20:01:30,966 [INFO] Not a signed deal — skipping: Ploiești devient le premier bénéficiaire roumain du mécanism
+2026-11-30 20:01:30,966 [INFO] ------- Processing article n. 9: FMV firma un nuevo acuerdo con ICEYE - Nordic Defence Sector -------
+2026-11-30 20:01:31,038 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1FHQmNoZElIM2xZOEpiM1dhdFdpM0JZTlFUVVAtNzd4MDlHNm1ldHJqR0tZeEVFaUtaNkJQZ2FEUFBsV1UtdnJSLWd6UEg3Zzgyd1V6UV9nMVI5RHpRVVZUZ2gyU0Jjc2ZzRVZVb3EyWnZDMUZBTEwwRTNrTy1LWUdOOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:01:32,149 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:01:32,150 [INFO] Resolved Google News URL: https://nordicdefencesector.com/es/article/fmv-signs-new-agreement-with-iceye
+2026-11-30 20:01:32,150 [INFO] URL: https://nordicdefencesector.com/es/article/fmv-signs-new-agreement-with-iceye
+2026-11-30 20:01:32,902 [INFO] Text length: 1493 chars | source: full
+2026-11-30 20:01:32,902 [INFO] Text preview: La Administración Sueca de Materiel de Defensa (FMV, Försvarets materielverk) ha firmado un nuevo acuerdo con el proveedor finlandés de satélites ICEYE. Se trata del tercer paso en la colaboración ent...
+2026-11-30 20:01:32,902 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:01:45,599 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: FMV firma un nuevo acuerdo con ICEYE - Nordic Defence Sector
+2026-11-30 20:01:45,600 [INFO] LLM extracted 1 deals | FMV firma un nuevo acuerdo con ICEYE - Nordic Defe
+2026-11-30 20:01:45,601 [INFO] Not a signed deal — skipping: FMV firma un nuevo acuerdo con ICEYE - Nordic Defence Sector
+2026-11-30 20:01:45,601 [INFO] ------- Processing article n. 9: INFRAGORA y la Zona Franca de Lagos firman un acuerdo preliminar de inversión pa -------
+2026-11-30 20:01:45,649 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmFuZ2ozMlFGOVVWaHE3ZVRVRTY2cEV3bGd5UERGeXl6N0R4ZHZTWVV2UWRfa0xVUW42WC13aFVyRnFDSzZ6clRNUlZiTVU5YnNIZVlhWE1zZXplLXNyYXNubElqcjFna1p6aGxMTjhmdE9qQ1dFcW1XZlVrZ3ZLa0JnUE5wMnVSWUlpU2ZfS3NNRldnaDFwZUNIOXhXYUdBbl8wbUZnMnF5ODk1aEFXRFhmRFUyUDd5dlMzRUFKcUo1Y2ZKa2hiN01FRkM5dzdVREFRRWc4bzFDOXA4YnNVRlFYVUdNTUNKQTVIMzFaU2ZNaWpIOXRxZDJrQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:01:46,732 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:01:46,733 [INFO] Resolved Google News URL: https://techcabal.com/es/2026/11/30/Infragora-Lagos-Free-Zone-firma-los-t%C3%A9rminos-principales-de
+2026-11-30 20:01:46,733 [INFO] URL: https://techcabal.com/es/2026/11/30/Infragora-Lagos-Free-Zone-firma-los-t%C3%A9rminos-principales-del-acuerdo-de-inversi%C3%B3n-previa-al-capital-social-con-Afridata./
+2026-11-30 20:01:47,376 [INFO] Text length: 10530 chars | source: full
+2026-11-30 20:01:47,376 [INFO] Text preview: Este avance se produce tras la firma formal de una subvención de 1.87 millones de dólares estadounidenses de la USTDA para un estudio de viabilidad en Abuja, mientras AFRIDATA Nigeria impulsa sus plan...
+2026-11-30 20:01:47,376 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:02:00,995 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: INFRAGORA y la Zona Franca de Lagos firman un acuerdo prelim
+2026-11-30 20:02:00,995 [INFO] LLM extracted 1 deals | INFRAGORA y la Zona Franca de Lagos firman un acue
+2026-11-30 20:02:00,996 [INFO] Not a signed deal — skipping: INFRAGORA y la Zona Franca de Lagos firman un acuerdo prelim
+2026-11-30 20:02:00,996 [INFO] ------- Processing article n. 9: Cierra danesa CIP financiamiento de 990 mdd para proyecto solar en Campeche - MI -------
+2026-11-30 20:02:01,486 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiigFBVV95cUxQekJjS0xUcnZWQm9oWUlxNHhITVVRVnZzZVlneHY4VzU1Q3hMV0EzajV3WmRORFh4U21CamZ5cThWYVJ2WGQxaS1nUDY0ZjRQd0xaU19DbTZOU1VHOURjVG1rTWVlUktDODB6OG94NUFMVVo2b2VjRWpRdWxoeEFNTVVKbmkwUHN5aHfSAYoBQVVfeXFMT1BpY2VWbXRWcmItQlNDNkc5Ri1pRUlueUdvRVVwZHFMcWN6bFYydUpRRS0wZnNzN3o2ZHg2ZVJGRFp6eGhiaEVrLVhaUnliVDRpZmREdDhjV0Q1a2Z3bEc4eWpJTFZVSFNDMURJRXNyT251T0RIdzJFd2RRMHpheWU0dWtqZFVadnBR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-11-30 20:02:01,486 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMiigFBVV95cUxQekJjS0xUcnZWQm9oWUlxNHhITVVRVnZzZVlneHY4VzU1Q3h
+2026-11-30 20:02:01,486 [INFO] URL: https://news.google.com/rss/articles/CBMiigFBVV95cUxQekJjS0xUcnZWQm9oWUlxNHhITVVRVnZzZVlneHY4VzU1Q3hMV0EzajV3WmRORFh4U21CamZ5cThWYVJ2WGQxaS1nUDY0ZjRQd0xaU19DbTZOU1VHOURjVG1rTWVlUktDODB6OG94NUFMVVo2b2VjRWpRdWxoeEFNTVVKbmkwUHN5aHfSAYoBQVVfeXFMT1BpY2VWbXRWcmItQlNDNkc5Ri1pRUlueUdvRVVwZHFMcWN6bFYydUpRRS0wZnNzN3o2ZHg2ZVJGRFp6eGhiaEVrLVhaUnliVDRpZmREdDhjV0Q1a2Z3bEc4eWpJTFZVSFNDMURJRXNyT251T0RIdzJFd2RRMHpheWU0dWtqZFVadnBR?oc=5
+2026-11-30 20:02:01,653 [WARNING] discarding data: https://news.google.com/rss/articles/CBMiigFBVV95cUxQekJjS0xUcnZWQm9oWUlxNHhITVVRVnZzZVlneHY4VzU1Q3hMV0EzajV3WmRORFh4U21CamZ5cThWYVJ2WGQxaS1nUDY0ZjRQd0xaU19DbTZOU1VHOURjVG1rTWVlUktDODB6OG94NUFMVVo2b2VjRWpRdWxoeEFNTVVKbmkwUHN5aHfSAYoBQVVfeXFMT1BpY2VWbXRWcmItQlNDNkc5Ri1pRUlueUdvRVVwZHFMcWN6bFYydUpRRS0wZnNzN3o2ZHg2ZVJGRFp6eGhiaEVrLVhaUnliVDRpZmREdDhjV0Q1a2Z3bEc4eWpJTFZVSFNDMURJRXNyT251T0RIdzJFd2RRMHpheWU0dWtqZFVadnBR?oc=5
+2026-11-30 20:02:01,654 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMiigFBVV95cUxQekJjS0xUcnZWQm9oWUlxNHhITVV
+2026-11-30 20:02:01,654 [INFO] Text length: 183 chars | source: fallback
+2026-11-30 20:02:01,654 [INFO] Text preview: Cierra danesa CIP financiamiento de 990 mdd para proyecto solar en Campeche - MILENIO
+
+Cierra danesa CIP financiamiento de 990 mdd para proyecto solar en Campeche &nbsp;&nbsp; MILENIO...
+2026-11-30 20:02:01,654 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:02:15,666 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Cierra danesa CIP financiamiento de 990 mdd para proyecto so
+2026-11-30 20:02:15,666 [INFO] LLM extracted 1 deals | Cierra danesa CIP financiamiento de 990 mdd para p
+2026-11-30 20:02:15,668 [INFO] Not a signed deal — skipping: Cierra danesa CIP financiamiento de 990 mdd para proyecto so
+2026-11-30 20:02:15,668 [INFO] ------- Processing article n. 9: Los chilenos de Terpel siguen con su plan con energía alternativa: llegaron a Có -------
+2026-11-30 20:02:15,719 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxOUm5aMFJUSUdjUlBxUTZjSnh6QWZYRXpydW9keE95RkoxaThQLTJUd3hKN0JIcmhQSVFLN24tekVJVkJBTlR2WmRCazJadXVaRXhMejJOSG5QNnhycmxrd3JVZmVTeEVsbllPaXprSjUwODdjSnZYTlZxR3hnZWY3SldQVUFXRXIwNkc1Q0VaX1h2OEQyUERBaW9jb0tzc3lDazdUX3dSVHJIMW9fSHBoQWZ3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:02:16,809 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:02:16,810 [INFO] Resolved Google News URL: https://www.las2orillas.co/los-chilenos-de-terpel-siguen-con-su-plan-con-energia-alternativa-llegaro
+2026-11-30 20:02:16,810 [INFO] URL: https://www.las2orillas.co/los-chilenos-de-terpel-siguen-con-su-plan-con-energia-alternativa-llegaron-a-cordoba/
+2026-11-30 20:02:16,895 [INFO] Text length: 3109 chars | source: full
+2026-11-30 20:02:16,895 [INFO] Text preview: Los chilenos de Terpel, controlada en su mayoría por la familia Angelini, formalizaron la compra y absorción del Parque Solar Planeta Rica, en Córdoba. La compra calculada en cerca de $40.108 millones...
+2026-11-30 20:02:16,895 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:02:30,941 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Los chilenos de Terpel siguen con su plan con energía altern
+2026-11-30 20:02:30,941 [INFO] LLM extracted 1 deals | Los chilenos de Terpel siguen con su plan con ener
+2026-11-30 20:02:30,942 [INFO] Not a signed deal — skipping: Los chilenos de Terpel siguen con su plan con energía altern
+2026-11-30 20:02:30,943 [INFO] ------- Processing article n. 9: Iberdrola y bp inician la operación de su planta de hidrógeno en Castellón - www -------
+2026-11-30 20:02:31,229 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRyaEwwc01mckRfQ25pUktQeHFFUXhydS1RR1l4SnJSbzBLX1psbVhjZDh6RTREWk95ZVpIaU5ZV281alZ1OGhkcDRTdFZOX01JSHRmOGt6V2s0eUQzRWh3MjFIYzJ4MU5Da0hycU10eTlLMnFkeVBjZXRFUDFDb3pOSzg2Z0dhUDl6R05rTmtCcl9MdWxMUllnV1g1T2FfRlROcjBFZVhrUnkzREZuc2JkRjJadUFIcXlWRUFVR0pqRXo4Rnc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-11-30 20:02:31,229 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRyaEwwc01mckRfQ25pUktQeHFFUXhydS1RR1l4SnJSbzB
+2026-11-30 20:02:31,229 [INFO] URL: https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRyaEwwc01mckRfQ25pUktQeHFFUXhydS1RR1l4SnJSbzBLX1psbVhjZDh6RTREWk95ZVpIaU5ZV281alZ1OGhkcDRTdFZOX01JSHRmOGt6V2s0eUQzRWh3MjFIYzJ4MU5Da0hycU10eTlLMnFkeVBjZXRFUDFDb3pOSzg2Z0dhUDl6R05rTmtCcl9MdWxMUllnV1g1T2FfRlROcjBFZVhrUnkzREZuc2JkRjJadUFIcXlWRUFVR0pqRXo4Rnc?oc=5
+2026-11-30 20:02:31,385 [WARNING] discarding data: https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRyaEwwc01mckRfQ25pUktQeHFFUXhydS1RR1l4SnJSbzBLX1psbVhjZDh6RTREWk95ZVpIaU5ZV281alZ1OGhkcDRTdFZOX01JSHRmOGt6V2s0eUQzRWh3MjFIYzJ4MU5Da0hycU10eTlLMnFkeVBjZXRFUDFDb3pOSzg2Z0dhUDl6R05rTmtCcl9MdWxMUllnV1g1T2FfRlROcjBFZVhrUnkzREZuc2JkRjJadUFIcXlWRUFVR0pqRXo4Rnc?oc=5
+2026-11-30 20:02:31,385 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkRyaEwwc01mckRfQ25pUktQeHF
+2026-11-30 20:02:31,385 [INFO] Text length: 213 chars | source: fallback
+2026-11-30 20:02:31,385 [INFO] Text preview: Iberdrola y bp inician la operación de su planta de hidrógeno en Castellón - www.diariodelpuerto.com
+
+Iberdrola y bp inician la operación de su planta de hidrógeno en Castellón &nbsp;&nbsp; www.diario...
+2026-11-30 20:02:31,385 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:02:45,666 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola y bp inician la operación de su planta de hidrógen
+2026-11-30 20:02:45,666 [INFO] LLM extracted 1 deals | Iberdrola y bp inician la operación de su planta d
+2026-11-30 20:02:45,670 [INFO] Not a signed deal — skipping: Iberdrola y bp inician la operación de su planta de hidrógen
+2026-11-30 20:02:45,670 [INFO] ------- Processing article n. 9: Iberdrola y bp ponen en operación la mayor planta de hidrógeno verde de España - -------
+2026-11-30 20:02:45,721 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQW1CY3BDZlh3cWpqckFZb3dFME9aNXBRZngwUWFxWU9aT0RlODZPZjBPU05FTDg4Ym5xWVdYRGd1X25lVnhjc1l5UmxhWk9scWhKWDQ0WVFMUVNPVkZ2VU1uMWs0TWJybFREc0c2VC1CNE1KMGV4NFAyblo3cjVic19jRmtrV3V2TDlqd0tvOUEzQ3VmY3hTS3F4NTIxNENHNjdtZE5Ca2tEYW80b25CSVdieWpJLTZhWkUtU21QZi1CYkU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:02:46,823 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:02:46,824 [INFO] Resolved Google News URL: https://www.iberdrola.com/sala-comunicacion/noticias/detalle/iberdrola-bp-ponen-operacion-mayor-plan
+2026-11-30 20:02:46,824 [INFO] URL: https://www.iberdrola.com/sala-comunicacion/noticias/detalle/iberdrola-bp-ponen-operacion-mayor-planta-hidrogeno-verde-espana
+2026-11-30 20:02:47,154 [INFO] Full text skipped (status 403): https://www.iberdrola.com/sala-comunicacion/noticias/detalle/iberdrola-bp-ponen-
+2026-11-30 20:02:47,154 [INFO] Text length: 193 chars | source: fallback
+2026-11-30 20:02:47,155 [INFO] Text preview: Iberdrola y bp ponen en operación la mayor planta de hidrógeno verde de España - Iberdrola
+
+Iberdrola y bp ponen en operación la mayor planta de hidrógeno verde de España &nbsp;&nbsp; Iberdrola...
+2026-11-30 20:02:47,155 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:03:01,093 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola y bp ponen en operación la mayor planta de hidróge
+2026-11-30 20:03:01,094 [INFO] LLM extracted 1 deals | Iberdrola y bp ponen en operación la mayor planta 
+2026-11-30 20:03:01,095 [INFO] Not a signed deal — skipping: Iberdrola y bp ponen en operación la mayor planta de hidróge
+2026-11-30 20:03:01,095 [INFO] ------- Processing article n. 9: Iberdrola y bp ponen en marcha la mayor planta de hidrógeno verde operativa de E -------
+2026-11-30 20:03:01,148 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3FnR3lwWThkYURURm9tcDdhcnJmZWNiT3dVNXFSWkxpRXVzZ3ktUklidjkwUkZkeEtfRnNqWkZMeWxaVWFiNGQwMUtLRDFfTHVGMmVHemVpVkxlcG1MTTVxSUJmbWFlSW1pVzZfdHlSclh2dXlET1UzSHhuT1lpcHQ2SGFvZ3owVm9DcGRybkFjVHRRQk1FeNIBngFBVV95cUxQeWpQVW9yaW1EcEItaVF4RFJWQ1Q3aTFoY3dQVEVHVjBoZ3ZEdDVORVVMV0hwdktYZ2RvVW5GM1c5Q1VleGdiQ2tlU2JjMks0bWs3dmZDQUo3YURUSjdqaEtyXzRuT3VyRjVjTTUyaDlmYkZ0Vmc3ZEJXWklCLUJQS2Jjc0RiR2pLVFJGcklEQ2J2UTNydmVHc3Q0dXIzQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:03:02,234 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:03:02,235 [INFO] Resolved Google News URL: https://www.elconciso.es/energia/iberdrola-bp-planta-hidrogeno-verde-espana_0_2008622610.html
+2026-11-30 20:03:02,235 [INFO] URL: https://www.elconciso.es/energia/iberdrola-bp-planta-hidrogeno-verde-espana_0_2008622610.html
+2026-11-30 20:03:03,058 [INFO] Text length: 2263 chars | source: full
+2026-11-30 20:03:03,058 [INFO] Text preview: Iberdrola España y bp han puesto en marcha la mayor planta de hidrógeno verde actualmente operativa en España, una instalación de 25 MW ubicada en la refinería de bp en Castellón, desde donde se sumin...
+2026-11-30 20:03:03,059 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:03:16,197 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola y bp ponen en marcha la mayor planta de hidrógeno 
+2026-11-30 20:03:16,197 [INFO] LLM extracted 1 deals | Iberdrola y bp ponen en marcha la mayor planta de 
+2026-11-30 20:03:16,199 [INFO] UPDATE: bp Spain (joint venture) / Iberdrola España (Spain, None MW) — canonical ID: 58
+2026-11-30 20:03:21,201 [INFO] ------- Processing article n. 10: Chile encara la recta final de su licitación de 2625 GWh con expectativas de pre -------
+2026-11-30 20:03:21,263 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0RjZG8weEtUdUh3RkJadnBDakt6RlhrQ1JSeE4zNk0zbldCdFZFM2NtVDR4cFdqY2dZY29PRkJyWkM3TDVqNW9QeFY2VG5XNHRST0YxYk9rSmRHSXRFb3ItV1p5aXRxRTlpeS1aRTJrQkpnLW5SSmUzQl9HRWhzeDdvWnB0QWtvMnczMHgyeGJGdzhoVzJZSGdEVlVGYUtBVkpXaWlraS01ZjVlYWN2Y050Yk9Pbm0wVThkTFdUZFV5ZmJLQy1GWk9EZzZGNENwYW14UUZFT19xdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:03:22,406 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:03:22,406 [INFO] Resolved Google News URL: https://www.energiaestrategica.com/es/notes/chile-encara-la-recta-final-de-su-licitacion-de-2625-gwh
+2026-11-30 20:03:22,407 [INFO] URL: https://www.energiaestrategica.com/es/notes/chile-encara-la-recta-final-de-su-licitacion-de-2625-gwh-con-expectativas-de-precios-un-10-menores
+2026-11-30 20:03:22,618 [INFO] Text length: 9466 chars | source: full
+2026-11-30 20:03:22,618 [INFO] Text preview: A menos una semana del cierre de ofertas de la Licitación de Suministro 2026/01 de Chile, prevista para el próximo 4 de diciembre, las expectativas apuntan hacia una reducción de los precios de adjudi...
+2026-11-30 20:03:22,619 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:03:30,636 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Chile encara la recta final de su licitación de 2625 GWh con
+2026-11-30 20:03:30,637 [INFO] LLM extracted 1 deals | Chile encara la recta final de su licitación de 26
+2026-11-30 20:03:30,638 [INFO] Not a signed deal — skipping: Chile encara la recta final de su licitación de 2625 GWh con
+2026-11-30 20:03:30,639 [INFO] ------- Processing article n. 10: CIP, fondo danés, invierte US$1.500M en solar en México - El Ecosistema Startup -------
+2026-11-30 20:03:30,692 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0doS0EtMnlBbTdIM1ZXTFhTaktTUFZjbnk1OGlQVFN4eFB3UDZILU1BU2lNWnI3QzY5cTBhSFFxQ05NVzNfZnF0QnlsalFDOTM2eEV5d3NVTVBhanVhczVkOGhuV3AwREdYOVktek1KY1hxTGJfSGwtRHJlallnTjMzY2VIaEhZaDFV?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:03:31,795 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:03:31,795 [INFO] Resolved Google News URL: https://ecosistemastartup.com/cip-fondo-danes-invierte-us1-500m-en-solar-en-mexico/
+2026-11-30 20:03:31,796 [INFO] URL: https://ecosistemastartup.com/cip-fondo-danes-invierte-us1-500m-en-solar-en-mexico/
+2026-11-30 20:03:32,138 [INFO] Text length: 7838 chars | source: full
+2026-11-30 20:03:32,138 [INFO] Text preview: CIP cierra la financiación de La Alegría Solar
+La gestora danesa Copenhagen Infrastructure Partners (CIP) alcanzó el cierre financiero de La Alegría Solar, una planta fotovoltaica de 864 MWdc con un s...
+2026-11-30 20:03:32,138 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:03:46,150 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: CIP, fondo danés, invierte US$1.500M en solar en México - El
+2026-11-30 20:03:46,151 [INFO] LLM extracted 1 deals | CIP, fondo danés, invierte US$1.500M en solar en M
+2026-11-30 20:03:46,152 [INFO] Not a European deal — skipping: CFE Calificados / CI Growth Markets Fund II, Profuturo (Mexico, 864 MW)
+2026-11-30 20:03:46,152 [INFO] ------- Processing article n. 10: "Desfase" entre conexiones de 24 meses y obras de hasta 8 años complica inversio -------
+2026-11-30 20:03:46,209 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZ0lxb09wWXZyYmVWNzU4T2l6RHRRRzBmWWU5WFVuNlBkOXN4RkhUcjY2NllFOE5uSzgyTFJTNEoxc1JVdUZjTWVBV1dGX3owQjdOWnNZcnl5LWFNbi1yX3JxNExjYlFMRHlOV29iX0l0Rk51UXFXb2o3SGtUYVJWZHdmQW1YSWZ6ekxhZC01ZERPSFllS19ndlBIZEtpWTdUNWFqVDVBa1FuWVFkT1B6YkdIaTVlUWN1X0VkYi1aTUg0bV9vZkxlZXdKTXJWa3Z5X2VYX3AyZzdkdUllZVc3Q0V1NXY?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:03:47,305 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:03:47,306 [INFO] Resolved Google News URL: https://www.energiaestrategica.com/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-
+2026-11-30 20:03:47,306 [INFO] URL: https://www.energiaestrategica.com/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile
+2026-11-30 20:03:47,649 [INFO] Text length: 10696 chars | source: full
+2026-11-30 20:03:47,650 [INFO] Text preview: Los desarrolladores de data centers en Chile buscan disponer de conexiones eléctricas en aproximadamente 24 meses, mientras que la construcción de nueva infraestructura de transmisión puede requerir e...
+2026-11-30 20:03:47,650 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:04:00,770 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: "Desfase" entre conexiones de 24 meses y obras de hasta 8 añ
+2026-11-30 20:04:00,770 [INFO] LLM extracted 1 deals | "Desfase" entre conexiones de 24 meses y obras de 
+2026-11-30 20:04:00,772 [INFO] Not a signed deal — skipping: "Desfase" entre conexiones de 24 meses y obras de hasta 8 añ
+2026-11-30 20:04:00,772 [INFO] ------- Processing article n. 10: Nobian ed ENGIE firmano un PPA solare undicennale per l'idrogeno rinnovabile - N -------
+2026-11-30 20:04:00,830 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitAFBVV95cUxPeUt0T3NrNzdueUlMYzh5NDN6OGVkUmNjYWR5Y19PWHhqcFhIZHJ4V3g3dGRKdU91V1N4T0VBbGJVZzhNTENDTjBfVld0TU5hX2V3NUdTTXFOSy1Mb0hRU2QtTk9TSmJZQnV4SUlQWnBFa2NwZk9NMWM3cTQyUVlZemtZajZsSDFSa3ZGTXBXMEthSjBOOEtnbFFLWjNJMWxZb2x1dVhMTU9ibU9YbGNhenNaalM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:04:01,943 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:04:01,944 [INFO] Resolved Google News URL: https://www.indexbox.io/it/blog/nobian-and-engie-sign-11-year-solar-ppa-for-renewable-hydrogen-in-th
+2026-11-30 20:04:01,944 [INFO] URL: https://www.indexbox.io/it/blog/nobian-and-engie-sign-11-year-solar-ppa-for-renewable-hydrogen-in-the-netherlands/
+2026-11-30 20:04:02,514 [INFO] Text length: 11715 chars | source: full
+2026-11-30 20:04:02,514 [INFO] Text preview: Nobian ed ENGIE firmano un PPA solare undicennale per l'idrogeno rinnovabile nei Paesi Bassi
+Nobian ha stipulato un accordo aziendale di acquisto di energia della durata di 11 anni con ENGIE per appro...
+2026-11-30 20:04:02,514 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:04:15,760 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nobian ed ENGIE firmano un PPA solare undicennale per l'idro
+2026-11-30 20:04:15,761 [INFO] LLM extracted 1 deals | Nobian ed ENGIE firmano un PPA solare undicennale 
+2026-11-30 20:04:15,777 [INFO] UPDATE: Nobian / ENGIE (Netherlands, 110 MW) — canonical ID: 2140
+2026-11-30 20:04:20,778 [INFO] ------- Processing article n. 11: Piattaforma Mppa, pubblicato il decreto Mase - QualEnergia.it -------
+2026-11-30 20:04:20,831 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxNUUJDYmNmNDBiNEJUTW5jYjQ5MG4tbzJHWnQtVzcyUnlteWNzQzdyTzFIWndmNWhtTy1oblNPSy0yV2JWcmpOTVF5V25mY1FmREh3ZkhhT3ZlaXlTWEVfTXItUWR0b1FCRzJRbTJsRlNldkxWRnNRaG4xRFc1NGxOWE12LTB0dUVJSFY5a0Fn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:04:21,926 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:04:21,927 [INFO] Resolved Google News URL: https://www.qualenergia.it/pro/articoli-pro/piattaforma-mppa-pubblicato-decreto-mase/
+2026-11-30 20:04:21,927 [INFO] URL: https://www.qualenergia.it/pro/articoli-pro/piattaforma-mppa-pubblicato-decreto-mase/
+2026-11-30 20:04:23,999 [INFO] Text length: 367 chars | source: full
+2026-11-30 20:04:23,999 [INFO] Text preview: Il ministero dell’Ambiente e della Sicurezza energetica ha pubblicato oggi, lunedì 30 novembre, il decreto n. 383 del 26 novembre che dà via libera alla nuova piattaforma di mercato su cui negoziare i...
+2026-11-30 20:04:23,999 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:04:30,592 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Piattaforma Mppa, pubblicato il decreto Mase - QualEnergia.i
+2026-11-30 20:04:30,592 [INFO] LLM extracted 1 deals | Piattaforma Mppa, pubblicato il decreto Mase - Qua
+2026-11-30 20:04:30,594 [INFO] Not a signed deal — skipping: Piattaforma Mppa, pubblicato il decreto Mase - QualEnergia.i
+2026-11-30 20:04:30,594 [INFO] ------- Processing article n. 11: ERG - Firmato PPA quinquennale per oltre 650 GWh in Romania - Websim -------
+2026-11-30 20:04:30,649 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVBuVWJDOG9MWHhfVlNXN0FLMWN2ZTFMSTIxUW1TYzJYazNrTlJNQjdnTlJDaXc1V2tycC02aWtHZC1fM2UzTm5YRjl6dHVnbWZKeTYxNlRrdi1MSGl5WjlwQzlGQkljNGVBYmpsNy1GU2ZOVmdkVkxVU0VrRWxEZkdScWdSRW5Dd1NhQmgxcmZIZFJ1bUtSbzU1LWoxYW1JT2NkTlY0Q00zVl95T2pvMldIWWdsWHEtQXo3bFFVOExrUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:04:31,748 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:04:31,749 [INFO] Resolved Google News URL: https://www.websim.it/azioni/small-mid-cap/notizie/erg-firmato-ppa-quinquennale-per-oltre-650-gwh-in
+2026-11-30 20:04:31,749 [INFO] URL: https://www.websim.it/azioni/small-mid-cap/notizie/erg-firmato-ppa-quinquennale-per-oltre-650-gwh-in-romania-20261130081753/
+2026-11-30 20:04:32,889 [INFO] Text length: 1067 chars | source: full
+2026-11-30 20:04:32,889 [INFO] Text preview: ERG - Firmato PPA quinquennale per oltre 650 GWh in Romania
+La produzione annua di energia rinnovabile contrattualizzata con primarie controparti negli ultimi cinque anni sale a circa 4 TWh, pari al 4...
+2026-11-30 20:04:32,889 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:04:45,602 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ERG - Firmato PPA quinquennale per oltre 650 GWh in Romania 
+2026-11-30 20:04:45,602 [INFO] LLM extracted 1 deals | ERG - Firmato PPA quinquennale per oltre 650 GWh i
+2026-11-30 20:04:45,619 [INFO] DUPLICATE skipped: D. TRADING / ERG (Romania) — same as ID: 9820
+2026-11-30 20:04:45,619 [INFO] ------- Processing article n. 11: Rinnovabili, arriva la svolta dei contratti Ppa: ecco tutte le nuove regole del  -------
+2026-11-30 20:04:45,678 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWtacG5ZcWVFZTFtYVFvcVVnQUhMQWxqa054a3JrMUgyVk0wNDIzV0lzdDd5NTJuU2lWT090Sk1TTkpmU0RGQWJJVVBlSEtzT09VT2JnS2xLUmh4NUZDa2t0cUpnUDduejhIS3dqU0oxN1hpQzhOQk5ORC1xZnZxYWN5WE1LX2RKbjh5Q3J2OW5KUFQ0SG95dGtnYmdBZWdRTWxqaE1FR3Bub3JvSXU3Szk2OGFjWXdWaHBrU1A1NA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:04:46,787 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:04:46,788 [INFO] Resolved Google News URL: https://energiaoltre.it/rinnovabili-arriva-la-svolta-dei-contratti-ppa-ecco-tutte-le-nuove-regole-de
+2026-11-30 20:04:46,788 [INFO] URL: https://energiaoltre.it/rinnovabili-arriva-la-svolta-dei-contratti-ppa-ecco-tutte-le-nuove-regole-del-decreto-di-pichetto/
+2026-11-30 20:04:46,924 [INFO] Full text skipped (status 403): https://energiaoltre.it/rinnovabili-arriva-la-svolta-dei-contratti-ppa-ecco-tutt
+2026-11-30 20:04:46,924 [INFO] Text length: 243 chars | source: fallback
+2026-11-30 20:04:46,924 [INFO] Text preview: Rinnovabili, arriva la svolta dei contratti Ppa: ecco tutte le nuove regole del decreto di Pichetto - Energia Oltre
+
+Rinnovabili, arriva la svolta dei contratti Ppa: ecco tutte le nuove regole del dec...
+2026-11-30 20:04:46,924 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:05:00,410 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Rinnovabili, arriva la svolta dei contratti Ppa: ecco tutte 
+2026-11-30 20:05:00,410 [INFO] LLM extracted 1 deals | Rinnovabili, arriva la svolta dei contratti Ppa: e
+2026-11-30 20:05:00,412 [INFO] Not a signed deal — skipping: Rinnovabili, arriva la svolta dei contratti Ppa: ecco tutte 
+2026-11-30 20:05:00,412 [INFO] ------- Processing article n. 11: Energia dla Nordy – podpisano umowę na 2027 rok – Gmina Miasta Gdyni - ZDiZ Gdyn -------
+2026-11-30 20:05:00,474 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMifkFVX3lxTE05ZmJNeEladi1hcjg1VGxDd0tLOGtPUnZ6NmR6OEpObFBIa195Ql82YzVqY1FFckZ2UDgzZHNCUVpfckt1VnprYVAtbE9TelVxNXN4c2VPaEJWc0E3RzhuU1VtZjNCNWZTZzRUWkRTUnJiOWE1NllyUUlrWTlfdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:05:01,580 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:05:01,580 [INFO] Resolved Google News URL: https://www.zdiz.gdynia.pl/energia-dla-nordy-podpisano-umowe-na-2027-rok/
+2026-11-30 20:05:01,580 [INFO] URL: https://www.zdiz.gdynia.pl/energia-dla-nordy-podpisano-umowe-na-2027-rok/
+2026-11-30 20:05:03,733 [INFO] Text length: 4309 chars | source: full
+2026-11-30 20:05:03,733 [INFO] Text preview: W piątek, 27 listopada w Urzędzie Miasta Gdyni podpisano umowę na wspólny zakup energii elektrycznej dla grupy Norda. Dzięki porozumieniu energia elektryczna będzie dostarczana do 3959 punktów poboru ...
+2026-11-30 20:05:03,733 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:05:16,220 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energia dla Nordy – podpisano umowę na 2027 rok – Gmina Mias
+2026-11-30 20:05:16,220 [INFO] LLM extracted 1 deals | Energia dla Nordy – podpisano umowę na 2027 rok – 
+2026-11-30 20:05:16,238 [INFO] NEW: Norda purchasing group (43 municipalities and public entities) / Energa Obrót S.A., Veolia Energy Contracting Poland Sp. z o.o., Tauron Sprzedaż Sp. z o.o., Energo Operator Sp. z o.o. (Poland, None MW)
+2026-11-30 20:05:21,239 [INFO] ------- Processing article n. 12: Italiana ENI assina acordo para megaprojeto de GNL em Vaca Muerta, na Argentina  -------
+2026-11-30 20:05:21,307 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijgJBVV95cUxQeWV1Z2hpaGE2b1dGNW93WVQwejN1VElKbGhTdTBxUHcwLTJJMkg3eXVaTEdyMDZLTFUwcVhJUWFjZVVPaTJKZW9SX1ctZ1pCVFUwTzQzeGU1NkN2M3BwZEVjSmNuM2JVaDU5NjVMYTJZOG1aeWRrQy1ja1F6ZzJVRkFnZkNNeVoxc2hLUUZyaW0wcG9JUW5ZOXB1RUt4eXRZUjNTaGlRZ21GenNoQzdyYnVZODduMEpzNWxwLVdKdE1sVS1oOU8xLUxDd3BkM0RkWjJBMFYxUWx5ZGd3ZElMN1ZDRWdXOVRfYm1vVU9IRlgycERsa29QS24xRkRBR3M2MWo0ekpMTUZvWEhpRGfSAZMCQVVfeXFMT0tKQmtycnRkdW9pWWFCcnJIcTNkZUZsa2dUU1J0NEdVYlQtWWpQS0h2VDZPV3JVaHV2dGRVX1NpVk1qU1gxSHgxQnFCYW9CLS15S1psVDVnUEtvaENsRHIwR3F0d3ozR1ZNVWtETDItd3dfVG9RbXRBQWJtTFRaaV9hZS0tTDNvbTZ5cVppXzNBeUFIZHctQVMya0hOTUxJNkpzd1dXcklYQWVxcTZ3UmN0S0V1eElZSTdQUThHQkRVZ3BzbXZsWGl5VGVSZXJxaFU3cE5sZkRQdlFsakFvanhtaTFaWl9UOGNKU1FZVS1GdGE1Z0tqcGdxSnFsMUlXd3Roem1VRHAtOVJxSUhEZ1VQMUk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:05:22,404 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:05:22,405 [INFO] Resolved Google News URL: https://ansabrasil.com.br/brasil/noticias/energia/2026/11/30/italiana-eni-assina-acordo-para-megapro
+2026-11-30 20:05:22,405 [INFO] URL: https://ansabrasil.com.br/brasil/noticias/energia/2026/11/30/italiana-eni-assina-acordo-para-megaprojeto-de-gnl-em-vaca-muerta-na-argentina_dc1a96e8-060b-497e-b760-594669c95c8b.html
+2026-11-30 20:05:23,364 [INFO] Text length: 1909 chars | source: full
+2026-11-30 20:05:23,364 [INFO] Text preview: A estatal italiana de energia ENI, a argentina YPF e a emiradense XRG vão investir US$ 50 bilhões (cerca de R$ 280 bilhões) para produzir e exportar gás natural liquefeito (GNL) a partir do campo de V...
+2026-11-30 20:05:23,364 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:05:31,295 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Italiana ENI assina acordo para megaprojeto de GNL em Vaca M
+2026-11-30 20:05:31,296 [INFO] LLM extracted 1 deals | Italiana ENI assina acordo para megaprojeto de GNL
+2026-11-30 20:05:31,297 [INFO] Not a signed deal — skipping: Italiana ENI assina acordo para megaprojeto de GNL em Vaca M
+2026-11-30 20:05:31,297 [INFO] ------- Processing article n. 12: Quaise planeja perfuração por micro-ondas para energia geotérmica em acordo com  -------
+2026-11-30 20:05:31,352 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1FwUXgtUDhLQnowVXBGNWhaWFgzaThIS2JhMkFWYXFUVEhZWXFMd2p4djdmenJoam9rWUhkQmFPcVh5NFBvai1YYk1hZld5MWZLWWhCeWJWVmFYbXE1bHQ2NmVZYWtheVlYQm0tVk1VY0JVeXZkZXVCd3Rra2Z1Z00wLUM2bVFZb0lFd0JOSW9VLWZFR0o2dTFZTVdKUHYweUUyYlowUWFrOEM3UFMwSHNWWjU3YW9UMjhzZV9fRWQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:05:32,471 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:05:32,472 [INFO] Resolved Google News URL: https://news.lavx.hu/pt-BR/article/quaise-planeja-perfuracao-por-micro-ondas-para-energia-geotermica
+2026-11-30 20:05:32,472 [INFO] URL: https://news.lavx.hu/pt-BR/article/quaise-planeja-perfuracao-por-micro-ondas-para-energia-geotermica-em-acordo-com-o-google
+2026-11-30 20:05:34,586 [INFO] Text length: 4577 chars | source: full
+2026-11-30 20:05:34,586 [INFO] Text preview: Quaise Energy assinou um acordo de 50 MW com o Google para energia geotérmica proveniente de um poço profundo no Oregon. O projeto oferece uma alternativa terrestre ao plano de Elon Musk para datacent...
+2026-11-30 20:05:34,586 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:05:45,895 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Quaise planeja perfuração por micro-ondas para energia geoté
+2026-11-30 20:05:45,895 [INFO] LLM extracted 1 deals | Quaise planeja perfuração por micro-ondas para ene
+2026-11-30 20:05:45,897 [INFO] Not a European deal — skipping: Google / Quaise Energy (United States, 50 MW)
+2026-11-30 20:05:45,897 [INFO] ------- Processing article n. 12: TJ-BA suspende privatização da Bahiagás após pedido de sindicato - Farol da Bahi -------
+2026-11-30 20:05:45,976 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUEyVHBNcFBQLXdtYjFEM295MXY3anBVaE9EUXdFSE5lYVp3Ynk5QXZndjFJTnd4SVpzcFpqcW53Nm1GeEpOX1R1dXpFMzhPNTdlaUZrZFNRVko1QU56VUZ6Y29TVk5lRzVZWGJfUWRjSEp0LVhFTm5xWVlSclFSYXl4UlR1LVJNQUluLTEwZHlmazV3TlpsQzhUSHlEOENHV25KZkQwNA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:05:47,137 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:05:47,137 [INFO] Resolved Google News URL: https://www.faroldabahia.com.br/noticia/tj-ba-suspende-privatizacao-da-bahiagas-apos-pedido-de-sindi
+2026-11-30 20:05:47,137 [INFO] URL: https://www.faroldabahia.com.br/noticia/tj-ba-suspende-privatizacao-da-bahiagas-apos-pedido-de-sindicato
+2026-11-30 20:05:48,164 [INFO] Text length: 1874 chars | source: full
+2026-11-30 20:05:48,164 [INFO] Text preview: TJ-BA suspende privatização da Bahiagás após pedido de sindicato
+Com a determinação, o governo estadual fica impedido de assinar o contrato de compra e venda das ações
+Foto: Divulgação
+O Tribunal de J...
+2026-11-30 20:05:48,164 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:06:00,532 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: TJ-BA suspende privatização da Bahiagás após pedido de sindi
+2026-11-30 20:06:00,533 [INFO] LLM extracted 1 deals | TJ-BA suspende privatização da Bahiagás após pedid
+2026-11-30 20:06:00,534 [INFO] Not a signed deal — skipping: TJ-BA suspende privatização da Bahiagás após pedido de sindi
+2026-11-30 20:06:00,534 [INFO] ------- Processing article n. 12: GPA (PCAR3) negocia transação tributária com Receita Federal e PGFN - BM&C -------
+2026-11-30 20:06:00,600 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmg3VFdhQjZhSExtOWp2cWUzVjhBTXV0MGhiMjdyajk3VkVKSkd1R1Z0NjhBeDNYY3B0WHc4YUN1RlVYOHVYcjY1bnFKbVFzMjZnTkZSNE0zYlYyQUxnSWkzcDVxOFZUakhPUkVqNFl4Z2Vrd01TQlhBaFBmZjVZbGV1VDFpWDRTNEJXbUlpb0VRTkQybzYzT2NKOXctWEd1QkFNX1Z2N1FvQ29na2c?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-11-30 20:06:01,717 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-11-30 20:06:01,718 [INFO] Resolved Google News URL: https://bmcnews.com.br/empresas-e-negocios/gpa-pcar3-negocia-transacao-tributaria-com-receita-federa
+2026-11-30 20:06:01,719 [INFO] URL: https://bmcnews.com.br/empresas-e-negocios/gpa-pcar3-negocia-transacao-tributaria-com-receita-federal-e-pgfn/
+2026-11-30 20:06:02,092 [INFO] Text length: 4301 chars | source: full
+2026-11-30 20:06:02,092 [INFO] Text preview: O GPA (PCAR3) informou que negocia uma transação tributária federal com a Receita Federal e a Procuradoria-Geral da Fazenda Nacional (PGFN), envolvendo determinados débitos e contingências tributárias...
+2026-11-30 20:06:02,092 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-11-30 20:06:15,666 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: GPA (PCAR3) negocia transação tributária com Receita Federal
+2026-11-30 20:06:15,666 [INFO] LLM extracted 1 deals | GPA (PCAR3) negocia transação tributária com Recei
+2026-11-30 20:06:15,668 [INFO] Not a signed deal — skipping: GPA (PCAR3) negocia transação tributária com Receita Federal
+2026-11-30 20:06:15,668 [INFO] Run complete. New deals: 4, Updates: 8
+2026-11-30 20:06:15,685 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1573 deals)
+2026-11-30 20:06:30,743 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-11-30 20:06:30,744 [INFO] Email log summary generated by groq-120b
+2026-11-30 20:06:31,612 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
