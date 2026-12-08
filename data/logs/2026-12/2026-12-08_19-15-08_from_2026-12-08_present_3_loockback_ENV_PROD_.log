@@ -1,0 +1,716 @@
+2026-12-08 19:15:08,878 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-08 19:15:08,885 [INFO] Loaded 1778 existing deals for dedup matching
+2026-12-08 19:15:08,885 [INFO] Searching from 2026-12-08 to present with 3 loockback days
+2026-12-08 19:15:09,001 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-08 19:15:10,123 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-08 19:15:11,236 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-08 19:15:12,616 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-08&hl=en&gl=US&ceid=US:en: 28 results
+2026-12-08 19:15:14,893 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-08&hl=en&gl=US&ceid=US:en: 4 results
+2026-12-08 19:15:17,119 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-08&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-08 19:15:19,312 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-08&hl=de&gl=DE&ceid=DE:de: 2 results
+2026-12-08 19:15:21,532 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-08&hl=fr&gl=FR&ceid=FR:fr: 9 results
+2026-12-08 19:15:23,742 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-08&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-08 19:15:25,970 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-08&hl=es&gl=ES&ceid=ES:es: 4 results
+2026-12-08 19:15:28,178 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-08&hl=es&gl=ES&ceid=ES:es: 3 results
+2026-12-08 19:15:30,381 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-08&hl=it&gl=IT&ceid=IT:it: 5 results
+2026-12-08 19:15:32,599 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-08&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-08 19:15:34,804 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-08&hl=pl&gl=PL&ceid=PL:pl: 1 results
+2026-12-08 19:15:36,980 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-08&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-08 19:15:39,178 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-08&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-08 19:15:41,468 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-08&hl=pt&gl=PT&ceid=PT:pt: 3 results
+2026-12-08 19:15:43,689 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-08&hl=pt&gl=PT&ceid=PT:pt: 0 results
+2026-12-08 19:15:45,690 [INFO] Total raw articles collected: 59
+2026-12-08 19:15:46,033 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-08 19:15:47,840 [INFO] Extra RSS [elperiodicodelaenergia.com]: 0 results
+2026-12-08 19:15:48,849 [INFO] Unique unseen articles: 57
+2026-12-08 19:15:48,849 [INFO] ------- Processing article n. 0: PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in -------
+2026-12-08 19:15:48,932 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjZYSjVzTHp1OGsxZDR1MnJJQzhZTWJOMXdZQlhZcHBTanRvZmpQZzBpNWtqVDJib1NiX0lYZUxSSE1SZ3BDRUNmTDhLRFBzbjEwb0pUMTRiSnNkSjRhQjcxU0Uxal9zdUNfZzNRQV9yV2QxX3g4OUN4RjhZaHpQMS1jblkzektqV2xVdU13LVhEQ1ZGdy0yRmdXdm12T0dkMjgyWnF0ampkWFkxMHlmcElCMV9LZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:15:50,012 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:15:50,013 [INFO] Resolved Google News URL: https://www.pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-solar-energy-storage-in-
+2026-12-08 19:15:50,013 [INFO] URL: https://www.pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-solar-energy-storage-in-eastern-europe/
+2026-12-08 19:15:50,089 [INFO] Full text skipped (status 403): https://www.pv-tech.org/project-round-up-statkraft-eurowind-energix-advance-sola
+2026-12-08 19:15:50,090 [INFO] Text length: 223 chars | source: fallback
+2026-12-08 19:15:50,090 [INFO] Text preview: PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in Eastern Europe - PV Tech
+
+PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance solar, energy storage in Eastern Euro...
+2026-12-08 19:15:50,090 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:15:50,944 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance sola
+2026-12-08 19:15:50,945 [INFO] LLM extracted 1 deals | PROJECT ROUND-UP: Statkraft, Eurowind & Energix ad
+2026-12-08 19:15:50,949 [INFO] Not a signed deal — skipping: PROJECT ROUND-UP: Statkraft, Eurowind & Energix advance sola
+2026-12-08 19:15:50,949 [INFO] ------- Processing article n. 0: US data center builders lured by Midwest land and speed to power - Reuters -------
+2026-12-08 19:15:51,028 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:15:52,105 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:15:52,106 [INFO] Resolved Google News URL: https://www.reuters.com/business/energy/us-data-center-builders-lured-by-midwest-land-speed-power--r
+2026-12-08 19:15:52,106 [INFO] URL: https://www.reuters.com/business/energy/us-data-center-builders-lured-by-midwest-land-speed-power--reeii-2026-12-08/
+2026-12-08 19:15:52,294 [INFO] Full text skipped (status 401): https://www.reuters.com/business/energy/us-data-center-builders-lured-by-midwest
+2026-12-08 19:15:52,294 [INFO] Text length: 161 chars | source: fallback
+2026-12-08 19:15:52,294 [INFO] Text preview: US data center builders lured by Midwest land and speed to power - Reuters
+
+US data center builders lured by Midwest land and speed to power &nbsp;&nbsp; Reuters...
+2026-12-08 19:15:52,294 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:16:05,717 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: US data center builders lured by Midwest land and speed to p
+2026-12-08 19:16:05,717 [INFO] LLM extracted 1 deals | US data center builders lured by Midwest land and 
+2026-12-08 19:16:05,718 [INFO] Not a signed deal — skipping: US data center builders lured by Midwest land and speed to p
+2026-12-08 19:16:05,718 [INFO] ------- Processing article n. 0: VDMA calls for stronger European wind industry - Windtech International -------
+2026-12-08 19:16:05,782 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMioAFBVV95cUxNTF9sTmgzd0ZHNHBhQmY1LWxHNXF5LWVZZEF6OEZFV1pEQU9CckFtVnVuaGtoaTBBVWhBSTNiUHpiUFc4dDBMVS1NZ3JvOTQ4UTNkRjJaMWRQSDRzczFjekxDREJzZmFJVWVqelk2OGFZbVRvVzF0emd4b3NDbUVjcExVR3Fxa1UtSnhEX0U0dE1iZThXRTQyVlg3NFFJWHo4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:16:06,876 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:16:06,876 [INFO] Resolved Google News URL: https://www.windtech-international.com/industry-news/vdma-calls-for-stronger-european-wind-industry
+2026-12-08 19:16:06,876 [INFO] URL: https://www.windtech-international.com/industry-news/vdma-calls-for-stronger-european-wind-industry
+2026-12-08 19:16:08,160 [INFO] Text length: 1935 chars | source: full
+2026-12-08 19:16:08,160 [INFO] Text preview: The European wind industry needs stronger industrial policies and a reliable domestic market to remain competitive and support Europe's energy security, according to VDMA Power Systems. A new study by...
+2026-12-08 19:16:08,161 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:16:20,704 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: VDMA calls for stronger European wind industry - Windtech In
+2026-12-08 19:16:20,705 [INFO] LLM extracted 1 deals | VDMA calls for stronger European wind industry - W
+2026-12-08 19:16:20,707 [INFO] Not a signed deal — skipping: VDMA calls for stronger European wind industry - Windtech In
+2026-12-08 19:16:20,707 [INFO] ------- Processing article n. 0: Ørsted Offshore Wind Plans Tested by US Policy and Auctions - Energy Digital -------
+2026-12-08 19:16:20,774 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxPU01GNW5WVGYxcWwyLTNpWXo3Wk5UNllNZ1pZcWk4ZXQ1SnNXcXhvQW5qY1VxUVVGRmdWOEFXam5RZ1RUaDluZWZic2hqM3pvdHZWOUZ1SmgtUjhsVVdkS2VFTkhLcEJPclE0dWxUa1hqNU03dEYyNi1DOE42RzZIelZ5TkNPbWwzajM0RV9QVk5tTEZMek4tMEFFaHpfdjRmbWVlVXVLSmtxem9lSEVCdg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:16:21,863 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:16:21,863 [INFO] Resolved Google News URL: https://energydigital.com/renewable-energy/articles/how-orsteds-offshore-wind-plans-overcame-challen
+2026-12-08 19:16:21,863 [INFO] URL: https://energydigital.com/renewable-energy/articles/how-orsteds-offshore-wind-plans-overcame-challenges-in-2026
+2026-12-08 19:16:22,455 [INFO] Text length: 6563 chars | source: full
+2026-12-08 19:16:22,455 [INFO] Text preview: Ørsted has had an eventful 2026. The Scandinavian energy company recently published its results for the year, reflecting on its major milestones.
+Among the highlights were the beginning of commercial ...
+2026-12-08 19:16:22,455 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:16:36,662 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ørsted Offshore Wind Plans Tested by US Policy and Auctions 
+2026-12-08 19:16:36,662 [INFO] LLM extracted 3 deals | Ørsted Offshore Wind Plans Tested by US Policy and
+2026-12-08 19:16:36,669 [INFO] UPDATE: BASF / Ørsted (Germany, 186 MW) — canonical ID: 924
+2026-12-08 19:16:41,677 [INFO] UPDATE: Google / Ørsted (Germany, 50 MW) — canonical ID: 927
+2026-12-08 19:16:46,684 [INFO] UPDATE: Covestro / Ørsted (Germany, None MW) — canonical ID: 923
+2026-12-08 19:16:51,686 [INFO] ------- Processing article n. 3: Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strength -------
+2026-12-08 19:16:51,746 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDM4eE50MS04UFNMTlI2SU5FSXlqRHZVcFE0ZWdoZEVwd0RuMndqUG9RcTlpdmxJQ216b3JwTXRpYnpCSjBrT2QzbDZpTTQ4dDVZdW9OUmMyN1pXVHFvNVBPeHVmdkMydnQxUFNDQU0wbDBuZ0hITG8wUVhEYjR1R0p5V1B1WnkweEhCd0ZUdEtjU0dOVkZyVFMyZUVwQ29JbVZIMWhGNTd5aTgzYklrVmJSSC1qSnhuNWdBaklB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:16:52,818 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:16:52,818 [INFO] Resolved Google News URL: https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further
+2026-12-08 19:16:52,818 [INFO] URL: https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/
+2026-12-08 19:16:52,934 [INFO] Full text skipped (status 403): https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100
+2026-12-08 19:16:52,935 [INFO] Text length: 241 chars | source: fallback
+2026-12-08 19:16:52,935 [INFO] Text preview: Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’ - Energy-Storage.News
+
+Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens ...
+2026-12-08 19:16:52,935 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:16:53,904 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Finland’s Merus Power raises revenue guidance; 100MW BESS de
+2026-12-08 19:16:53,904 [INFO] LLM extracted 1 deals | Finland’s Merus Power raises revenue guidance; 100
+2026-12-08 19:16:53,905 [INFO] Not a signed deal — skipping: Finland’s Merus Power raises revenue guidance; 100MW BESS de
+2026-12-08 19:16:53,905 [INFO] ------- Processing article n. 3: R.Power signs tolling deal with Statkraft for 1 GWh Polish battery - ESS News -------
+2026-12-08 19:16:53,974 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzRqS0JjTVo1elZtZm5JSTluWXI2M0dlZm8tRVhlMXpIMmlJX1hqY2pkS3dFMFRobXI0UEFObGQyUm12UkVsd1psNHpnUGRhM3NiQ0thMnN3VUdLZjF0eTJsYlhUNzNPZGV3QmtrTFkwdjNVa0ZEc2s0Rmc2cTRKYlppWU9MYlg3TFJuUkdoeDl4NnFSLTR1N1NBRDlYM1VJaVNaNDF3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:16:55,069 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:16:55,070 [INFO] Resolved Google News URL: https://www.ess-news.com/2026/12/08/r-power-signs-tolling-deal-with-statkraft-for-1-gwh-polish-batte
+2026-12-08 19:16:55,070 [INFO] URL: https://www.ess-news.com/2026/12/08/r-power-signs-tolling-deal-with-statkraft-for-1-gwh-polish-battery/
+2026-12-08 19:16:55,692 [INFO] Text length: 1578 chars | source: full
+2026-12-08 19:16:55,692 [INFO] Text preview: Statkraft will take over dispatch of a 250 MW / 1 GWh battery that Polish developer R.Power is building in Poland. Under a 10-year tolling agreement announced yesterday, the Norwegian utility will dec...
+2026-12-08 19:16:55,692 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:17:08,682 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: R.Power signs tolling deal with Statkraft for 1 GWh Polish b
+2026-12-08 19:17:08,682 [INFO] LLM extracted 1 deals | R.Power signs tolling deal with Statkraft for 1 GW
+2026-12-08 19:17:08,684 [INFO] Not a signed deal — skipping: R.Power signs tolling deal with Statkraft for 1 GWh Polish b
+2026-12-08 19:17:08,684 [INFO] ------- Processing article n. 3: Apple opens first European Developer Center in Berlin - Cult of Mac -------
+2026-12-08 19:17:08,750 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRUFDb3h0RGVwU2VLMTRZSEtRUndOMkg4LWprWjJiTk1wWXo1dTQ4VXhESXNUU2x5RU50eF9wdDV1aXlKaWppWVExNnN5NkxxMnYwUWZub3ljN2g0cmowUjhHSTBsZzFJY2VoaDNGMVpDZWtIOGd1bg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:17:09,832 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:17:09,833 [INFO] Resolved Google News URL: https://www.cultofmac.com/news/apple-european-developer-center-berlin
+2026-12-08 19:17:09,833 [INFO] URL: https://www.cultofmac.com/news/apple-european-developer-center-berlin
+2026-12-08 19:17:09,957 [INFO] Text length: 7831 chars | source: full
+2026-12-08 19:17:09,957 [INFO] Text preview: Apple opened its first European Developer Center in Berlin, Germany on Tuesday, giving app developers across the continent a new place to learn, experiment and work with the company’s latest technolog...
+2026-12-08 19:17:09,957 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:17:23,788 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple opens first European Developer Center in Berlin - Cult
+2026-12-08 19:17:23,789 [INFO] LLM extracted 1 deals | Apple opens first European Developer Center in Ber
+2026-12-08 19:17:23,802 [INFO] NEW: Apple / EnBW (Germany, 100 MW)
+2026-12-08 19:17:28,809 [INFO] ------- Processing article n. 4: AI’s Energy Problem Starts With Idle GPUs: Four Ways Companies Can Cut Their Foo -------
+2026-12-08 19:17:28,867 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRk14VkRibE9Uc01ITjhNb3JnNy1PdjE1c3NTLURqcFJxdzJRZ3Z6N3lrWmhBcnBNb0tEOUZDdkJjWnppOVlDRlZHUkxWbVhrQTdReTk3Nlk2M2dtVmRMN0hHSl9RaFBKSEZfeHQ5VG1GVVp1XzlvQ1RKUW1GWnFtYlJJb2wwU21HVkdsLUdtWVFxMVJ2UTJQSWhaTm1SX2tSVm9mM2xsZDh1Nmc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:17:29,952 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:17:29,953 [INFO] Resolved Google News URL: https://impakter.com/ai-s-energy-problem-starts-with-idle-gpus-four-ways-companies-can-cut-their-foo
+2026-12-08 19:17:29,953 [INFO] URL: https://impakter.com/ai-s-energy-problem-starts-with-idle-gpus-four-ways-companies-can-cut-their-footprint/
+2026-12-08 19:17:30,368 [INFO] Text length: 6027 chars | source: full
+2026-12-08 19:17:30,368 [INFO] Text preview: Europe’s push for more AI data centres comes with a price tag. A campaign group estimates that tripling the EU’s AI data centre capacity within seven years could add up to €73 billion in energy costs....
+2026-12-08 19:17:30,368 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:17:38,548 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: AI’s Energy Problem Starts With Idle GPUs: Four Ways Compani
+2026-12-08 19:17:38,548 [INFO] LLM extracted 1 deals | AI’s Energy Problem Starts With Idle GPUs: Four Wa
+2026-12-08 19:17:38,550 [INFO] Not a signed deal — skipping: AI’s Energy Problem Starts With Idle GPUs: Four Ways Compani
+2026-12-08 19:17:38,550 [INFO] ------- Processing article n. 4: BKV's $2 Billion Eagle Ford Deal Is Meant to Fund Power Growth. Investors Sold t -------
+2026-12-08 19:17:38,612 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxQdE9fampYMGJESXVGb2cyUkNKb0NtVzIxRHB6bHlQWWNmRGFSbVM5X2hSS01RT1dvLWpneVY2eXBYTW1DbHJjQnR0QUF6RG9QUk1WUW0tT0k1OUpuOXJyMzU0aUFkeWlMbm4wUUlpTkR2Q3hlWl9rakd4OTZhdGdrS1V2VGhodGY1ci14dDVzMG9odDdtNDdXUzB4WmlGR3YxYVZMQ2pZQS0tcHdoM1p1TUZ3aG1mQlNwTXk0VHBCTQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:17:39,697 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:17:39,698 [INFO] Resolved Google News URL: https://energynewsbeat.co/ai/bkvs-2-billion-eagle-ford-deal-is-meant-to-fund-power-growth-investors-
+2026-12-08 19:17:39,698 [INFO] URL: https://energynewsbeat.co/ai/bkvs-2-billion-eagle-ford-deal-is-meant-to-fund-power-growth-investors-sold-the-stock-anyway/
+2026-12-08 19:17:40,411 [INFO] Text length: 8312 chars | source: full
+2026-12-08 19:17:40,411 [INFO] Text preview: BKV expects the deal to more than double its annualized upstream and midstream Adjusted EBITDAX and says that frees money for power growth, including talks with AI and data-center buyers. The assets a...
+2026-12-08 19:17:40,411 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:17:53,625 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: BKV's $2 Billion Eagle Ford Deal Is Meant to Fund Power Grow
+2026-12-08 19:17:53,625 [INFO] LLM extracted 1 deals | BKV's $2 Billion Eagle Ford Deal Is Meant to Fund 
+2026-12-08 19:17:53,626 [INFO] Not a signed deal — skipping: BKV's $2 Billion Eagle Ford Deal Is Meant to Fund Power Grow
+2026-12-08 19:17:53,627 [INFO] ------- Processing article n. 4: Apple opens first European Developer Center in Berlin - Apple Must -------
+2026-12-08 19:17:53,682 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihwFBVV95cUxORzBINENOYkJiYjZ3dnVtWmlSYzg4T1pLQnlFcXlLSS0tY2RNSElrRk5KdWVwaVhZX3YycERWMmFNOU5BdHdGNW5CVW1ORnM4NnUxWEtMY29jbDF1Yngwd0R1aGZhSzJUMkEzTUlWeUFjeXZOMmh5bVVjTHRsdnVZa2htekZ0aUE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:17:54,769 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:17:54,769 [INFO] Resolved Google News URL: https://www.applemust.com/apple-opens-first-european-developer-center-in-berlin/
+2026-12-08 19:17:54,769 [INFO] URL: https://www.applemust.com/apple-opens-first-european-developer-center-in-berlin/
+2026-12-08 19:17:55,068 [INFO] Text length: 3069 chars | source: full
+2026-12-08 19:17:55,068 [INFO] Text preview: Apple opens first European Developer Center in Berlin
+Apple is opening its first ever developer hub in Europe, expanding its Munich engineering hub and investing in more renewable energy across German...
+2026-12-08 19:17:55,068 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:18:08,932 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple opens first European Developer Center in Berlin - Appl
+2026-12-08 19:18:08,932 [INFO] LLM extracted 1 deals | Apple opens first European Developer Center in Ber
+2026-12-08 19:18:08,945 [INFO] UPDATE: Apple / EnBW (Germany, 100 MW) — canonical ID: 2198
+2026-12-08 19:18:13,947 [INFO] ------- Processing article n. 5: Fully electric cars outsell petrol in the EU over a whole year for the first tim -------
+2026-12-08 19:18:14,010 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTJCeXZTQnlqMWJHeUlYMHVvcXFfWWJTcGhEbHJJMFNJSmk2VWQ1WVBLbi1UVmF4SW1NVktCN3E4R3ZrTUlMVjdCd2MzczVOem5VeDNHVlkzV1EyZUE1RkdnbzdocDFSLWdGSTh3MGJkdXRlVVBnLXBBR1MzZE1sekxsYnlZbEoxRU5nbFptY2pmb1hqMk5LM2tob2NIdjJuM0VWZXI2eTN4QmJKS2dfLTJiYU5UZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:18:15,074 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:18:15,075 [INFO] Resolved Google News URL: https://www.renewableenergymagazine.com/electric_hybrid_vehicles/fully-electric-cars-outsell-petrol-
+2026-12-08 19:18:15,075 [INFO] URL: https://www.renewableenergymagazine.com/electric_hybrid_vehicles/fully-electric-cars-outsell-petrol-in-the-20261208
+2026-12-08 19:18:15,369 [INFO] Text length: 2268 chars | source: full
+2026-12-08 19:18:15,370 [INFO] Text preview: Ember’s Ember's Electric Vehicle (EV) Sales Data Tracker shows that battery electric vehicles (BEVs) took nearly a quarter (23 percent) of EU new car registrations in the 12 months to October 2026, ov...
+2026-12-08 19:18:15,370 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:18:23,416 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Fully electric cars outsell petrol in the EU over a whole ye
+2026-12-08 19:18:23,417 [INFO] LLM extracted 1 deals | Fully electric cars outsell petrol in the EU over 
+2026-12-08 19:18:23,435 [INFO] Not a signed deal — skipping: Fully electric cars outsell petrol in the EU over a whole ye
+2026-12-08 19:18:23,436 [INFO] ------- Processing article n. 5: Brazil's H2X eyes preferential e-methanol pricing for early bunker buyers - http -------
+2026-12-08 19:18:23,501 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHJtSVlSQmdLSF9BbGV3RWQxZlA4SWt5QlpZaFlELWRURVBvSk45cGRvUm42RWI4bUhidUlKM1h1bGdVUHNfRGUyLUNNTl9QRGg5azVqWFJuTVJPT21PT05aNzhMVmpKR3hiZnhmQkdqVDVocnc4dWI2YjBKdzl4OFpXZGY1eHNocUVKTllVOTV2N2xtZ0JkalpPVjdmTDFmdEhmM3J0RXBCNGR1?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:18:24,584 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:18:24,584 [INFO] Resolved Google News URL: https://www.engine.online/news/brazils-h2x-eyes-preferential-e-methanol-pricing-for-early-bunker-buy
+2026-12-08 19:18:24,584 [INFO] URL: https://www.engine.online/news/brazils-h2x-eyes-preferential-e-methanol-pricing-for-early-bunker-buyers-852d
+2026-12-08 19:18:24,734 [INFO] Text length: 5363 chars | source: full
+2026-12-08 19:18:24,734 [INFO] Text preview: Brazil's H2X eyes preferential e-methanol pricing for early bunker buyers
+H2X is targeting a selling price of €1,100-1,600/mt ($1,195-1,738/mt) for e-methanol under long-term offtake agreements, with ...
+2026-12-08 19:18:24,734 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:18:38,655 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Brazil's H2X eyes preferential e-methanol pricing for early 
+2026-12-08 19:18:38,655 [INFO] LLM extracted 1 deals | Brazil's H2X eyes preferential e-methanol pricing 
+2026-12-08 19:18:38,656 [INFO] Not a signed deal — skipping: Brazil's H2X eyes preferential e-methanol pricing for early 
+2026-12-08 19:18:38,656 [INFO] ------- Processing article n. 5: Air Europa A350 Order: 20 More A350-900s Take the Total to 40 - MiGFlug -------
+2026-12-08 19:18:38,727 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMinAFBVV95cUxQT1hkNkZXSGxwWE9JUTRsZmYtOXFYX0hDWDE1RzB4eFlaMjczYWNqcWxFYzZVekVKcVl1MGRrMVZIUE1oR3VieW5xSUJyTTJpMFN3YUxNbE9zOEtiSkpTcTZIeXNIQ3B5Wkp2UTVOOFNldlFKaVE5Z0tWWndTMDlHd0dmTjlnX280WkEzS0V2QVQxMEQyTHVqWGdIdDU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:18:39,801 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:18:39,801 [INFO] Resolved Google News URL: https://migflug.com/afterburner/fr/air-europa-a350-900-order-40-aircraft-options-exercised-2026/
+2026-12-08 19:18:39,801 [INFO] URL: https://migflug.com/afterburner/fr/air-europa-a350-900-order-40-aircraft-options-exercised-2026/
+2026-12-08 19:18:39,883 [INFO] Full text skipped (status 403): https://migflug.com/afterburner/fr/air-europa-a350-900-order-40-aircraft-options
+2026-12-08 19:18:39,883 [INFO] Text length: 155 chars | source: fallback
+2026-12-08 19:18:39,883 [INFO] Text preview: Air Europa A350 Order: 20 More A350-900s Take the Total to 40 - MiGFlug
+
+Air Europa A350 Order: 20 More A350-900s Take the Total to 40 &nbsp;&nbsp; MiGFlug...
+2026-12-08 19:18:39,883 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:18:53,601 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Air Europa A350 Order: 20 More A350-900s Take the Total to 4
+2026-12-08 19:18:53,601 [INFO] LLM extracted 1 deals | Air Europa A350 Order: 20 More A350-900s Take the 
+2026-12-08 19:18:53,603 [INFO] Not a signed deal — skipping: Air Europa A350 Order: 20 More A350-900s Take the Total to 4
+2026-12-08 19:18:53,603 [INFO] ------- Processing article n. 5: Apple opens its first European Developer Center in Berlin - Mezha -------
+2026-12-08 19:18:53,688 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihgFBVV95cUxOcEpVWWI3dlNJbVJVZVV0ckxQNUpxZ196UlpjUEJ0UXBiSW9aeGczZmFHMEtVOVZFaEVYS29Cd2dkUVJjalRQVU5NalR6Mk9tR0JVckZHY3hoZzljUWVZRTJhdmVORUNpcXlPWXhNemdGR3R3Yl9uR1N0WGNXVm1nYmlqSVZiUdIBiwFBVV95cUxQMTc4T2ZmOWd2SmJobWx1MGcybkhUakwtc0FNaUlzWjd4dUVzVjY1Yk9IbkhqLTNrMnB5UUc4OWstZ2JUSE9fb2tuTHpOV0VONDhNYnA0VVVSdG9BZjFhaEZqRm9vT3Nxa3luV0h3a3RkSGFNT09yMzc0cEdkRno5X1RPMmY0Z1podVY4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:18:54,755 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:18:54,756 [INFO] Resolved Google News URL: https://mezha.ua/en/news/pershiy-u-yevropi-centr-dlya-rozrobnikiv-apple-318041/
+2026-12-08 19:18:54,756 [INFO] URL: https://mezha.ua/en/news/pershiy-u-yevropi-centr-dlya-rozrobnikiv-apple-318041/
+2026-12-08 19:18:54,903 [INFO] Full text skipped (status 403): https://mezha.ua/en/news/pershiy-u-yevropi-centr-dlya-rozrobnikiv-apple-318041/
+2026-12-08 19:18:54,903 [INFO] Text length: 143 chars | source: fallback
+2026-12-08 19:18:54,904 [INFO] Text preview: Apple opens its first European Developer Center in Berlin - Mezha
+
+Apple opens its first European Developer Center in Berlin &nbsp;&nbsp; Mezha...
+2026-12-08 19:18:54,904 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:19:08,666 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple opens its first European Developer Center in Berlin - 
+2026-12-08 19:19:08,667 [INFO] LLM extracted 1 deals | Apple opens its first European Developer Center in
+2026-12-08 19:19:08,672 [INFO] Not a signed deal — skipping: Apple opens its first European Developer Center in Berlin - 
+2026-12-08 19:19:08,672 [INFO] ------- Processing article n. 5: French Lithium Project Aims to Power 800,000 EVs Annually - Fuel Cells Works -------
+2026-12-08 19:19:08,735 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZk0zSndHQUszTG9Wdm1SU0J0dnFJQXpGVnA4TEtlOXpWLWt3dFctaFlPRHEyLWtzdmFUYi1nb2tDcTJ1YjFHWXhDenRabzFvY3VCa1pndHg3NFh4R19odkhWZk9iSzJVQWsyckpUcURMa0ZHaGx3RGczRUF5NUxObVhkWHY2SFF4Yl9naHE5WDdvNFVkNnNVOG9lZ1JWanhhT1RCc1FuN1hOTXNCWVZ2SGdJWWNUOW1TZFBUdGdsRGF1Y09UYjEyUXVPUVE4aDJmZmxFZVI1SDV6aHgxYVh5OGhfMkM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:19:09,822 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:19:09,822 [INFO] Resolved Google News URL: https://fuelcellsworks.com/2026/12/08/battery/renault-backed-french-lithium-project-targets-800-000-
+2026-12-08 19:19:09,822 [INFO] URL: https://fuelcellsworks.com/2026/12/08/battery/renault-backed-french-lithium-project-targets-800-000-electric-cars-a-year-after-1-8bn-feasibility-study
+2026-12-08 19:19:12,816 [INFO] Text length: 31 chars | source: full
+2026-12-08 19:19:12,816 [INFO] Text preview: December 8, 2026 at 8:53 AM EDT...
+2026-12-08 19:19:12,816 [INFO] Text too short (31 chars) — skipping: French Lithium Project Aims to Power 800,000 EVs Annually - 
+2026-12-08 19:19:12,816 [INFO] ------- Processing article n. 5: Uzbekistan prepares two solar plants with TotalEnergies, including a 65 MW proje -------
+2026-12-08 19:19:12,888 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTZPb0syUjdmNU5pUE14WUM4bkFkV1h4cldvZ2tPS3dTdWN0ekRtVkVScWZ5ckxTTmxFcUF6SFE3V1VtNGpCMzdmXzRaUEdNeHhrLWZib0NxQzM1dHMzTkMzaEhTWVF6bk9SNkFnWnNfYWhZSEdFMDNqamY5djItTXNCcE5hYV9xSUhnWDVTTWljWTR2c0RrQlc0MlZhTUtTUHlLa0o3ZGlJaEk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:19:13,966 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:19:13,967 [INFO] Resolved Google News URL: https://energynews.pro/en/uzbekistan-prepares-two-solar-plants-with-totalenergies-including-a-65-mw-
+2026-12-08 19:19:13,967 [INFO] URL: https://energynews.pro/en/uzbekistan-prepares-two-solar-plants-with-totalenergies-including-a-65-mw-project
+2026-12-08 19:19:14,424 [INFO] Text length: 54 chars | source: full
+2026-12-08 19:19:14,424 [INFO] Text preview: Your browser is being verified
+Consulting the crowd......
+2026-12-08 19:19:14,424 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:19:23,463 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Uzbekistan prepares two solar plants with TotalEnergies, inc
+2026-12-08 19:19:23,463 [INFO] LLM extracted 1 deals | Uzbekistan prepares two solar plants with TotalEne
+2026-12-08 19:19:23,471 [INFO] Not a signed deal — skipping: Uzbekistan prepares two solar plants with TotalEnergies, inc
+2026-12-08 19:19:23,471 [INFO] ------- Processing article n. 5: India and the European Union Are Set to Sign a Trade Deal on Dec. 16 - Vinetur -------
+2026-12-08 19:19:23,529 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVVpS25KS0pvVEZkX25TUzhJcXQwTzRtT3JIS2Y3SlJwZHpnU0VoTDZXc2hOdXFPNmFJOWF4ckF5aWJ5bkZVRDNjeC1tSzluSExWU3pSNVJNLUozUU95S0JHS1FSbWpJNTZkWjZhdU9BajhPQUpKc1VCZ29saWo0UkF5QnEtTmRwa21ONW1KT20zWGpnZVhOSXhBbWYzWnB4MkhUYTFvTEc4ZkVGNUhKZ1JkdkrSAboBQVVfeXFMT0NRakMwMjF5Tl9uaU5nTGhiRWpwSWMtaHJQbGhqTlh1VGFjY0pkMFBFdEJYcjFUQmVaNzZLNWZ0TXV4cHV0NnUxRkd6UFBhRnBlRS1HSWFxM21JX003dFcwVXBrcF81UFNtenZ5UzdTSkNkUHVhTGtBQWJXdE5BRDlwUjBiQWZCV0lrS1FYWEIzR3VvTVQzN3NhcC1TMDBNZHBfYlhORVJaUTNNVzZNbzNoMzIyQjJMX1NB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:19:24,637 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:19:24,638 [INFO] Resolved Google News URL: https://www.vinetur.com/en/20261208112776/india-and-the-european-union-are-set-to-sign-a-trade-deal-
+2026-12-08 19:19:24,638 [INFO] URL: https://www.vinetur.com/en/20261208112776/india-and-the-european-union-are-set-to-sign-a-trade-deal-on-dec-16.html
+2026-12-08 19:19:25,129 [INFO] Text length: 5476 chars | source: full
+2026-12-08 19:19:25,129 [INFO] Text preview: India and the European Union Are Set to Sign a Trade Deal on Dec. 16
+The agreement, which still requires ratification, would eliminate tariffs on nearly $33 billion in Indian exports to the bloc
+Tuesd...
+2026-12-08 19:19:25,129 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:19:38,508 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India and the European Union Are Set to Sign a Trade Deal on
+2026-12-08 19:19:38,509 [INFO] LLM extracted 1 deals | India and the European Union Are Set to Sign a Tra
+2026-12-08 19:19:38,510 [INFO] Not a signed deal — skipping: India and the European Union Are Set to Sign a Trade Deal on
+2026-12-08 19:19:38,510 [INFO] ------- Processing article n. 5: Venture Global Rises 71.4% YTD: Is It the Right Time to Buy? - TradingView -------
+2026-12-08 19:19:38,571 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWxfN2JVXzM3dWVDRnl3WHZDNGtiYnIwaHN4TDlNX0lKSjYzajI0eXNqNExydlRpZExBRm1NVkZ1aEh6OHNObktVNnZCa1JPUFVkY2RLYm1WRWtLNmJxY0ZJbXpwbnZOUk9KVE5vbjJJUjRpdEY0cHBlRmtOUjE1RUZTOGlFOGdSQ08waXR2MkNQQ1AxeGNGaXBzaXdwQnpqU2JVSEd5Z1B1T0g3UzVleEtIQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:19:39,642 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:19:39,643 [INFO] Resolved Google News URL: https://www.tradingview.com/news/zacks:6e9eb5996094b:0-venture-global-rises-71-4-ytd-is-it-the-right
+2026-12-08 19:19:39,643 [INFO] URL: https://www.tradingview.com/news/zacks:6e9eb5996094b:0-venture-global-rises-71-4-ytd-is-it-the-right-time-to-buy/
+2026-12-08 19:19:39,829 [INFO] Text length: 6755 chars | source: full
+2026-12-08 19:19:39,829 [INFO] Text preview: Venture Global Rises 71.4% YTD: Is It the Right Time to Buy?
+Venture Global, Inc. VG is a leading U.S.-based exporter of liquefied natural gas (LNG) and operates multiple LNG export projects in Louisi...
+2026-12-08 19:19:39,829 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:19:53,356 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Venture Global Rises 71.4% YTD: Is It the Right Time to Buy?
+2026-12-08 19:19:53,356 [INFO] LLM extracted 1 deals | Venture Global Rises 71.4% YTD: Is It the Right Ti
+2026-12-08 19:19:53,366 [INFO] Not a signed deal — skipping: Venture Global Rises 71.4% YTD: Is It the Right Time to Buy?
+2026-12-08 19:19:53,366 [INFO] ------- Processing article n. 5: India to assess trade deals with Canada, US and EU on country-specific outcomes: -------
+2026-12-08 19:19:53,429 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX0hMcGhMLS1vSG9menNrWXBYZ1RzWkNMZUtCaFp2R3lJZC05UkJPM1hURE1MUHBZUDhMd1R2cmp4bkF6RHE5N0pxd2dIMmR5R1J1dk5uNHZocTNRTl92ODBnTXl6b29HdXFYV19pWkh6Q2I3U3d2T1V1VmljWXdFN1hGYzkwTjJhUzhseEp5OU5zSGxYWVpRSExFbkY1X1VOU2I1S1JENFFUTEtBbHRpMlJ4QUo0Z2N0Z2tMc09DZzFUWmZEU1VPVzh5eHFiZ3NMOEw4dmJ1S3Q0N0FaM0pELXNrU0lRd0NnWVHSAe8BQVVfeXFMTUxhY083MWZ6LW1vTnZyUU9HblRBM1FidU9UU2tGR3VlQi1JNTFOWXpSQkwzeUREX0l4cHZ0MUhBczctTE1JVnFsSUtacmdOVVR0RkttaGVfSkttUC1ObTBXQUNfQUNzak01TGdXTTJGN0FGaVZMcmFQRHJBQnVQaGNqcDFEbkE2TzNLWjMyWHRBUndzNFM0Mkh5d0JQcEluZEVLOVpKeVhIbnFiOVpLUzVrNTV5V1FFYlZUNG84LWQ0aEEtOUVJUktXTWFxOTBxc0JPMGdWR1N6ekZfUU9mSFJYYk83V2tnZVhDMm0xcVU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:19:54,523 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:19:54,523 [INFO] Resolved Google News URL: https://government.economictimes.indiatimes.com/news/economy/india-to-assess-trade-deals-with-canada
+2026-12-08 19:19:54,523 [INFO] URL: https://government.economictimes.indiatimes.com/news/economy/india-to-assess-trade-deals-with-canada-us-and-eu-on-country-specific-outcomes-gtri/136549145
+2026-12-08 19:19:55,381 [INFO] Text length: 6461 chars | source: full
+2026-12-08 19:19:55,381 [INFO] Text preview: PM Modi to visit the US, Canada and Belgium from December 10 to 16 for the G20 summit and bilateral engagements. India's trade deals with Canada, the US and the European Union will be assessed on coun...
+2026-12-08 19:19:55,381 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:20:09,060 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India to assess trade deals with Canada, US and EU on countr
+2026-12-08 19:20:09,060 [INFO] LLM extracted 1 deals | India to assess trade deals with Canada, US and EU
+2026-12-08 19:20:09,078 [INFO] Not a signed deal — skipping: India to assess trade deals with Canada, US and EU on countr
+2026-12-08 19:20:09,078 [INFO] ------- Processing article n. 5: GeoKiln and VOLT MDC Sign LOI for Potential 100 MW Data Center Power Purchase -  -------
+2026-12-08 19:20:09,142 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5gFBVV95cUxQY2NzSExwX2Q4c3RWQ3dYMG5xT3psem1UQUlsbUVBN1pNX3VmU0hMWXV4Qm4tdm15eXZKaEozc0FEaVZpRmJYN1NqcDBfeGFQWkI2R0lLQmRlMHlJanlyMUM3Wm9LLW9SYVdIRFlkVHZFNXEwMFc4SXkzWWlZNkZPV19KelU5TmVPRGYxbkJucURZWWxUMFprczFoeXlxYk9Lb2hVLXU0Vmhabmh4dmdHZjZCMzRoX29XSGRVR01md2t0OHZwdjFWLVVxRFozTDVzdzFQM2QtZTVqWHZJcHh4LTFOR2Nod9IB6wFBVV95cUxQVm1reHJVVFpZUGNja3UxYm9iUVphY0dLMXQ0ZmtYdFJIUHJVRzhRTk1OWWhBNFNsOE4xcUZqTE9xREF5Y1NDNnNUM21WTjVNLV80VkVtLS05a05OMHA0NlM2R1FIUnp4OGZ0aEotemxuOGFwVEUzZDI4MHR4OURCakNHT2FFLVRHZTNxa0NvckQ0Vndya1B2djFFbEVEdThtYkpycFdBaUpDMlhaS2J5NVlBNG9LMDdZN0pCTXlvbVRGUzlPU0MwcjR4Und0RlNtVkZsX1NBRUYwZVlXUmthbGxXclcwdVhPWFc4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:20:10,239 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:20:10,240 [INFO] Resolved Google News URL: https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/geokiln-and-volt-mdc-sign-loi-for-
+2026-12-08 19:20:10,240 [INFO] URL: https://www.manilatimes.net/2026/12/08/tmt-newswire/globenewswire/geokiln-and-volt-mdc-sign-loi-for-potential-100-mw-data-center-power-purchase/2485716
+2026-12-08 19:20:10,703 [INFO] Text length: 4132 chars | source: full
+2026-12-08 19:20:10,703 [INFO] Text preview: The Mid-Atlantic project would generate electricity on site from hydrogen made underground for a modular data campus
+HOUSTON, Dec. 08, 2026 (GLOBE NEWSWIRE) -- GeoKiln Energy Innovation and VOLT MDC t...
+2026-12-08 19:20:10,703 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:20:23,643 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: GeoKiln and VOLT MDC Sign LOI for Potential 100 MW Data Cent
+2026-12-08 19:20:23,644 [INFO] LLM extracted 1 deals | GeoKiln and VOLT MDC Sign LOI for Potential 100 MW
+2026-12-08 19:20:23,645 [INFO] Not a signed deal — skipping: GeoKiln and VOLT MDC Sign LOI for Potential 100 MW Data Cent
+2026-12-08 19:20:23,645 [INFO] ------- Processing article n. 5: CORPWATCH: Ghana's record $298mn 'Power IPO' asks local savers to buy into the p -------
+2026-12-08 19:20:23,705 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTZwaVdOMmkzdlhEZ1hNQi1velNJOV81QUpTREk1MEFGLVR4S25jVnlqU2VYaGl6MmN6SkRJT0FQWXpkcGkxVElJdnAyVHdSSmdwbEI1RV85RmpieVZaamlEOUlhVjF5NjByZ2E3VUtMbUdFRm1MMkRaLWJ4MFotTVBlN0dWSHdxdUhISHh0SnhhbHNrNkZvb3BxU2JFS0V4dXIxTVM0bW1yUTFsZFREZElsZGR0aE9Tb3V0X0VJcGRWR0lNbkEwQ3dQakJCaGp5QlFWTkFxdjA0UQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:20:24,793 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:20:24,793 [INFO] Resolved Google News URL: https://www.intellinews.com/corpwatch-ghanas-record-298mn-power-ipo-asks-local-savers-to-buy-into-th
+2026-12-08 19:20:24,793 [INFO] URL: https://www.intellinews.com/corpwatch-ghanas-record-298mn-power-ipo-asks-local-savers-to-buy-into-the-power-plants-the-state-struggled-to-pay/
+2026-12-08 19:20:25,905 [INFO] Text length: 5738 chars | source: full
+2026-12-08 19:20:25,905 [INFO] Text preview: Ghanaian savers are being asked to put up to GHS3.57bn ($298mn) into power plants the state struggled for years to pay, in what would be Ghana’s largest-ever initial public offering.
+Chai Energy PLC, ...
+2026-12-08 19:20:25,905 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:20:39,090 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: CORPWATCH: Ghana's record $298mn 'Power IPO' asks local save
+2026-12-08 19:20:39,091 [INFO] LLM extracted 1 deals | CORPWATCH: Ghana's record $298mn 'Power IPO' asks 
+2026-12-08 19:20:39,097 [INFO] Not a European deal — skipping: Cenpower / Electricity Company of Ghana (ECG) (Ghana, 375 MW)
+2026-12-08 19:20:39,097 [INFO] ------- Processing article n. 5: Apple Developer Center Berlin, opened December 8, 2026 - Meteora Web -------
+2026-12-08 19:20:39,159 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFpvRGt4M1g3NUdKNzhqVXp1OXlHRXBrLUd3cFQ1ZzFqT3YzNERDdm1YTF9STTUwMm9rVl9LTWRLY2FmS0ZpVnN3R2hRSURUWGV3dHFqZ0lKcm1zWWV3am5mSlZ2bXpraW95RmVONWlpVExtMTQwUkZxb3ZMUS1jNzRHRW1ueDZOYks3ejZQb2w?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:20:40,246 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:20:40,246 [INFO] Resolved Google News URL: https://meteoraweb.com/en/news/apple-opens-first-european-developer-center-berlin-mitte
+2026-12-08 19:20:40,247 [INFO] URL: https://meteoraweb.com/en/news/apple-opens-first-european-developer-center-berlin-mitte
+2026-12-08 19:20:41,041 [INFO] Text length: 105 chars | source: full
+2026-12-08 19:20:41,041 [INFO] Text preview: Un attimo, stiamo caricando la paginaâ¦
+Per vedere questa pagina servono i cookie attivi.
+Torna alla home...
+2026-12-08 19:20:41,041 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:20:53,762 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple Developer Center Berlin, opened December 8, 2026 - Met
+2026-12-08 19:20:53,763 [INFO] LLM extracted 1 deals | Apple Developer Center Berlin, opened December 8, 
+2026-12-08 19:20:53,764 [INFO] Not a signed deal — skipping: Apple Developer Center Berlin, opened December 8, 2026 - Met
+2026-12-08 19:20:53,764 [INFO] ------- Processing article n. 5: EIB lends €210m for first phase of Zeevonk wind farm - Utilities Middle East -------
+2026-12-08 19:20:53,820 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GQ3BqN3VwNW1wVlJUaEVzYU40OG9SYzJFdEU0aUV2LW1BZ20wNWQ2TEFCZFVFa3RyX0JfMkJwQjhvazZHbmdZOXlyYzdhWnhKSWljdjFqd1V5Zy1kaVJqdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:20:54,902 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:20:54,903 [INFO] Resolved Google News URL: https://www.utilities-me.com/news/eib-backs-zeevonk
+2026-12-08 19:20:54,903 [INFO] URL: https://www.utilities-me.com/news/eib-backs-zeevonk
+2026-12-08 19:20:54,997 [INFO] Full text skipped (status 405): https://www.utilities-me.com/news/eib-backs-zeevonk
+2026-12-08 19:20:54,997 [INFO] Text length: 165 chars | source: fallback
+2026-12-08 19:20:54,997 [INFO] Text preview: EIB lends €210m for first phase of Zeevonk wind farm - Utilities Middle East
+
+EIB lends €210m for first phase of Zeevonk wind farm &nbsp;&nbsp; Utilities Middle East...
+2026-12-08 19:20:54,998 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:21:08,566 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EIB lends €210m for first phase of Zeevonk wind farm - Utili
+2026-12-08 19:21:08,566 [INFO] LLM extracted 1 deals | EIB lends €210m for first phase of Zeevonk wind fa
+2026-12-08 19:21:08,567 [INFO] Not a signed deal — skipping: EIB lends €210m for first phase of Zeevonk wind farm - Utili
+2026-12-08 19:21:08,567 [INFO] ------- Processing article n. 5: UK data centre plans could use half the country's electricity, study warns - Pas -------
+2026-12-08 19:21:08,622 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxNZW9BcjV2WDYxb2N3WmdXN1JmUHBKa1hieS0yOXRtY0tzSHJXLUlCMnlTSTdQeUJqTnNXOTc2dzlRV0p1djNjQ0RDZ0wyX1FqcnNCT21TWmhhV2g2aTNiUGNIWWxzUlRUb29tZzcxOE1WTWc0SG4xLXpsUnI0dmNWbVQxMTF5RnF6MEdNOXJoZ3QwOUlzd2NIbTVR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:21:09,710 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:21:09,711 [INFO] Resolved Google News URL: https://pasqualepillitteri.it/en/news/40637/uk-data-centre-plans-electricity-emissions-ireland
+2026-12-08 19:21:09,711 [INFO] URL: https://pasqualepillitteri.it/en/news/40637/uk-data-centre-plans-electricity-emissions-ireland
+2026-12-08 19:21:10,523 [INFO] Text length: 12009 chars | source: full
+2026-12-08 19:21:10,523 [INFO] Text preview: UK data centre plans could use half the country's electricity, study warns
+Planned sites would lift UK data centre demand from 12.5 to about 165 TWh a year and emissions to 32 million tonnes. Ireland'...
+2026-12-08 19:21:10,523 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:21:23,499 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: UK data centre plans could use half the country's electricit
+2026-12-08 19:21:23,499 [INFO] LLM extracted 1 deals | UK data centre plans could use half the country's 
+2026-12-08 19:21:23,501 [INFO] Not a signed deal — skipping: UK data centre plans could use half the country's electricit
+2026-12-08 19:21:23,501 [INFO] ------- Processing article n. 5: Ubombo Sugar - businessfocusmagazine.com -------
+2026-12-08 19:21:23,563 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihAFBVV95cUxNcWl6QUpuM0VYNXZELWo2OHBnSFh2RnBnaGNUVVE1WXAtZDBYeThuMzl0LTZmb2lJQzhjZzJvREhoakRJZ0h6NnpzV2thZ2gyV1k4Wm5WMDBxcFB0NEgtcFJOb3FGTllOQTM3OGxFSjVvZHJ6dmRlQWEtRDMxYjAzOXd3S0o?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:21:24,649 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:21:24,650 [INFO] Resolved Google News URL: https://businessfocusmagazine.com/2026/12/08/ubombo-sugar-building-on-success/
+2026-12-08 19:21:24,650 [INFO] URL: https://businessfocusmagazine.com/2026/12/08/ubombo-sugar-building-on-success/
+2026-12-08 19:21:25,348 [INFO] Text length: 7204 chars | source: full
+2026-12-08 19:21:25,349 [INFO] Text preview: Success is more than just maintaining performance for Ubombo Sugar. The Eswatini-based sugar and electricity producer is looking to build on it.
+Part of the Illovo Sugar Africa Group, Ubombo operates ...
+2026-12-08 19:21:25,349 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:21:38,797 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ubombo Sugar - businessfocusmagazine.com
+2026-12-08 19:21:38,797 [INFO] LLM extracted 1 deals | Ubombo Sugar - businessfocusmagazine.com
+2026-12-08 19:21:38,799 [INFO] Not a European deal — skipping: Eswatini Electricity Company / Ubombo Sugar (Eswatini, 40 MW)
+2026-12-08 19:21:38,799 [INFO] ------- Processing article n. 5: India's clean energy transition outpacing law, creating disputes with no ready a -------
+2026-12-08 19:21:38,876 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1wFBVV95cUxPejJBZDFweXF1MXRURGloaUNpMkhmZmxIaVJ0WmhOdnhWODdrMUtrYXdPeTg3WHI1SGpsNnRRT2dXWDY1NnNKbjBaTlV4RDBMbDVxb0Fyb3NvQzBJRzdGQko4bzJNNW52Wmd1OWxROTY1RU1rNVpub19LWWliWHlUTzZDUmtEeGJIa2JXZ3duZFJCSUJGc2NyTHhqU3NMNVFpNWNVUGhOdFA4WDZ1cTBkRzdXaXRvR1pBeE9KWHlXT2FQMW4yaVpVbUxIa3hsbVdkRGVoNDFsdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:21:39,949 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:21:39,950 [INFO] Resolved Google News URL: https://www.indiasnews.net/news/279490920/india-clean-energy-transition-outpacing-law-creating-dispu
+2026-12-08 19:21:39,950 [INFO] URL: https://www.indiasnews.net/news/279490920/india-clean-energy-transition-outpacing-law-creating-disputes-with-no-ready-answers-cji-surya-kant
+2026-12-08 19:21:40,845 [INFO] Text length: 4597 chars | source: full
+2026-12-08 19:21:40,845 [INFO] Text preview: New Delhi [India], December 8 (ANI): Chief Justice of India (CJI), Justice Surya Kant, on Monday said India's transition towards clean energy was creating complex legal questions for which existing la...
+2026-12-08 19:21:40,845 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:21:53,661 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India's clean energy transition outpacing law, creating disp
+2026-12-08 19:21:53,661 [INFO] LLM extracted 1 deals | India's clean energy transition outpacing law, cre
+2026-12-08 19:21:53,668 [INFO] Not a signed deal — skipping: India's clean energy transition outpacing law, creating disp
+2026-12-08 19:21:53,668 [INFO] ------- Processing article n. 5: Fervo Energy Opens Utah Geothermal Plant With Google Deal - JournalArta -------
+2026-12-08 19:21:53,745 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxOalpNNEQ3VzVDRUo2MkhtTkRkMXJ0VG5QSUV6Y2xjS1hqZ01FcU5waHJRdkMtZGdmUlBPalpfNlhxNjhOWG8yU2p6Y01McUZrX3FJeWwtdDU5TGh3VmVEZzU3X3gtUVlxYnlDeF9tRXd6VzI5SnFOUmhiTE9WZDBDLUhmRDdTVTVRZ1RGVno1QlNQbVk5S1dYcEg2azN0emoxSV9ESFJTRVM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:21:54,847 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:21:54,848 [INFO] Resolved Google News URL: https://journalarta.com/en/2026/12/08/billion-clean-energy-fervo-opens-utah-geothermal-plant-google-
+2026-12-08 19:21:54,848 [INFO] URL: https://journalarta.com/en/2026/12/08/billion-clean-energy-fervo-opens-utah-geothermal-plant-google-deal/
+2026-12-08 19:21:55,261 [INFO] Text length: 5461 chars | source: full
+2026-12-08 19:21:55,262 [INFO] Text preview: Fervo Energy Opens Utah Geothermal Plant With Google Deal
+Fervo Energy began commercial operations at its Cape Station geothermal plant in Utah on September 30. The company, valued at about $3 billion...
+2026-12-08 19:21:55,262 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:22:09,749 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Fervo Energy Opens Utah Geothermal Plant With Google Deal - 
+2026-12-08 19:22:09,749 [INFO] LLM extracted 1 deals | Fervo Energy Opens Utah Geothermal Plant With Goog
+2026-12-08 19:22:09,751 [INFO] Not a European deal — skipping: Google / Fervo Energy (United States, 396 MW)
+2026-12-08 19:22:09,751 [INFO] ------- Processing article n. 5: EFTA pact unlikely to trigger immediate boom in European cosmetics sales in Indi -------
+2026-12-08 19:22:10,225 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmtqdDRRRXVvSW1PYlZXd1NHTnNldzE2akhudEx1Qk8tdllxMUxMa1dwaS1DRnAzQ1o1QkRicHlPZUhFLVQxY1hJYWxwaVVyYVI4TVZCVFJ1cW5fNUs0bE1xcGxrVG1RS2ptZGVLQk51Q2tuTFd6anZ0NFVpcnFhcTZDWkxlSFlXajJuRHV6Z0lTUWRGeERWNlpOWjhTWmVMMXlzYTktcmNhb3RKWFVIbmFJS3JaMVdfN3Jzc1NCNjBMUlRnLVZaRk1HSHZCOHlMTGkzdg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-08 19:22:10,226 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmtqdDRRRXVvSW1PYlZXd1NHTnNldzE2akhudEx1Qk8tdll
+2026-12-08 19:22:10,226 [INFO] URL: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmtqdDRRRXVvSW1PYlZXd1NHTnNldzE2akhudEx1Qk8tdllxMUxMa1dwaS1DRnAzQ1o1QkRicHlPZUhFLVQxY1hJYWxwaVVyYVI4TVZCVFJ1cW5fNUs0bE1xcGxrVG1RS2ptZGVLQk51Q2tuTFd6anZ0NFVpcnFhcTZDWkxlSFlXajJuRHV6Z0lTUWRGeERWNlpOWjhTWmVMMXlzYTktcmNhb3RKWFVIbmFJS3JaMVdfN3Jzc1NCNjBMUlRnLVZaRk1HSHZCOHlMTGkzdg?oc=5
+2026-12-08 19:22:10,427 [WARNING] discarding data: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmtqdDRRRXVvSW1PYlZXd1NHTnNldzE2akhudEx1Qk8tdllxMUxMa1dwaS1DRnAzQ1o1QkRicHlPZUhFLVQxY1hJYWxwaVVyYVI4TVZCVFJ1cW5fNUs0bE1xcGxrVG1RS2ptZGVLQk51Q2tuTFd6anZ0NFVpcnFhcTZDWkxlSFlXajJuRHV6Z0lTUWRGeERWNlpOWjhTWmVMMXlzYTktcmNhb3RKWFVIbmFJS3JaMVdfN3Jzc1NCNjBMUlRnLVZaRk1HSHZCOHlMTGkzdg?oc=5
+2026-12-08 19:22:10,428 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMmtqdDRRRXVvSW1PYlZXd1NHTnN
+2026-12-08 19:22:10,428 [INFO] Text length: 245 chars | source: fallback
+2026-12-08 19:22:10,428 [INFO] Text preview: EFTA pact unlikely to trigger immediate boom in European cosmetics sales in India: LVMH executive - India's News.Net
+
+EFTA pact unlikely to trigger immediate boom in European cosmetics sales in India:...
+2026-12-08 19:22:10,428 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:22:23,355 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EFTA pact unlikely to trigger immediate boom in European cos
+2026-12-08 19:22:23,355 [INFO] LLM extracted 1 deals | EFTA pact unlikely to trigger immediate boom in Eu
+2026-12-08 19:22:23,391 [INFO] Not a signed deal — skipping: EFTA pact unlikely to trigger immediate boom in European cos
+2026-12-08 19:22:23,391 [INFO] ------- Processing article n. 5: Greenvolt Next has 12-MWp-plus solar portfolio for Romanian businesses - Renewab -------
+2026-12-08 19:22:23,453 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxOUEJSMGVLTjQyVVVlaFhCWlpWemVNM001RlZnTnNnd213QTRaTWRxdU9FZjBxdExzazZPVlZXM25tZWRJcGhZN0dtS0QtZGZmdnQyaE1reDNYZGM5eFVENTNqYnRTTk5HRm1LVW9lc3FOeXJJcjVuVXBaNHVEdUR4OFY1Ty1VUFgxdW5meFRoUTBDMjFoZkozX0RVQTJiNTNpS1pvdldXdThYTEtmanpz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:22:24,529 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:22:24,530 [INFO] Resolved Google News URL: https://renewablesnow.com/news/greenvolt-next-has-12-mwp-plus-solar-portfolio-for-romanian-businesse
+2026-12-08 19:22:24,530 [INFO] URL: https://renewablesnow.com/news/greenvolt-next-has-12-mwp-plus-solar-portfolio-for-romanian-businesses-1306346/
+2026-12-08 19:22:24,611 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/greenvolt-next-has-12-mwp-plus-solar-portfolio-fo
+2026-12-08 19:22:24,611 [INFO] Text length: 187 chars | source: fallback
+2026-12-08 19:22:24,611 [INFO] Text preview: Greenvolt Next has 12-MWp-plus solar portfolio for Romanian businesses - Renewables Now
+
+Greenvolt Next has 12-MWp-plus solar portfolio for Romanian businesses &nbsp;&nbsp; Renewables Now...
+2026-12-08 19:22:24,611 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:22:38,776 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Greenvolt Next has 12-MWp-plus solar portfolio for Romanian 
+2026-12-08 19:22:38,776 [INFO] LLM extracted 1 deals | Greenvolt Next has 12-MWp-plus solar portfolio for
+2026-12-08 19:22:38,777 [INFO] Not a signed deal — skipping: Greenvolt Next has 12-MWp-plus solar portfolio for Romanian 
+2026-12-08 19:22:38,777 [INFO] ------- Processing article n. 5: What it takes to build bankable solar-plus-storage projects in Europe - pv magaz -------
+2026-12-08 19:22:38,834 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirgFBVV95cUxOaEowVDluNkZoVUptTGJYaFZrcHVCNVlxRFpiMUFYX25ld2tJYTdTOEd3ckt4RHE4cW1QZC1tQ1Q3QmdOU2pBaGxuOWVVR1JtejRZRk15S1dabFlGVkhnbHNoczIydDdlZXFnSHJ5ZGtOd3FZRGRldEsxcm9RYTNld0VvNmxoaUp0ZE95VDlWcF9Sc0lSNzRrRk03UFEtUDMybzBvMHFnWFY4RmladGc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:22:39,909 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:22:39,910 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-i
+2026-12-08 19:22:39,910 [INFO] URL: https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe/
+2026-12-08 19:22:40,257 [INFO] Text length: 30026 chars | source: full
+2026-12-08 19:22:40,257 [INFO] Text preview: The European solar industry is increasingly turning to battery energy storage systems (BESS) to address declining capture prices, negative electricity prices and growing grid congestion. However, the ...
+2026-12-08 19:22:40,257 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:22:53,606 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: What it takes to build bankable solar-plus-storage projects 
+2026-12-08 19:22:53,607 [INFO] LLM extracted 1 deals | What it takes to build bankable solar-plus-storage
+2026-12-08 19:22:53,680 [INFO] Not a signed deal — skipping: What it takes to build bankable solar-plus-storage projects 
+2026-12-08 19:22:53,680 [INFO] ------- Processing article n. 5: Stromspeicher: Bayernwerk setzt auf Speicher statt Netzausbau - Energie & Manage -------
+2026-12-08 19:22:53,740 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitgFBVV95cUxNVTBZQWpVREhVYjRZWGVLZm1jeUt4Y0xmLWpKZ29QcXpEMFJIVjFycTZRT09GLWE4X2NfbGllU3VPSXZsZmc3VjNKNTNyd0xmaHg2OWIzUUFralRyWUdQUlZBNWIyZDJSMVBVTEZEazlvZGl2WDF6ZkFNMjhvVWZaNW9GUGxEd0Q3QW1tQ3dlTGQzT295aTZ4QnltQWszNk80Zk51SXIycncwNHZDVG8yNlUtdHZRQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:22:54,829 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:22:54,830 [INFO] Resolved Google News URL: https://www.energie-und-management.de/nachrichten/alle/detail/bayernwerk-setzt-auf-speicher-statt-ne
+2026-12-08 19:22:54,830 [INFO] URL: https://www.energie-und-management.de/nachrichten/alle/detail/bayernwerk-setzt-auf-speicher-statt-netzausbau-388133
+2026-12-08 19:22:55,799 [INFO] Text length: 3659 chars | source: full
+2026-12-08 19:22:55,799 [INFO] Text preview: Cookies helfen uns bei der Bereitstellung unserer Dienste. Durch die Nutzung unseres Angebots
+erklären Sie sich
+damit einverstanden, dass wir Cookies setzen.
+Details zu Werbe- und Analyse-Trackern sow...
+2026-12-08 19:22:55,800 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:23:08,496 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Stromspeicher: Bayernwerk setzt auf Speicher statt Netzausba
+2026-12-08 19:23:08,496 [INFO] LLM extracted 1 deals | Stromspeicher: Bayernwerk setzt auf Speicher statt
+2026-12-08 19:23:08,511 [INFO] Not a signed deal — skipping: Stromspeicher: Bayernwerk setzt auf Speicher statt Netzausba
+2026-12-08 19:23:08,511 [INFO] ------- Processing article n. 5: MaxSolar GmbH und Bayernwerk Netz nehmen ersten netzdienlichen Großbatteriespeic -------
+2026-12-08 19:23:08,572 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wb1piamktVk16SjZjVG9YZFFuMVNxZk1VZTEyTFoxSmVKR2FkV0Uyd0lxQnJ1S1pRYWNDdlNRS2haaWw3NGZCWUtINHRxalIzWEZmSmNxUGk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:23:09,645 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:23:09,646 [INFO] Resolved Google News URL: https://www.presseportal.de/pm/170503/6405884
+2026-12-08 19:23:09,646 [INFO] URL: https://www.presseportal.de/pm/170503/6405884
+2026-12-08 19:23:10,951 [INFO] Text length: 7778 chars | source: full
+2026-12-08 19:23:10,951 [INFO] Text preview: MaxSolar GmbH und Bayernwerk Netz nehmen ersten netzdienlichen Großbatteriespeicher im Verteilnetz in Betrieb
+Wutzldorf (Landkreis Cham) (ots)
+Genau ein halbes Jahr nach dem Spatenstich war es soweit:...
+2026-12-08 19:23:10,951 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:23:23,581 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: MaxSolar GmbH und Bayernwerk Netz nehmen ersten netzdienlich
+2026-12-08 19:23:23,581 [INFO] LLM extracted 1 deals | MaxSolar GmbH und Bayernwerk Netz nehmen ersten ne
+2026-12-08 19:23:23,649 [INFO] Not a signed deal — skipping: MaxSolar GmbH und Bayernwerk Netz nehmen ersten netzdienlich
+2026-12-08 19:23:23,649 [INFO] ------- Processing article n. 5: Panneaux solaires de 2006 à 2010 : votre tarif d'achat tombera-t-il à 10 centime -------
+2026-12-08 19:23:23,704 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMidkFVX3lxTFBRZEdRVUlNeFlIeFRvRy1NTHR3cWVmQzZFVkNPQkdDUldlZ19wZHp2SXhuTjZpRUFiMEdMd3lvRlhFX0N5ZWlzM3FlSldmd3QyeURXZnh2bzB0RThESnFrZjlmR1Q3aDhXWDJnTVcycXUyU0l5SkE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:23:24,780 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:23:24,781 [INFO] Resolved Google News URL: https://www.actual-immo.fr/contrat-rachat-photovoltaique-2006-2010/
+2026-12-08 19:23:24,781 [INFO] URL: https://www.actual-immo.fr/contrat-rachat-photovoltaique-2006-2010/
+2026-12-08 19:23:24,992 [INFO] Full text skipped (status 403): https://www.actual-immo.fr/contrat-rachat-photovoltaique-2006-2010/
+2026-12-08 19:23:24,992 [INFO] Text length: 223 chars | source: fallback
+2026-12-08 19:23:24,993 [INFO] Text preview: Panneaux solaires de 2006 à 2010 : votre tarif d'achat tombera-t-il à 10 centimes en 2027 ? - Actual Immo
+
+Panneaux solaires de 2006 à 2010 : votre tarif d'achat tombera-t-il à 10 centimes en 2027 ? &...
+2026-12-08 19:23:24,993 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:23:38,443 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Panneaux solaires de 2006 à 2010 : votre tarif d'achat tombe
+2026-12-08 19:23:38,444 [INFO] LLM extracted 1 deals | Panneaux solaires de 2006 à 2010 : votre tarif d'a
+2026-12-08 19:23:38,445 [INFO] Not a signed deal — skipping: Panneaux solaires de 2006 à 2010 : votre tarif d'achat tombe
+2026-12-08 19:23:38,445 [INFO] ------- Processing article n. 5: Oneindig Technologies Limited reçoit des lettres d’attribution de Solar Energy C -------
+2026-12-08 19:23:38,505 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQUVfWGo4ajA3ckJtdXZrLUhJVm5Ia2hkSTQ4b1VUanhGSjR3amZLM1RsaFBWTDlJZlFJMV9PV3A0TGxtUGN5Mm5wd2RFWk10WTZoTTQ0SUxucGFFWVZ0MURWWnliV3dUdnVhS3FmeDA1UU1IQkpSdXB2MTVQSHBoT21uSllyU0FpMFNHNm41TnN3QkRYOHJMUWxxZ2pQY1hOYjM2YXpUY1g5RWxBbmRUeVBQZzI3Qmlja0xrNjlxUFpFTUpFcWxuTTFORjNyRGgyM1NGSE1LVC05cl9GaVNLQnFXa3R3QS05OXpRaURWcEc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:23:39,584 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:23:39,585 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/oneindig-technologies-limited-recoit-des-lettres-da-attri
+2026-12-08 19:23:39,585 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/oneindig-technologies-limited-recoit-des-lettres-da-attribution-de-solar-energy-corporation-of-indi-ce7850dadb81f227
+2026-12-08 19:23:39,733 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/oneindig-technologies-limited-recoit-
+2026-12-08 19:23:39,733 [INFO] Text length: 495 chars | source: fallback
+2026-12-08 19:23:39,733 [INFO] Text preview: Oneindig Technologies Limited reçoit des lettres d’attribution de Solar Energy Corporation of India Limited pour des projets photovoltaïques en toiture raccordés au réseau sur les bâtiments des Jawaha...
+2026-12-08 19:23:39,734 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:23:54,224 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Oneindig Technologies Limited reçoit des lettres d’attributi
+2026-12-08 19:23:54,224 [INFO] LLM extracted 1 deals | Oneindig Technologies Limited reçoit des lettres d
+2026-12-08 19:23:54,226 [INFO] Not a signed deal — skipping: Oneindig Technologies Limited reçoit des lettres d’attributi
+2026-12-08 19:23:54,226 [INFO] ------- Processing article n. 5: L'énergie éolienne en mer nécessite un contrat d'achat d'électricité (PPA). - Vi -------
+2026-12-08 19:23:54,306 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTE9Od280WTlOTTVCcVRleDdid3JXOUhzOWRzVVVudXNPZ04zUFdIMDdTRXNSVVJta0gyMzlJZjNoc0JKcWNBOVc1bFh1RjA0MDdpVEswVV90M1RqS2pMRHhzS0h4OXpSSnY2ZXZEa3BTQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:23:55,390 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:23:55,390 [INFO] Resolved Google News URL: https://www.vietnam.vn/fr/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:23:55,390 [INFO] URL: https://www.vietnam.vn/fr/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:23:55,557 [INFO] Text length: 13689 chars | source: full
+2026-12-08 19:23:55,557 [INFO] Text preview: L'énergie éolienne en mer nécessite un contrat d'achat d'électricité (PPA).
+Avec l'entrée en vigueur, le 1er juin 2027, de la loi modifiée sur l'électricité, le cadre juridique du développement de l'é...
+2026-12-08 19:23:55,557 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:24:08,373 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L'énergie éolienne en mer nécessite un contrat d'achat d'éle
+2026-12-08 19:24:08,374 [INFO] LLM extracted 1 deals | L'énergie éolienne en mer nécessite un contrat d'a
+2026-12-08 19:24:08,376 [INFO] Not a signed deal — skipping: L'énergie éolienne en mer nécessite un contrat d'achat d'éle
+2026-12-08 19:24:08,376 [INFO] ------- Processing article n. 5: Apolaki Four obtient 199,66 M$ pour du solaire avec stockage aux Philippines - e -------
+2026-12-08 19:24:08,449 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxNTGNSVlRfT0tWUldnZjhHZFItVk1MTlB2TDZGdTRtY1QydFBRWXZRbEF6bU1LeF9hdVdSRUUzT1dHQnRPVXhlNWFxMmpYMVo2akhBMF94Ym9RMjRnaFVENEZfNFAxdXktRUF6N0pjUWFRM0U3N0JGM2VjSjBmZ2RzMFA3OXVRcXJ4WldjZnpocFgxN0wxcU96bzVHUk94QQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:24:09,534 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:24:09,534 [INFO] Resolved Google News URL: https://energynews.pro/apolaki-four-obtient-19966-m-pour-du-solaire-avec-stockage-aux-philippines
+2026-12-08 19:24:09,534 [INFO] URL: https://energynews.pro/apolaki-four-obtient-19966-m-pour-du-solaire-avec-stockage-aux-philippines
+2026-12-08 19:24:10,077 [INFO] Text length: 54 chars | source: full
+2026-12-08 19:24:10,077 [INFO] Text preview: Your browser is being verified
+Consulting the crowd......
+2026-12-08 19:24:10,077 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:24:23,451 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apolaki Four obtient 199,66 M$ pour du solaire avec stockage
+2026-12-08 19:24:23,451 [INFO] LLM extracted 1 deals | Apolaki Four obtient 199,66 M$ pour du solaire ave
+2026-12-08 19:24:23,459 [INFO] Not a signed deal — skipping: Apolaki Four obtient 199,66 M$ pour du solaire avec stockage
+2026-12-08 19:24:23,459 [INFO] ------- Processing article n. 5: André Joffre (Derbi-Cemater) : « De nouvelles capacités de production doivent êt -------
+2026-12-08 19:24:23,518 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEFSa2lKUG1qbGJfYU5sSnBDVmZMMjVELWVuS0xMamI4cVQ0QXZtV2F4bTFCVEYxRUh2VGhpcjhTYVM1blYwOWxjWEl3X1R3bEdDaEs3ajItQ2l2d1RjcFdtNDB6bXpLckNqekxZd0pOVXdiVVpBVW9yYUVIRTJGb1k3ZklWcUg3N0NLZWFVcFNnZDlyRmhfQnVPMktTU1Q1WUltd3dkZ05mVDFKT2tfWmh1VWE5R3kzRnlUbVBQREZicXM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:24:24,581 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:24:24,582 [INFO] Resolved Google News URL: https://www.lalettrem.fr/actualites/andre-joffre-derbi-cemater-de-nouvelles-capacites-de-production-
+2026-12-08 19:24:24,582 [INFO] URL: https://www.lalettrem.fr/actualites/andre-joffre-derbi-cemater-de-nouvelles-capacites-de-production-doivent-etre-engagees-des
+2026-12-08 19:24:27,273 [INFO] Text length: 13766 chars | source: full
+2026-12-08 19:24:27,273 [INFO] Text preview: Pour les 20 ans du Forum EnerGaïa, organisé au Parc des Expositions de Montpellier les 9 et 10 décembre, André Joffre, président de Derbi-Cemater, pôle de compétitivité dédié aux énergies renouvelable...
+2026-12-08 19:24:27,273 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:24:38,512 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: André Joffre (Derbi-Cemater) : « De nouvelles capacités de p
+2026-12-08 19:24:38,512 [INFO] LLM extracted 1 deals | André Joffre (Derbi-Cemater) : « De nouvelles capa
+2026-12-08 19:24:38,513 [INFO] Not a signed deal — skipping: André Joffre (Derbi-Cemater) : « De nouvelles capacités de p
+2026-12-08 19:24:38,513 [INFO] ------- Processing article n. 5: L'énergie éolienne en mer nécessite des contrats d'achat d'électricité (PPA) suf -------
+2026-12-08 19:24:38,572 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxQR0tYT0ZZT09vbTAtVGF3VEFWWXowWkY1Q0hYX2hqZmk5cTlYLTZpUE5Haktnd3hjV3BmUUc0VmxrOHZ1Sm1ubjRYeHB3RVZhQmJKTXI2bl9ZcHE3UVphVk5RV0VFQXNBSlhIeEZfV0hYemVMbmxYZ0pmdkppQ1JPZUdOZHNIc19FYUZlMGlLQzdNTlNZMjJrMQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:24:39,651 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:24:39,652 [INFO] Resolved Google News URL: https://www.vietnam.vn/fr/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:24:39,652 [INFO] URL: https://www.vietnam.vn/fr/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:24:39,896 [INFO] Text length: 13839 chars | source: full
+2026-12-08 19:24:39,896 [INFO] Text preview: Avec l'entrée en vigueur, le 1er juin 2027, de la loi modifiée sur l'électricité, le cadre juridique du développement de l'énergie éolienne en mer a été progressivement perfectionné, contribuant à lev...
+2026-12-08 19:24:39,896 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:24:53,546 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L'énergie éolienne en mer nécessite des contrats d'achat d'é
+2026-12-08 19:24:53,546 [INFO] LLM extracted 1 deals | L'énergie éolienne en mer nécessite des contrats d
+2026-12-08 19:24:53,548 [INFO] Not a signed deal — skipping: L'énergie éolienne en mer nécessite des contrats d'achat d'é
+2026-12-08 19:24:53,548 [INFO] ------- Processing article n. 5: L'Ouzbékistan prépare avec TotalEnergies deux centrales solaires, dont une de 65 -------
+2026-12-08 19:24:53,602 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzZZalhMcFlqY3dNZlk5Q0FmeFpXQTV1Q3pNZXd5aFFTNzBlX192RWVtalpReEE2V2R5T0ZQc2VCeFZnbFJCa0hoYTQ1NVpUT2xTV0tXN05XZWI5ODhQVzhGYXU2VmxQdWtIOGdrNmw0TjlITjg4NFVKR2V1T0NwUmJSR3p3WGVPZGVvWERVRnJvVlZaWmd2dktnbWhZS3ZlOFVaOTFPTQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:24:54,674 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:24:54,675 [INFO] Resolved Google News URL: https://energynews.pro/louzbekistan-prepare-avec-totalenergies-deux-centrales-solaires-dont-une-de-6
+2026-12-08 19:24:54,675 [INFO] URL: https://energynews.pro/louzbekistan-prepare-avec-totalenergies-deux-centrales-solaires-dont-une-de-65-mw
+2026-12-08 19:24:55,402 [INFO] Text length: 54 chars | source: full
+2026-12-08 19:24:55,402 [INFO] Text preview: Your browser is being verified
+Consulting the crowd......
+2026-12-08 19:24:55,402 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:25:08,560 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L'Ouzbékistan prépare avec TotalEnergies deux centrales sola
+2026-12-08 19:25:08,560 [INFO] LLM extracted 1 deals | L'Ouzbékistan prépare avec TotalEnergies deux cent
+2026-12-08 19:25:08,575 [INFO] Not a signed deal — skipping: L'Ouzbékistan prépare avec TotalEnergies deux centrales sola
+2026-12-08 19:25:08,575 [INFO] ------- Processing article n. 5: Moulinvest : Rapport annuel consolidé Moulinvest 2026 - Zonebourse -------
+2026-12-08 19:25:08,645 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxOTm1ZaFNNSkhUTjhXR0tKdGdOUFNKYkpQd2ZFdTJteTBCTkZSWXlBRVdUeGEyUjk5WTQwZ3VPRGhaM3U5cWRoTWdjT1ZOQ3NtclA4Qk5pbXRiMWZhbzdCd1NGdmxWdlZiRloxcUxrdTZaUmhZRHh1TXpJZGZibzlaTTk5VjdYNjliaUhacVZDVjd4TmdoMGFQQmltMS02VkhUUS0xc0IwY1YyQjZKX3lwQUxB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:25:09,721 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:25:09,721 [INFO] Resolved Google News URL: https://www.zonebourse.com/actualite-bourse/moulinvest-rapport-annuel-consolide-moulinvest-2026-ce78
+2026-12-08 19:25:09,721 [INFO] URL: https://www.zonebourse.com/actualite-bourse/moulinvest-rapport-annuel-consolide-moulinvest-2026-ce7850dadd8af126
+2026-12-08 19:25:09,902 [INFO] Full text skipped (status 403): https://www.zonebourse.com/actualite-bourse/moulinvest-rapport-annuel-consolide-
+2026-12-08 19:25:09,902 [INFO] Text length: 145 chars | source: fallback
+2026-12-08 19:25:09,902 [INFO] Text preview: Moulinvest : Rapport annuel consolidé Moulinvest 2026 - Zonebourse
+
+Moulinvest : Rapport annuel consolidé Moulinvest 2026 &nbsp;&nbsp; Zonebourse...
+2026-12-08 19:25:09,902 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:25:23,481 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Moulinvest : Rapport annuel consolidé Moulinvest 2026 - Zone
+2026-12-08 19:25:23,482 [INFO] LLM extracted 1 deals | Moulinvest : Rapport annuel consolidé Moulinvest 2
+2026-12-08 19:25:23,483 [INFO] Not a signed deal — skipping: Moulinvest : Rapport annuel consolidé Moulinvest 2026 - Zone
+2026-12-08 19:25:23,483 [INFO] ------- Processing article n. 5: Les États-Unis demandent 7,6 milliards de dollars de plus à la Corée pour une us -------
+2026-12-08 19:25:23,545 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMlZIbkg0SklycHVLN3hqM3VjRVd3X3BjcXVoVkhkSXFhbFlfMEk2dEVEenp6eXRKa2xQdFB3b1Y0Y29IRjBOQ1VsVU5PdFNYWGFuSmVOMVhTNUV6eFVXSkFfWTZXaEFxNnZxaVhoWHRteTBjOEVMQUF1MUdwQjE0S2lpejNiNE5sWWFKZXlQYmRyQVcwRUg4R3FxSV9leXpNU0FOVXItcmhQV2VTdXRIdTNrSFAxdFJ4a0dxLW9WUno?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:25:24,609 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:25:24,610 [INFO] Resolved Google News URL: https://portalcripto.com.br/fr/les-etats-unis-demandent-7-6-milliards-de-dollars-de-plus-a-la-coree-
+2026-12-08 19:25:24,610 [INFO] URL: https://portalcripto.com.br/fr/les-etats-unis-demandent-7-6-milliards-de-dollars-de-plus-a-la-coree-pour-une-usine-au-texas
+2026-12-08 19:25:25,756 [INFO] Text length: 3313 chars | source: full
+2026-12-08 19:25:25,756 [INFO] Text preview: Les États-Unis ont demandé 7,6 milliards de dollars supplémentaires à la Corée du Sud pour le Project Star, une centrale à gaz en cours de développement à Encinal, au Texas, destinée à alimenter des c...
+2026-12-08 19:25:25,756 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:25:38,690 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Les États-Unis demandent 7,6 milliards de dollars de plus à 
+2026-12-08 19:25:38,690 [INFO] LLM extracted 1 deals | Les États-Unis demandent 7,6 milliards de dollars 
+2026-12-08 19:25:38,699 [INFO] Not a signed deal — skipping: Les États-Unis demandent 7,6 milliards de dollars de plus à 
+2026-12-08 19:25:38,699 [INFO] ------- Processing article n. 5: La energía eólica marina requiere contratos de compraventa de energía (PPA) lo s -------
+2026-12-08 19:25:38,773 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxOczdCU3dYcV9ROE02cHk3NXpNWlh4bGdpdWJFc01wYi1wbHdxR2hWUkZEaTdTbWhzVXNEOFVGWWlmN2QzWW5laE5pUS1BM2FqU3FFRGk1VlJJaGJnQzVXQ3JaUFRNOVlQcXZfMUNuUjc2TjN1NzFibTlpaFhuekdudEdneEFrY2ZLRm84N0JIYlo4RlVzclNiWA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:25:39,870 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:25:39,871 [INFO] Resolved Google News URL: https://www.vietnam.vn/es/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:25:39,871 [INFO] URL: https://www.vietnam.vn/es/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:25:40,137 [INFO] Text length: 13538 chars | source: full
+2026-12-08 19:25:40,137 [INFO] Text preview: Con la entrada en vigor de la Ley de Electricidad modificada el 1 de junio de 2027, el marco jurídico para el desarrollo de la energía eólica marina se ha ido perfeccionando gradualmente, lo que ha co...
+2026-12-08 19:25:40,137 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:25:53,591 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La energía eólica marina requiere contratos de compraventa d
+2026-12-08 19:25:53,592 [INFO] LLM extracted 1 deals | La energía eólica marina requiere contratos de com
+2026-12-08 19:25:53,630 [INFO] Not a signed deal — skipping: La energía eólica marina requiere contratos de compraventa d
+2026-12-08 19:25:53,630 [INFO] ------- Processing article n. 5: Rio Tinto tendrá energía solar para su fundición de aluminio en Australia - Ambi -------
+2026-12-08 19:25:53,692 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxNc0F2ZkhnTndjNmlLTGlETHVGSmZWblgtM24yLWF0TURXVF9wTVdaMkhZcV93cmZzNUx5a1UtSHBnTGV2WGlkS1Eza2RoRFVvYlo2TTFHWFdzTUh2eWswZWRGSElOQURpQ1AyaGJHcU5yX3B6TVJvQmJPR1N6WFRIcUhwVkExZUl4b1VSc2JHM3NTZHZPdVRLb2V3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:25:54,771 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:25:54,772 [INFO] Resolved Google News URL: https://www.ambito.com/energia/rio-tinto-tendra-solar-su-fundicion-aluminio-australia-n6353648
+2026-12-08 19:25:54,772 [INFO] URL: https://www.ambito.com/energia/rio-tinto-tendra-solar-su-fundicion-aluminio-australia-n6353648
+2026-12-08 19:25:55,025 [INFO] Text length: 3480 chars | source: full
+2026-12-08 19:25:55,025 [INFO] Text preview: Un parque solar de 1,1 gigavatios (GW) que abastecerá de electricidad a las operaciones de Rio Tinto en Australia recibió respaldo del Gobierno federal, en un paso clave para asegurar el suministro en...
+2026-12-08 19:25:55,025 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:26:08,846 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Rio Tinto tendrá energía solar para su fundición de aluminio
+2026-12-08 19:26:08,847 [INFO] LLM extracted 1 deals | Rio Tinto tendrá energía solar para su fundición d
+2026-12-08 19:26:08,853 [INFO] Not a European deal — skipping: Rio Tinto / European Energy (Australia, 1100 MW)
+2026-12-08 19:26:08,853 [INFO] ------- Processing article n. 5: Apple abre en Berlín su primer Centro para Desarrolladores en Europa - mecambioa -------
+2026-12-08 19:26:08,933 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1NCeHUzX0ZPc00yd3dScjV5UkRoMXdmUXFyMEtFTFEyZzhZZkRaUFVhdEJkbUM3T0RIdTBUQnU4NjluNXNydDQ0TllobUtuZk5reFVZX1VuT0k5TVdlb3p0QmlRZElPYm1pQ2ZQSjEySEJva3N6TTg1YnNlbXVFbW9id3BOOXhuVG5CNnVnQTZwNVFuVFdZdHlB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:26:10,016 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:26:10,017 [INFO] Resolved Google News URL: https://mecambioamac.com/apple-abre-en-berlin-su-primer-centro-para-desarrolladores-en-europa/
+2026-12-08 19:26:10,017 [INFO] URL: https://mecambioamac.com/apple-abre-en-berlin-su-primer-centro-para-desarrolladores-en-europa/
+2026-12-08 19:26:11,942 [INFO] Text length: 6091 chars | source: full
+2026-12-08 19:26:11,943 [INFO] Text preview: Apple ha inaugurado hoy en Berlín el primer Apple Developer Center de Europa, reforzando así la larga trayectoria de la compañía en Alemania. El Apple Developer Center de Berlín ofrece a equipos de cu...
+2026-12-08 19:26:11,943 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:26:24,216 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple abre en Berlín su primer Centro para Desarrolladores e
+2026-12-08 19:26:24,216 [INFO] LLM extracted 2 deals | Apple abre en Berlín su primer Centro para Desarro
+2026-12-08 19:26:24,229 [INFO] UPDATE: Apple / EnBW (Germany, 100 MW) — canonical ID: 2198
+2026-12-08 19:26:29,241 [INFO] NEW: Apple / ib vogt (Germany, None MW)
+2026-12-08 19:26:34,249 [INFO] ------- Processing article n. 7: La energía eólica marina requiere un contrato PPA (Acuerdo de Compra de Energía) -------
+2026-12-08 19:26:34,305 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTE5JOHVMQ1dicmNBNnJHZzN5M0p5cFdqM0VqdDlKRFNXZVlBN01sb3R1WjJRUm9TcWRFNkMzMHRnbTRLU0VyYVhoc1B2dXE1M2QxMkU4ZTZpcmdYZDdLVVJTRU9nUW0wMUYxNmtUN2Nfcw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:26:35,402 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:26:35,402 [INFO] Resolved Google News URL: https://www.vietnam.vn/es/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:26:35,402 [INFO] URL: https://www.vietnam.vn/es/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:26:35,734 [INFO] Text length: 13311 chars | source: full
+2026-12-08 19:26:35,735 [INFO] Text preview: La energía eólica marina requiere un contrato PPA (Acuerdo de Compra de Energía).
+Con la entrada en vigor de la Ley de Electricidad modificada el 1 de junio de 2027, el marco jurídico para el desarrol...
+2026-12-08 19:26:35,735 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:26:38,570 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La energía eólica marina requiere un contrato PPA (Acuerdo d
+2026-12-08 19:26:38,570 [INFO] LLM extracted 1 deals | La energía eólica marina requiere un contrato PPA 
+2026-12-08 19:26:38,571 [INFO] Not a signed deal — skipping: La energía eólica marina requiere un contrato PPA (Acuerdo d
+2026-12-08 19:26:38,571 [INFO] ------- Processing article n. 7: Mercadona, Carrefour y Stellantis lideran el autoconsumo en España donde 20 empr -------
+2026-12-08 19:26:38,631 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWpMYXB3R25LNE0wb0lpYkhYMlIwNEd5UkJzME4xbmRBcHhLVnZ1aDc5Z0JlZzJxU0RfRGh3VlJhX1JRNUpXVGIxSFpGYno1SnIyNGhwU0dTdVdNMlNzVnpLYjg1eVQ5TU0xV2hxdERuM0JDSGQ1N2lMQV9LcTZyZU1EempYZXhFTWtuUkQ5a3kzS3pSNlBRNVNUZ09UZTJPR2NvRTM3QTVSWFNZQWw0bUV2RGxTQ0tyMENMNGYtbm4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:26:39,712 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:26:39,713 [INFO] Resolved Google News URL: https://www.energiaestrategica.com/es/notes/mercadona-carrefour-stellantis-autoconsumo-espana-20-emp
+2026-12-08 19:26:39,713 [INFO] URL: https://www.energiaestrategica.com/es/notes/mercadona-carrefour-stellantis-autoconsumo-espana-20-empresas-concentran-460-mw
+2026-12-08 19:26:42,471 [INFO] Text length: 6034 chars | source: full
+2026-12-08 19:26:42,472 [INFO] Text preview: No son las grandes fábricas de automóviles, las compañías metalúrgicas ni los fabricantes de cerámica quienes encabezan las inversiones empresariales en autoconsumo fotovoltaico en España. Son dos cad...
+2026-12-08 19:26:42,472 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:26:53,607 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Mercadona, Carrefour y Stellantis lideran el autoconsumo en 
+2026-12-08 19:26:53,608 [INFO] LLM extracted 1 deals | Mercadona, Carrefour y Stellantis lideran el autoc
+2026-12-08 19:26:53,611 [INFO] Not a signed deal — skipping: Mercadona, Carrefour y Stellantis lideran el autoconsumo en 
+2026-12-08 19:26:53,611 [INFO] ------- Processing article n. 7: Se solicita una evaluación de impacto institucional (EIA) eficaz y viable para l -------
+2026-12-08 19:26:53,708 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingJBVV95cUxOOWlTVnZuTnRKa3MwR3NCVkVqbENuVkRiaFJtRUJrS1g4MnRzQ0hFT09aWVd0UzBvbkVOZXptekJ3cHZDLVotdm1lSzNPQlhEQUxrTmlwZFJSb2JEVzExdi02SV8zSkZDeDlsX3d3OUI2MVRsZ2FoZDVUbTRRcWdlVlU4ZnVLaXd3aUMzNzRoYUp5NHRrWTdYWUJsUEp4UjgtVUhRY1EwcXd2SjJudVAtakJWNjc4cmhtd3dWZENxcHFpak5JR1hjQlI0bWpPRV9NSGI3YldRemg3UTFORjVIQ3JydzZhcXJ2MHFpSW9CcVo0d1JHTFlVeEdhWXkxRFlNRmdoM3pweHNYMDZMdWhuNDRCQlEtdzdCTnI3VE53?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:26:54,785 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:26:54,785 [INFO] Resolved Google News URL: https://suelosolar.com/noticias/almacenamiento-solar/belgica/8-12-2026/se-solicita-evaluacion-impact
+2026-12-08 19:26:54,785 [INFO] URL: https://suelosolar.com/noticias/almacenamiento-solar/belgica/8-12-2026/se-solicita-evaluacion-impacto-institucional-eia-eficaz-viable-energia-solar-sistemas-almacenamiento-energia-baterias-bess
+2026-12-08 19:26:55,563 [INFO] Text length: 4048 chars | source: full
+2026-12-08 19:26:55,563 [INFO] Text preview: Se solicita una evaluación de impacto institucional (EIA) eficaz y viable para la energía solar y los sistemas de almacenamiento de energía en baterías (BESS)
+Tras debate en el Consejo de Competitivid...
+2026-12-08 19:26:55,563 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:27:08,343 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Se solicita una evaluación de impacto institucional (EIA) ef
+2026-12-08 19:27:08,344 [INFO] LLM extracted 1 deals | Se solicita una evaluación de impacto instituciona
+2026-12-08 19:27:08,345 [INFO] Not a signed deal — skipping: Se solicita una evaluación de impacto institucional (EIA) ef
+2026-12-08 19:27:08,345 [INFO] ------- Processing article n. 7: Una empresa familiar gallega levantará en España una de las primeras fábricas de -------
+2026-12-08 19:27:08,407 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiogFBVV95cUxNNWtHRXdZUm9CeDlmcTRST0hXNFVPNEFhUS1mU1RiUEQyOERQZFo3cmgzbHpPTmZSdzI1X2ZNdU8zZ09nRUl1UlNVZF84NU9rMmstZHRuRU9CUDVKMjdnNUdXcFZBM0NNak9rX3ZFRE4xWmVYaDZScjBJZF9udnVLWkIwM2xISUQ0RDA4SnNzQy00ejladnNQekdmUXkxRXF2b3fSAaIBQVVfeXFMTWNUM0lONTBDUU1LVS1PZVRxbFVrS202alFnaUVQYzU4d1Z6VFh4VzVCaDVJbklRbVRwOUgydm11OTBhaG9iTE1KcWZwRVFfNkx2bUhKbnpac1FvTUNnVEkwN1pscE9LTW1qT0JkY3M1cWNFVGJXZDBwSGlhWXQ0MVNtZWkxTnNfY1BiOVlvMkdsWV9yaXdnQnh6TGN4bTFkWkVR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:27:09,491 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:27:09,492 [INFO] Resolved Google News URL: https://www.elperiodico.com/es/economia/20261208/empresa-familiar-gallega-levantara-espana-137287882
+2026-12-08 19:27:09,492 [INFO] URL: https://www.elperiodico.com/es/economia/20261208/empresa-familiar-gallega-levantara-espana-137287882
+2026-12-08 19:27:09,988 [INFO] Text length: 6197 chars | source: full
+2026-12-08 19:27:09,988 [INFO] Text preview: Una empresa familiar de origen gallego, acostumbrada a construir fábricas siderúrgicas por medio mundo, se ha propuesto devolver a Europa parte de la industria que ha ido perdiendo en las últimas déca...
+2026-12-08 19:27:09,988 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:27:23,830 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Una empresa familiar gallega levantará en España una de las 
+2026-12-08 19:27:23,830 [INFO] LLM extracted 1 deals | Una empresa familiar gallega levantará en España u
+2026-12-08 19:27:23,856 [INFO] Not a signed deal — skipping: Una empresa familiar gallega levantará en España una de las 
+2026-12-08 19:27:23,857 [INFO] ------- Processing article n. 7: TerraPower, Natrium alla prova con il progetto KU1 - Elettronauti -------
+2026-12-08 19:27:23,943 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxQb0hXVFFHdG12MGttRHlXUHhXS0FlNFZDbmNfWHJUbWItakFpd2FNWXpNNUV5ZDB3QXpfMUlqMHBvY0g5TnljSWE1c1hObnhQODFKN19Va3FDUFJ2eWlrUGhYcjYzajFvbS13X0tpekFKdV9WUHZpeXotdXpMaS1ZWjVKS2xyVlRzanBGMmJlODhGNXUydTdfanVtR0x1QQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:27:25,009 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:27:25,010 [INFO] Resolved Google News URL: https://elettronauti.it/articolo/natrium-alla-prova-terrapower-avanza-pacificorp-limita-i-rischi/
+2026-12-08 19:27:25,010 [INFO] URL: https://elettronauti.it/articolo/natrium-alla-prova-terrapower-avanza-pacificorp-limita-i-rischi/
+2026-12-08 19:27:25,649 [INFO] Text length: 5404 chars | source: full
+2026-12-08 19:27:25,649 [INFO] Text preview: Natrium alla prova: TerraPower avanza, PacifiCorp limita i rischi
+TerraPower ha ottenuto l’autorizzazione alla costruzione per KU1, il progetto destinato a dimostrare la tecnologia nucleare Natrium. P...
+2026-12-08 19:27:25,649 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:27:39,194 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: TerraPower, Natrium alla prova con il progetto KU1 - Elettro
+2026-12-08 19:27:39,195 [INFO] LLM extracted 1 deals | TerraPower, Natrium alla prova con il progetto KU1
+2026-12-08 19:27:39,291 [INFO] Non-electricity energy deal — skipping: TerraPower, Natrium alla prova con il progetto KU1 - Elettro
+2026-12-08 19:27:39,291 [INFO] ------- Processing article n. 7: Il solare europeo si affida all'accumulo a batteria con il calo dei prezzi di ca -------
+2026-12-08 19:27:39,350 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnQ4ZVZsT2o2eERNREx3Z3FCdGZ2Sk1yeDRZWEpnUDJXeTJOclN4dWpMWXB0cjFTMGYyME94LWRsOVljSTVqNWcyeWJ4OHl3bjhrVV82aXZhYWpHbHFSQjdGbDZGcEQwTjlsMXdrdW5sM09PTjlOY1JpdXlybnNYNV9uN0JFVUVVb1hILXNDSFNwZ0pGQ0N3VWlsdzNvS0VkNzQ4Mmdsa0NwY2Zzc0U2Zjh3ZGJ2YV9GbkE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:27:40,425 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:27:40,425 [INFO] Resolved Google News URL: https://www.indexbox.io/it/blog/battery-storage-becomes-strategic-necessity-for-european-solar-as-ca
+2026-12-08 19:27:40,425 [INFO] URL: https://www.indexbox.io/it/blog/battery-storage-becomes-strategic-necessity-for-european-solar-as-capture-prices-fall/
+2026-12-08 19:27:41,429 [INFO] Text length: 26989 chars | source: full
+2026-12-08 19:27:41,429 [INFO] Text preview: L'accumulo a batteria diventa una necessità strategica per il solare europeo con il calo dei prezzi di cattura Il settore solare europeo sta adottando sempre più sistemi di accumulo a batteria per con...
+2026-12-08 19:27:41,429 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:27:53,364 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Il solare europeo si affida all'accumulo a batteria con il c
+2026-12-08 19:27:53,364 [INFO] LLM extracted 1 deals | Il solare europeo si affida all'accumulo a batteri
+2026-12-08 19:27:53,365 [INFO] Not a signed deal — skipping: Il solare europeo si affida all'accumulo a batteria con il c
+2026-12-08 19:27:53,365 [INFO] ------- Processing article n. 7: Apple Developer Center Berlino, aperto l'8 dicembre 2026 - Meteora Web -------
+2026-12-08 19:27:53,426 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnE4ZFRjLW9kZy1tSUxHWUhNUnU3MGpPR3NZdE9tdlNOaGVObVA2Qkl4WVdObVluWWJJa2RSN0RuVDBGSXYyNUtvMzN6YkJwd3JsaTZzQWY5b1NreS1Vc29MNEdjeVFLSmtHUFZ0WUxlWE80Rm1WZjV1TjRzQ0pTc0E1cElBVU9GbkFUanF4NTU1Rk5ONTJOS3g1SUpPRFl1YXNjUg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:27:54,507 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:27:54,508 [INFO] Resolved Google News URL: https://meteoraweb.com/news/apple-apre-a-berlino-il-primo-developer-center-europeo-nel-quartiere-mit
+2026-12-08 19:27:54,508 [INFO] URL: https://meteoraweb.com/news/apple-apre-a-berlino-il-primo-developer-center-europeo-nel-quartiere-mitte
+2026-12-08 19:27:55,656 [INFO] Text length: 5612 chars | source: full
+2026-12-08 19:27:55,656 [INFO] Text preview: L'8 dicembre 2026 Apple ha aperto a Berlino il primo Apple Developer Center d'Europa, nel quartiere Mitte. Il centro è pensato per team di ogni dimensione e per ogni fase dello sviluppo di un'app. Ins...
+2026-12-08 19:27:55,656 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:28:10,352 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple Developer Center Berlino, aperto l'8 dicembre 2026 - M
+2026-12-08 19:28:10,353 [INFO] LLM extracted 2 deals | Apple Developer Center Berlino, aperto l'8 dicembr
+2026-12-08 19:28:10,365 [INFO] UPDATE: Apple / EnBW (Germany, 100 MW) — canonical ID: 2198
+2026-12-08 19:28:15,378 [INFO] DUPLICATE skipped: Apple / ib vogt (Germany) — same as ID: 2201
+2026-12-08 19:28:15,378 [INFO] ------- Processing article n. 8: Linux, CVE-2026-143532 dirotta porte TCP. Come correggere - Meteora Web -------
+2026-12-08 19:28:15,439 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTRBcFlURjVYa2lqYU5tOWdaV3U0V1B3b0lnaDBJclZiUDBYd3pZZUZBN3NXQUVzek44eU5wRklYVVdDOWpzck1JdHhxd0NoaWp2WjNqVnVTaWpNZkhkdnRCNVpwVjRiYkw4TmVSaEJVbDZKNzR5ZXEyM3AydzhEU084QkFJeGl5dUY1TDRGRVltS2hwZC1fMThEbWVUUEFWeTVSaFRUbUQyM1RmZy1wQWp3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:28:16,507 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:28:16,508 [INFO] Resolved Google News URL: https://meteoraweb.com/news/linux-kernel-cve-2026-143532-permette-di-rubare-porte-tcp-e-arrivano-230
+2026-12-08 19:28:16,508 [INFO] URL: https://meteoraweb.com/news/linux-kernel-cve-2026-143532-permette-di-rubare-porte-tcp-e-arrivano-2300-avvisi-cve
+2026-12-08 19:28:17,654 [INFO] Text length: 6960 chars | source: full
+2026-12-08 19:28:17,654 [INFO] Text preview: Il kernel Linux ha una falla vecchia di nove anni che permette a un utente locale senza privilegi di prendersi la porta TCP su cui ascolta il servizio di un altro utente. Si chiama CVE-2026-143532 ed ...
+2026-12-08 19:28:17,654 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:28:23,418 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Linux, CVE-2026-143532 dirotta porte TCP. Come correggere - 
+2026-12-08 19:28:23,418 [INFO] LLM extracted 1 deals | Linux, CVE-2026-143532 dirotta porte TCP. Come cor
+2026-12-08 19:28:23,420 [INFO] Not a signed deal — skipping: Linux, CVE-2026-143532 dirotta porte TCP. Come correggere - 
+2026-12-08 19:28:23,420 [INFO] ------- Processing article n. 8: Sardegna Green Island, il programma portuale al 2040 tra cold ironing e nuovi ca -------
+2026-12-08 19:28:23,477 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiekFVX3lxTFBHZnZmaVFxWEtLcGkzMEtDeGNJTnZLQlhTSjllXzdib3NmcjJqazRIRGhNMHV1OUJuZWtMal9QSGdxV09xdG1PS1k4QzBXbnZIT0tyLXFUSmhydFhTQXRsUGZ2bUp0Z2JtUGV4MVA2OE10cDY5R2NJcjJB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:28:24,571 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:28:24,572 [INFO] Resolved Google News URL: https://www.sbircialanotizia.it/articoli/2026/12/08/porti-sardi-oxlx3/
+2026-12-08 19:28:24,572 [INFO] URL: https://www.sbircialanotizia.it/articoli/2026/12/08/porti-sardi-oxlx3/
+2026-12-08 19:28:25,593 [INFO] Text length: 9144 chars | source: full
+2026-12-08 19:28:25,593 [INFO] Text preview: Dalla firma ai progetti nei porti sardi
+Una nave ormeggiata continua a consumare energia per i servizi di bordo, dalla ventilazione alla refrigerazione. Durante la navigazione servono carburanti capac...
+2026-12-08 19:28:25,593 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:28:38,529 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Sardegna Green Island, il programma portuale al 2040 tra col
+2026-12-08 19:28:38,530 [INFO] LLM extracted 1 deals | Sardegna Green Island, il programma portuale al 20
+2026-12-08 19:28:38,531 [INFO] Not a signed deal — skipping: Sardegna Green Island, il programma portuale al 2040 tra col
+2026-12-08 19:28:38,531 [INFO] ------- Processing article n. 8: Energetyka wiatrowa na morzu wymaga umowy PPA. - Vietnam.vn -------
+2026-12-08 19:28:38,592 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTE41Y0NCeG1SVzVMOGVhU3dEZFhoMDdId1U0NDFnak9kQnZxYmNwcVFYUWtXTlJPcHd1Y05kcmhiSVFSQWxyZ21PQXJXSG5iZXNSaEdUd1cwbjhTZVpJRWVxTGJ2VXh5elBZSnVKdnpOVQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:28:39,671 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:28:39,672 [INFO] Resolved Google News URL: https://www.vietnam.vn/pl/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:28:39,672 [INFO] URL: https://www.vietnam.vn/pl/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:28:39,976 [INFO] Text length: 12207 chars | source: full
+2026-12-08 19:28:39,976 [INFO] Text preview: Wraz ze zmianą Prawa energetycznego, która ma wejść w życie 1 czerwca 2027 r., stopniowo udoskonalano ramy prawne dla rozwoju energetyki wiatrowej na morzu, co pomogło w usunięciu początkowych przeszk...
+2026-12-08 19:28:39,976 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:28:53,659 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energetyka wiatrowa na morzu wymaga umowy PPA. - Vietnam.vn
+2026-12-08 19:28:53,660 [INFO] LLM extracted 1 deals | Energetyka wiatrowa na morzu wymaga umowy PPA. - V
+2026-12-08 19:28:53,687 [INFO] Not a signed deal — skipping: Energetyka wiatrowa na morzu wymaga umowy PPA. - Vietnam.vn
+2026-12-08 19:28:53,687 [INFO] ------- Processing article n. 8: A energia eólica offshore exige contratos de compra de energia (PPA) suficientem -------
+2026-12-08 19:28:53,748 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxPV3VhQ3JUNG9XNGZ3WGlDN1RINnVtT01MSlRpOXhMLVZQYmxXazZ1b3dScWxiclZGR0MwM0xMOWRrcHFHYmYxcjZFX0dsWWh2RU1nR0NSUTNlZVp5bjVQdzRoT2oxZi1OcmYtU2RlN0t4MVRyRXJ1V0p4bW5lNFc5Nm8xUzYzMmhWZWlVQjlVWlJ2SlBuRkRjTA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:28:54,836 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:28:54,837 [INFO] Resolved Google News URL: https://www.vietnam.vn/pt/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:28:54,837 [INFO] URL: https://www.vietnam.vn/pt/dien-gio-ngoai-khoi-can-hop-dong-ppa-du-suc-hut-von-quoc-te-dai-han
+2026-12-08 19:28:55,109 [INFO] Text length: 13202 chars | source: full
+2026-12-08 19:28:55,109 [INFO] Text preview: Com a entrada em vigor da Lei da Eletricidade alterada em 1º de junho de 2027, o arcabouço legal para o desenvolvimento da energia eólica offshore foi gradualmente aperfeiçoado, ajudando a eliminar os...
+2026-12-08 19:28:55,109 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:29:08,600 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: A energia eólica offshore exige contratos de compra de energ
+2026-12-08 19:29:08,600 [INFO] LLM extracted 1 deals | A energia eólica offshore exige contratos de compr
+2026-12-08 19:29:08,601 [INFO] Not a signed deal — skipping: A energia eólica offshore exige contratos de compra de energ
+2026-12-08 19:29:08,601 [INFO] ------- Processing article n. 8: A energia eólica offshore requer um contrato PPA (Power Purchase Agreement). - V -------
+2026-12-08 19:29:08,683 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTFBnZkhvQTJyNU9ZRGcyZFNacER4THZmeTFFbDI3bjNpb3VTajUtbVotQWdhUzd0NFE1U3hIWDZhV1g1NnNJZllzVGluQi1OandSSVlCTDQwSG1FeEpaUkYxcWJWU2xNR08zcnNtZU5jMA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:29:09,765 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:29:09,766 [INFO] Resolved Google News URL: https://www.vietnam.vn/pt/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:29:09,766 [INFO] URL: https://www.vietnam.vn/pt/dien-gio-ngoai-khoi-can-hop-dong-ppa
+2026-12-08 19:29:10,116 [INFO] Text length: 13227 chars | source: full
+2026-12-08 19:29:10,116 [INFO] Text preview: A energia eólica offshore requer um contrato PPA (Power Purchase Agreement).
+Com a entrada em vigor da Lei da Eletricidade alterada em 1º de junho de 2027, o arcabouço legal para o desenvolvimento da ...
+2026-12-08 19:29:10,116 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:29:24,070 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: A energia eólica offshore requer um contrato PPA (Power Purc
+2026-12-08 19:29:24,071 [INFO] LLM extracted 1 deals | A energia eólica offshore requer um contrato PPA (
+2026-12-08 19:29:24,073 [INFO] Not a signed deal — skipping: A energia eólica offshore requer um contrato PPA (Power Purc
+2026-12-08 19:29:24,073 [INFO] ------- Processing article n. 8: Governo da Bahia vende 41,5% das ações da Bahiagás por mais de R$ 1 bilhão - iBa -------
+2026-12-08 19:29:24,132 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSm9KXzlYdVV0cGFXWHlPZFhmX2l1Wmc5Z1ZVcWROc2RCdHA5RVc5TEM4UFVjVUF0ZUlMR0dzZ2F1aVc4UUR6ei1FZjZSd0xIV1lfX0VJUThvMWRlZGkzWk44cTRWemRyY3VyR1RzT0Fndndtb1RsazlrSmZ4RU5NNXFpcUJlWEJndHdRQjJ2dUl1UDFvU2swM0xrVmNYcElBZThsZVFSZkVoTFo1dDhsMXlqb0thUlRGSWQ40gHDAUFVX3lxTE10aWltbXZXMEJpdjlIQ2I0U3htS2FqMVcxTHpUdDFxZThyNmg0NzhQZTMzVmUtLV9TOWNXODZucDh1dGxvcl9rV09xVG9DREdOcUZrbXdlUC1TbGg4dXFYTWVuUVMyVXh0cGNZVExCa2ZQWVJ5cXZOX3h0QTh3SERTaDVuRlZHMXVFRHVkVV9UaDVyY0gxNTNrSnFrRnp3d1Nsb2xTVVlSTDNJVVMwQk5fM0J3U0p6S2RtRnh4azZrWVBTYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-08 19:29:25,201 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-08 19:29:25,201 [INFO] Resolved Google News URL: https://www.ibahia.com/noticias/economia/governo-da-bahia-vende-415-das-acoes-da-bahiagas-por-mais-d
+2026-12-08 19:29:25,201 [INFO] URL: https://www.ibahia.com/noticias/economia/governo-da-bahia-vende-415-das-acoes-da-bahiagas-por-mais-de-r-1-bilhao-394263
+2026-12-08 19:29:25,486 [INFO] Text length: 2052 chars | source: full
+2026-12-08 19:29:25,486 [INFO] Text preview: O Governo da Bahia formalizou a venda de 41,5% das ações da Bahiagás, concessionária responsável pela distribuição de gás natural canalizado em todo o estado. A operação foi fechada em R$ 1,33 bilhão....
+2026-12-08 19:29:25,486 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-08 19:29:38,897 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Governo da Bahia vende 41,5% das ações da Bahiagás por mais 
+2026-12-08 19:29:38,897 [INFO] LLM extracted 1 deals | Governo da Bahia vende 41,5% das ações da Bahiagás
+2026-12-08 19:29:38,899 [INFO] Not a signed deal — skipping: Governo da Bahia vende 41,5% das ações da Bahiagás por mais 
+2026-12-08 19:29:38,899 [INFO] Run complete. New deals: 2, Updates: 6
+2026-12-08 19:29:38,913 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1588 deals)
+2026-12-08 19:29:53,415 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-08 19:29:53,416 [INFO] Email log summary generated by groq-120b
+2026-12-08 19:29:54,442 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
