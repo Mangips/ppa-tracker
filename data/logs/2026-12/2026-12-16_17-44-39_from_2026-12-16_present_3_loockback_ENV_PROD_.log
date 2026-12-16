@@ -1,0 +1,812 @@
+2026-12-16 17:44:39,382 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-16 17:44:39,394 [INFO] Loaded 1804 existing deals for dedup matching
+2026-12-16 17:44:39,394 [INFO] Searching from 2026-12-16 to present with 3 loockback days
+2026-12-16 17:44:39,508 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-16 17:44:40,572 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-16 17:44:41,616 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-16 17:44:43,042 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-16&hl=en&gl=US&ceid=US:en: 29 results
+2026-12-16 17:44:45,330 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-16&hl=en&gl=US&ceid=US:en: 6 results
+2026-12-16 17:44:47,559 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-16&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-16 17:44:49,837 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-16&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-16 17:44:52,087 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-16&hl=fr&gl=FR&ceid=FR:fr: 9 results
+2026-12-16 17:44:54,384 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-16&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-16 17:44:56,668 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-16&hl=es&gl=ES&ceid=ES:es: 3 results
+2026-12-16 17:44:58,912 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-16&hl=es&gl=ES&ceid=ES:es: 5 results
+2026-12-16 17:45:01,161 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-16&hl=it&gl=IT&ceid=IT:it: 6 results
+2026-12-16 17:45:03,505 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-16&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-16 17:45:05,761 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-16&hl=pl&gl=PL&ceid=PL:pl: 3 results
+2026-12-16 17:45:07,975 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-16&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-16 17:45:10,211 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-16&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-16 17:45:12,572 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-16&hl=pt&gl=PT&ceid=PT:pt: 6 results
+2026-12-16 17:45:14,848 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-16&hl=pt&gl=PT&ceid=PT:pt: 3 results
+2026-12-16 17:45:16,848 [INFO] Total raw articles collected: 70
+2026-12-16 17:45:17,016 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-16 17:45:18,566 [INFO] Extra RSS [elperiodicodelaenergia.com]: 3 results
+2026-12-16 17:45:19,574 [INFO] Unique unseen articles: 62
+2026-12-16 17:45:19,574 [INFO] ------- Processing article n. 0: Lhyfe Sells $22.7M Hydrogen Stake to Messer, Cuts Forecast - Environment+Energy  -------
+2026-12-16 17:45:19,701 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVVjMjFrLXRGWWU0SGstUUYzS3ViZWRVV1p3SEctQzF0ZTZIdHdodWhSTVlYOGQ4MEJYXzVHWG84TXBDeVFFWjVxOXRMeGhMWmFOSm5yekRmYnBOSXBkNFI5VTNlc2g5bTNybFNQMVFockdiRUVTSkdvSUt4QjljNjhPbEN2ajl5ZnpudzRLNF9rQUxfcVRJbk45aVg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:45:20,788 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:45:20,789 [INFO] Resolved Google News URL: https://www.environmentenergyleader.com/articles/45683-lhyfe-messer-hydrogen-stake-2026-forecast
+2026-12-16 17:45:20,789 [INFO] URL: https://www.environmentenergyleader.com/articles/45683-lhyfe-messer-hydrogen-stake-2026-forecast
+2026-12-16 17:45:21,073 [INFO] Text length: 3487 chars | source: full
+2026-12-16 17:45:21,073 [INFO] Text preview: Lhyfe Sells $22.7M Hydrogen Stake to Messer, Cuts Forecast
+Lhyfe stays majority owner and operator of the four sites in France and Germany while it prepares a 2027 investment decision on its larger Gr...
+2026-12-16 17:45:21,073 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:45:21,769 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Lhyfe Sells $22.7M Hydrogen Stake to Messer, Cuts Forecast -
+2026-12-16 17:45:21,770 [INFO] LLM extracted 1 deals | Lhyfe Sells $22.7M Hydrogen Stake to Messer, Cuts 
+2026-12-16 17:45:21,772 [INFO] Not a signed deal — skipping: Lhyfe Sells $22.7M Hydrogen Stake to Messer, Cuts Forecast -
+2026-12-16 17:45:21,772 [INFO] ------- Processing article n. 0: Equinor and Eni agree to supply natural gas to France for 10 years - Inspenet -------
+2026-12-16 17:45:21,831 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiekFVX3lxTFBxZ1c0RHdQWG85QkdIMDZkTEFyZ1M0cGVVcjByWjhSNFdjb1RNS3M3c3RtcGlrUWptNzBXU2tGWlhiNlpXZlFhM29pYWl2Yy1JTnl4YkZFTTlhcG94UmtCMFNBZU5aMWtnM2doR2hKRTJlbmFZdUZFaTZB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:45:22,938 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:45:22,939 [INFO] Resolved Google News URL: https://inspenet.com/en/news/equinor-and-eni-agree-supply-natural-gas/
+2026-12-16 17:45:22,939 [INFO] URL: https://inspenet.com/en/news/equinor-and-eni-agree-supply-natural-gas/
+2026-12-16 17:45:22,988 [INFO] Full text skipped (status 403): https://inspenet.com/en/news/equinor-and-eni-agree-supply-natural-gas/
+2026-12-16 17:45:22,988 [INFO] Text length: 167 chars | source: fallback
+2026-12-16 17:45:22,988 [INFO] Text preview: Equinor and Eni agree to supply natural gas to France for 10 years - Inspenet
+
+Equinor and Eni agree to supply natural gas to France for 10 years &nbsp;&nbsp; Inspenet...
+2026-12-16 17:45:22,988 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:45:36,727 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor and Eni agree to supply natural gas to France for 10
+2026-12-16 17:45:36,727 [INFO] LLM extracted 1 deals | Equinor and Eni agree to supply natural gas to Fra
+2026-12-16 17:45:36,728 [INFO] Not a signed deal — skipping: Equinor and Eni agree to supply natural gas to France for 10
+2026-12-16 17:45:36,728 [INFO] ------- Processing article n. 0: India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage - pv mag -------
+2026-12-16 17:45:36,784 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0tvRUdfVnd2YUtqWkJLSWJLd1cxTWQyWW9tc3ptYlo5OENRQlZ3V3dxRV9DRjdBU2VDVEZKSDl5d3g0bXg2RDE5ZFF4WWZZc3hwbzJxX3hTWU8wcjlYS2Z3RUlIM3E4My16OFI1NDFIZWN3NnhpenN6b01mYzZWTGY3UkY4VDdZd2NKUFpGelNncldfM2NJZVBaSWZtalh1RHhHS3VwRk5Id0l3VVlGTkIwM2s1bVlRWjhj?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:45:37,881 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:45:37,881 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plu
+2026-12-16 17:45:37,881 [INFO] URL: https://www.pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plus-storage-in-india/
+2026-12-16 17:45:38,354 [INFO] Text length: 2862 chars | source: full
+2026-12-16 17:45:38,354 [INFO] Text preview: Solar Energy Corp. of India (SECI) has invited bids to develop 12 GWh (1.5 GW/8 hours) of interstate transmission system (ISTS)-connected pumped storage projects (PSPs) for energy storage on an on-dem...
+2026-12-16 17:45:38,354 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:45:51,747 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India tenders 1.5 GW of pumped storage and 1.2 GW of solar-p
+2026-12-16 17:45:51,748 [INFO] LLM extracted 1 deals | India tenders 1.5 GW of pumped storage and 1.2 GW 
+2026-12-16 17:45:51,749 [INFO] Not a signed deal — skipping: India tenders 1.5 GW of pumped storage and 1.2 GW of solar-p
+2026-12-16 17:45:51,749 [INFO] ------- Processing article n. 0: Nadara lands 10-year PPA with NKT for 18-MW Portugal wind project - Renewables N -------
+2026-12-16 17:45:51,798 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0pXcGtoOVFad3J4MHJxNVFpUTJtbHpwMUdfX2F4d21SVkExSkdjY1hYd3QzckR2VEF6eVlrVEdWRjJtYVFRc2xyQkRydXV3UlZyLVhjY0owQkdYTjYzUkVhbjVkNFVaQ2puaUlaSlNvOGpVOGp0RTdZVXJVdGRmcTI3UlYwdm42WVUtbmM2WEQ1Vi11T2ptd1c1Tm9EU1dQN0JiZlpwSF8?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:45:52,931 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:45:52,933 [INFO] Resolved Google News URL: https://renewablesnow.com/news/nadara-lands-10-year-ppa-with-nkt-for-18-mw-portugal-wind-project-130
+2026-12-16 17:45:52,933 [INFO] URL: https://renewablesnow.com/news/nadara-lands-10-year-ppa-with-nkt-for-18-mw-portugal-wind-project-1306848/
+2026-12-16 17:45:52,981 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/nadara-lands-10-year-ppa-with-nkt-for-18-mw-portu
+2026-12-16 17:45:52,981 [INFO] Text length: 177 chars | source: fallback
+2026-12-16 17:45:52,981 [INFO] Text preview: Nadara lands 10-year PPA with NKT for 18-MW Portugal wind project - Renewables Now
+
+Nadara lands 10-year PPA with NKT for 18-MW Portugal wind project &nbsp;&nbsp; Renewables Now...
+2026-12-16 17:45:52,981 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:46:07,568 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nadara lands 10-year PPA with NKT for 18-MW Portugal wind pr
+2026-12-16 17:46:07,568 [INFO] LLM extracted 1 deals | Nadara lands 10-year PPA with NKT for 18-MW Portug
+2026-12-16 17:46:07,579 [INFO] NEW: NKT / Nadara (Portugal, 18 MW)
+2026-12-16 17:46:12,580 [INFO] ------- Processing article n. 1: Google’s Call For Flexible EU Data Centre Standards - Sustainability Magazine -------
+2026-12-16 17:46:12,627 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDdVcmNuaVQzV212WU1HbUhtNkdra0loZUtfRVpPRk42T3hCWjZta1dHS1Q2bTNfcjM3ck9HWF84SlRBV2t0YVZoLThqdlRjb0R0c29DYll4VW9FazVBbGdqWHgyRms5NVBpLXJ5VDM3aUVwWXBpbm5tcXpxUndGZFUydFFDUTZwNGQyTHQ3MnBaeFNNb1FXMTdUR0dneU92cVZ6WFBwcFJ2a2hROGNF?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:46:13,715 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:46:13,715 [INFO] Resolved Google News URL: https://sustainabilitymag.com/regulation-reporting/articles/googles-call-for-flexible-eu-data-centre
+2026-12-16 17:46:13,715 [INFO] URL: https://sustainabilitymag.com/regulation-reporting/articles/googles-call-for-flexible-eu-data-centre-standards
+2026-12-16 17:46:14,068 [INFO] Text length: 8178 chars | source: full
+2026-12-16 17:46:14,069 [INFO] Text preview: Google has sent technical recommendations to the European Commission about the proposed Minimum Performance Standards (MPS) for European data centres.
+Google’s submission, made in response to the Comm...
+2026-12-16 17:46:14,069 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:46:22,112 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Google’s Call For Flexible EU Data Centre Standards - Sustai
+2026-12-16 17:46:22,112 [INFO] LLM extracted 1 deals | Google’s Call For Flexible EU Data Centre Standard
+2026-12-16 17:46:22,113 [INFO] NEW: Google / None (multiple European countries, 4500 MW)
+2026-12-16 17:46:27,114 [INFO] ------- Processing article n. 2: Nadara to supply 18GW of wind to cable firm NKT in Portugal - Enlit World -------
+2026-12-16 17:46:27,163 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilgFBVV95cUxPNF9LNFlWZVFDZEpQRFhDNUZ6RnlFa1BrOE92ZFB6MFN2eHZDVFphc0VqQ0g1U3MxQWxkTWNPNllsOWZraTlQV2hJYjlkSjlvV0lXZWthX2VwNzY1S3poZGtFSmMwWFVyRXpGZUxXaVVPNUZEX2RJTE9sUnpRQmtlTERmVXVid0NmeGpRNDl0XzItSVRoTVE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:46:28,258 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:46:28,259 [INFO] Resolved Google News URL: https://www.enlit.world/library/nadara-to-supply-18mw-of-wind-to-cable-firm-nkt-in-portugal
+2026-12-16 17:46:28,259 [INFO] URL: https://www.enlit.world/library/nadara-to-supply-18mw-of-wind-to-cable-firm-nkt-in-portugal
+2026-12-16 17:46:28,881 [INFO] Text length: 1719 chars | source: full
+2026-12-16 17:46:28,881 [INFO] Text preview: Independent power producer Nadara is supply to 18MW of onshore wind to the manufacturing facilities in Portugal of Danish cable company NKT.
+Under a 10-year corporate power purchase agreement, NKT wil...
+2026-12-16 17:46:28,881 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:46:37,347 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nadara to supply 18GW of wind to cable firm NKT in Portugal 
+2026-12-16 17:46:37,348 [INFO] LLM extracted 1 deals | Nadara to supply 18GW of wind to cable firm NKT in
+2026-12-16 17:46:37,359 [INFO] UPDATE: NKT / Nadara (Portugal, 18 MW) — canonical ID: 2236
+2026-12-16 17:46:42,359 [INFO] ------- Processing article n. 3: Ørsted awarded 840 MW capacity for Dadu 1 offshore wind project in Taiwan - Dred -------
+2026-12-16 17:46:42,829 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxQNXRPdzFfajNPaEtERlRyLS1Ta0NxQTJHNTd0WlRRcGRiSmpVdlQ1eU90MGVGZWxWWnlmN3diUEcydkhaYlM3bXZOdmxQYnhzRzNQZngwaHVpRDdHbnFWOXRCNnJXNVBvd1R2RGw5UnZrdDM0MU1kMkxiTlI2ZklNWjlVOUtOcHkwdWM1YkN6VlJ1U2xuU0p2bWpIWjRHZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-16 17:46:42,830 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMingFBVV95cUxQNXRPdzFfajNPaEtERlRyLS1Ta0NxQTJHNTd0WlRRcGRiSmp
+2026-12-16 17:46:42,830 [INFO] URL: https://news.google.com/rss/articles/CBMingFBVV95cUxQNXRPdzFfajNPaEtERlRyLS1Ta0NxQTJHNTd0WlRRcGRiSmpVdlQ1eU90MGVGZWxWWnlmN3diUEcydkhaYlM3bXZOdmxQYnhzRzNQZngwaHVpRDdHbnFWOXRCNnJXNVBvd1R2RGw5UnZrdDM0MU1kMkxiTlI2ZklNWjlVOUtOcHkwdWM1YkN6VlJ1U2xuU0p2bWpIWjRHZw?oc=5
+2026-12-16 17:46:43,072 [WARNING] discarding data: https://news.google.com/rss/articles/CBMingFBVV95cUxQNXRPdzFfajNPaEtERlRyLS1Ta0NxQTJHNTd0WlRRcGRiSmpVdlQ1eU90MGVGZWxWWnlmN3diUEcydkhaYlM3bXZOdmxQYnhzRzNQZngwaHVpRDdHbnFWOXRCNnJXNVBvd1R2RGw5UnZrdDM0MU1kMkxiTlI2ZklNWjlVOUtOcHkwdWM1YkN6VlJ1U2xuU0p2bWpIWjRHZw?oc=5
+2026-12-16 17:46:43,073 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMingFBVV95cUxQNXRPdzFfajNPaEtERlRyLS1Ta0N
+2026-12-16 17:46:43,073 [INFO] Text length: 185 chars | source: fallback
+2026-12-16 17:46:43,073 [INFO] Text preview: Ørsted awarded 840 MW capacity for Dadu 1 offshore wind project in Taiwan - DredgeWire
+
+Ørsted awarded 840 MW capacity for Dadu 1 offshore wind project in Taiwan &nbsp;&nbsp; DredgeWire...
+2026-12-16 17:46:43,073 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:46:51,667 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ørsted awarded 840 MW capacity for Dadu 1 offshore wind proj
+2026-12-16 17:46:51,667 [INFO] LLM extracted 1 deals | Ørsted awarded 840 MW capacity for Dadu 1 offshore
+2026-12-16 17:46:51,668 [INFO] Not a signed deal — skipping: Ørsted awarded 840 MW capacity for Dadu 1 offshore wind proj
+2026-12-16 17:46:51,668 [INFO] ------- Processing article n. 3: Equinor and Eni sign 10-year gas sales and purchase agreement - Ocean Energy Res -------
+2026-12-16 17:46:51,720 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYjF6eXp3Y1MzSUhkX245UkVKMWNsRnZIeUpza2x3Z3FrYUhjMmgzVVhQb0xBWEdfZm9IR0d3MEMzY3ZoWlBUSUFKOC1pOTFHamZqOFZSUVliOHhhcHg4OGF4QmxSOWJzSjkza2RUS2REdmZuVktNTG9RTXhGbzE4Q2VsWTZOU3ptbUJzbzlwLWtvRGhDdnQxaFJiTDN2SUh6VGt2OWN3Si10TkU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:46:52,814 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:46:52,814 [INFO] Resolved Google News URL: https://ocean-energyresources.com/2026/12/16/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agr
+2026-12-16 17:46:52,814 [INFO] URL: https://ocean-energyresources.com/2026/12/16/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agreement/
+2026-12-16 17:46:53,685 [INFO] Text length: 813 chars | source: full
+2026-12-16 17:46:53,685 [INFO] Text preview: Sales and Purchase
+Equinor and the Italian energy company Eni have signed a long-term natural gas sales and purchase agreement covering deliveries to the French market over the next ten years.
+Equinor...
+2026-12-16 17:46:53,686 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:47:06,620 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:47:06,620 [INFO] LLM extracted 1 deals | Equinor and Eni sign 10-year gas sales and purchas
+2026-12-16 17:47:06,621 [INFO] Not a signed deal — skipping: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:47:06,621 [INFO] ------- Processing article n. 3: India Solar PV News Snippets: SWELECT to Integrate Caelux Perovskite Technology  -------
+2026-12-16 17:47:06,676 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0tZSFlxSHh3RGFRN3g4eUFGOElKNFdZR1pUYXlvYUd2blRYYkNZTWxsOFV4QmtVMzN1MHNfMWdBZjVVYndnTUFTdUVxTTBxSmhWeTdPcTFKc2JhMnlqREZadnhtNEp4U0I2TFB4WTBFd0FsdDZoMXpnRU9vRXduQ1JHaXE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:47:07,774 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:47:07,775 [INFO] Resolved Google News URL: https://taiyangnews.info/markets/india-solar-pv-news-snippets-december-16-2026
+2026-12-16 17:47:07,775 [INFO] URL: https://taiyangnews.info/markets/india-solar-pv-news-snippets-december-16-2026
+2026-12-16 17:47:07,941 [INFO] Text length: 5066 chars | source: full
+2026-12-16 17:47:07,941 [INFO] Text preview: SWELECT HHV Solar Photovoltaics (SHPV) and US-based Caelux have signed a multi-year, multi-GW agreement to develop and commercialize hybrid-tandem solar modules in India. They target efficiencies of u...
+2026-12-16 17:47:07,941 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:47:22,069 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India Solar PV News Snippets: SWELECT to Integrate Caelux Pe
+2026-12-16 17:47:22,070 [INFO] LLM extracted 1 deals | India Solar PV News Snippets: SWELECT to Integrate
+2026-12-16 17:47:22,071 [INFO] Not a signed deal — skipping: India Solar PV News Snippets: SWELECT to Integrate Caelux Pe
+2026-12-16 17:47:22,071 [INFO] ------- Processing article n. 3: Equinor and Eni sign 10-year gas sales and purchase agreement for France - Equin -------
+2026-12-16 17:47:22,140 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiekFVX3lxTE5FeGFuaF9hcTgyVk9RME90bjE3ZVBwNzhIN2J1cEZNd1R4Q2R3ZVBmR0JLZG1FLTZncWJxM1ZlZ3pGZ0pQZTM5am1ERFZselhjQldtc0Y2UTdnZkpnTnFpeGVBNmpqMkEyeE55NHBiZGVVa21wM0ZrMDFR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:47:23,225 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:47:23,226 [INFO] Resolved Google News URL: https://www.equinor.com/news/20261216-eni-10-year-gas-agreement-france
+2026-12-16 17:47:23,226 [INFO] URL: https://www.equinor.com/news/20261216-eni-10-year-gas-agreement-france
+2026-12-16 17:47:23,919 [INFO] Text length: 1299 chars | source: full
+2026-12-16 17:47:23,919 [INFO] Text preview: Equinor and the Italian energy company Eni have signed a long-term natural gas sales and purchase agreement covering deliveries to the French market over the next ten years.
+Under the new agreement, w...
+2026-12-16 17:47:23,919 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:47:37,830 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:47:37,831 [INFO] LLM extracted 1 deals | Equinor and Eni sign 10-year gas sales and purchas
+2026-12-16 17:47:37,832 [INFO] Not a signed deal — skipping: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:47:37,832 [INFO] ------- Processing article n. 3: Equinor signs 10-year gas deal with Eni for France - EnergyWatch -------
+2026-12-16 17:47:37,885 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMickFVX3lxTE9nb2w4U0V0VTRIelplbUk3N2JDYXQzOFBleG95aHhYMHhMMG1Ec0pOY3NrM1hmNGJkZHYzd0dicm55WGFIa1R6Nlg1UmQ1dnV6MjAtdGlNaEx3RnhZamxLcDFidkQ3WXcwMFhiREx6eV8xdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:47:38,979 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:47:38,979 [INFO] Resolved Google News URL: https://energywatch.com/EnergyNews/Oil___Gas/article19931708.ece
+2026-12-16 17:47:38,979 [INFO] URL: https://energywatch.com/EnergyNews/Oil___Gas/article19931708.ece
+2026-12-16 17:47:39,012 [INFO] Full text skipped (status 202): https://energywatch.com/EnergyNews/Oil___Gas/article19931708.ece
+2026-12-16 17:47:39,012 [INFO] Text length: 141 chars | source: fallback
+2026-12-16 17:47:39,012 [INFO] Text preview: Equinor signs 10-year gas deal with Eni for France - EnergyWatch
+
+Equinor signs 10-year gas deal with Eni for France &nbsp;&nbsp; EnergyWatch...
+2026-12-16 17:47:39,012 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:47:51,476 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor signs 10-year gas deal with Eni for France - EnergyW
+2026-12-16 17:47:51,477 [INFO] LLM extracted 1 deals | Equinor signs 10-year gas deal with Eni for France
+2026-12-16 17:47:51,478 [INFO] Not a signed deal — skipping: Equinor signs 10-year gas deal with Eni for France - EnergyW
+2026-12-16 17:47:51,478 [INFO] ------- Processing article n. 3: The EU-India Free Trade Agreement: Setting the Course for a Technology Partnersh -------
+2026-12-16 17:47:51,542 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMkJiSTlHNE10YjNQQ1RhMy1zTHdpVlJIODJtdHdGQWhzRWxYQ1ptZHZCNXplaWI2cG15eDEyclBYaUYzMTBldGJ6VXl2Wk1FZDM1Tl9rQldOX1BWeFh3cTJYNEgtYWo0MHBZQlM0Wmh2TXEtOWl3V1RxRGZCTDlTVXliOTYybVYxVzlvNkhyQmgtS0gyQ1U0OUs2eFFQeHNVSzEyYjU2QWxVdXhSSG9FQWNMb29ScHplSlBuOVRSMGc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:47:52,629 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:47:52,629 [INFO] Resolved Google News URL: https://www.cep.eu/eu-topics/details/the-eu-india-free-trade-agreement-setting-the-course-for-a-tech
+2026-12-16 17:47:52,629 [INFO] URL: https://www.cep.eu/eu-topics/details/the-eu-india-free-trade-agreement-setting-the-course-for-a-technology-partnership.html
+2026-12-16 17:47:53,067 [INFO] Text length: 5725 chars | source: full
+2026-12-16 17:47:53,067 [INFO] Text preview: Economic & Fiscal Policy
+The EU-India Free Trade Agreement: Setting the Course for a Technology Partnership
+Published on 12.16.2026
+cepNews
+Greater economic integration requires, first and foremost, t...
+2026-12-16 17:47:53,067 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:48:06,989 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: The EU-India Free Trade Agreement: Setting the Course for a 
+2026-12-16 17:48:06,989 [INFO] LLM extracted 1 deals | The EU-India Free Trade Agreement: Setting the Cou
+2026-12-16 17:48:06,990 [INFO] Not a signed deal — skipping: The EU-India Free Trade Agreement: Setting the Course for a 
+2026-12-16 17:48:06,990 [INFO] ------- Processing article n. 3: Telehouse signs second renewable power deal with RWE - Techerati -------
+2026-12-16 17:48:07,044 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxOUUFNeWl0cV9fY3ZlLW1vWGIxMktFMkpOV3gzZnVTRURlYUZYcGFyaXNfWjljWnI3dlFfcnBMZnAydnFTZHNkdmRtT05FeElnNkdiU0lGSGt0OERXc3F6MzQ5VXFCT290cHd4MEh6MGRvMDZaSS1wb2hSUldlQ1B5R0JBZ184N2p0cVNrN3RNZHlvYmcycGJacWM1TWh4ck1zXzJ4aHdsOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:48:08,123 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:48:08,124 [INFO] Resolved Google News URL: https://www.techerati.com/news-hub/telehouse-signs-second-10-year-ppa-with-rwe-as-london-campus-expa
+2026-12-16 17:48:08,124 [INFO] URL: https://www.techerati.com/news-hub/telehouse-signs-second-10-year-ppa-with-rwe-as-london-campus-expands/
+2026-12-16 17:48:08,400 [INFO] Full text skipped (status 202): https://www.techerati.com/news-hub/telehouse-signs-second-10-year-ppa-with-rwe-a
+2026-12-16 17:48:08,400 [INFO] Text length: 141 chars | source: fallback
+2026-12-16 17:48:08,400 [INFO] Text preview: Telehouse signs second renewable power deal with RWE - Techerati
+
+Telehouse signs second renewable power deal with RWE &nbsp;&nbsp; Techerati...
+2026-12-16 17:48:08,400 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:48:22,440 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Telehouse signs second renewable power deal with RWE - Teche
+2026-12-16 17:48:22,441 [INFO] LLM extracted 1 deals | Telehouse signs second renewable power deal with R
+2026-12-16 17:48:22,452 [WARNING] Article looked like an update but no valid canonical deal could be resolved; storing it as a new record for review
+2026-12-16 17:48:22,452 [INFO] NEW: Telehouse / RWE (United Kingdom, None MW)
+2026-12-16 17:48:27,453 [INFO] ------- Processing article n. 4: Qair, Decade, BattMan progress BESS towards construction in Poland, France and D -------
+2026-12-16 17:48:27,514 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2thMURKbHdGeExaQkFyY2pSZVM0LU1JV2pfWFNGaGplZDJfMzhxNG5VSjFyV2k2OHVCZzc0eVNsbk9YX2gtY2RhOGI1M0NBTGEwSjNCNzBodFFpaHd0QUZhb191WTdsUk1wS2tmaDViUVFJMWFFY1BZVzc5YU1kMXBzbjFoNGV3WUNUUW9qOUs3UGdrY0ZXdUw4MVNBamJzSWdr?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:48:28,608 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:48:28,609 [INFO] Resolved Google News URL: https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark
+2026-12-16 17:48:28,609 [INFO] URL: https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark/
+2026-12-16 17:48:28,676 [INFO] Full text skipped (status 403): https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-p
+2026-12-16 17:48:28,676 [INFO] Text length: 229 chars | source: fallback
+2026-12-16 17:48:28,676 [INFO] Text preview: Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark - Energy-Storage.News
+
+Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark &nb...
+2026-12-16 17:48:28,676 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:48:37,106 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Qair, Decade, BattMan progress BESS towards construction in 
+2026-12-16 17:48:37,106 [INFO] LLM extracted 1 deals | Qair, Decade, BattMan progress BESS towards constr
+2026-12-16 17:48:37,107 [INFO] Not a signed deal — skipping: Qair, Decade, BattMan progress BESS towards construction in 
+2026-12-16 17:48:37,107 [INFO] ------- Processing article n. 4: Spain – short-term PPAs back in favour as market rallies - pv Europe -------
+2026-12-16 17:48:37,155 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUdtTzFkZVI4cUt1Z05OYm5feXhrakFvaDVBbWFKX2ltWUwtNU1zQTJoZ25qcm1BZGhkWmNqOU9CamtCbG1SVmNIZXJ6Y0pEMElvVXBoYkhxOGRBQWROSC1XZlR5UHpfbmFydmlaUUZpMjVKdmpoaGFlM3g2RURBbHpaV0taYWc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:48:38,238 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:48:38,238 [INFO] Resolved Google News URL: https://www.pveurope.eu/markets/spain-short-term-ppas-back-favour-market-rallies
+2026-12-16 17:48:38,238 [INFO] URL: https://www.pveurope.eu/markets/spain-short-term-ppas-back-favour-market-rallies
+2026-12-16 17:48:39,121 [INFO] Text length: 2761 chars | source: full
+2026-12-16 17:48:39,122 [INFO] Text preview: Pexapark, a provider of market data and advisory services for renewable energy, made the case for short-term hedging in a recent blog post titled “Run like it’s San Fermín: Spain’s short-term solar PP...
+2026-12-16 17:48:39,122 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:48:51,653 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Spain – short-term PPAs back in favour as market rallies - p
+2026-12-16 17:48:51,653 [INFO] LLM extracted 1 deals | Spain – short-term PPAs back in favour as market r
+2026-12-16 17:48:51,654 [INFO] Not a signed deal — skipping: Spain – short-term PPAs back in favour as market rallies - p
+2026-12-16 17:48:51,654 [INFO] ------- Processing article n. 4: Equinor and Eni sign 10-year gas sales and purchase agreement for France - euro  -------
+2026-12-16 17:48:51,701 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3VrT3EwSDdpTV9mUzFKZmtmbkhlZF9VY0pCd0FvQnZ0QTZONk5Yd2F3My1mZms5ZWtDNHVGYmNoQ1plbEdkbUR3QVpOVW1sLUJJUjNDM3VCSndlamdDS0NzM2NIaGpIeFlqV2RwVldvTnFyVWVfMG1RVnQzQmpTMVlnR0V5SFVHRVhXZVBxcmZaWmttVEVkSU9ySXZ5THFWemVHcXRaOEhDX0tHYl8zSw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:48:52,795 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:48:52,796 [INFO] Resolved Google News URL: https://www.euro-petrole.com/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agreement-for-franc
+2026-12-16 17:48:52,796 [INFO] URL: https://www.euro-petrole.com/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agreement-for-france-n-i-31132
+2026-12-16 17:48:53,388 [INFO] Text length: 1949 chars | source: full
+2026-12-16 17:48:53,388 [INFO] Text preview: Equinor and the Italian energy company
+Eni have signed a long-term natural gas sales and purchase agreement covering deliveries to the French market over the next ten years.
+Under the new agreement, w...
+2026-12-16 17:48:53,388 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:49:06,857 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:49:06,857 [INFO] LLM extracted 1 deals | Equinor and Eni sign 10-year gas sales and purchas
+2026-12-16 17:49:06,858 [INFO] Not a signed deal — skipping: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:49:06,858 [INFO] ------- Processing article n. 4: French nuclear power: Luxembourg says no to EU subsidies - Paperjam -------
+2026-12-16 17:49:06,911 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWW9EUjJvanVNRTFKV19wdnkzZzFzWjZzamJvVTh0MGtfZmZBclFETlRRN0VPWU55ZkoxT19TZmE2VzNtbFdnMWZOUlUxQWE4aERaOVhIY2FSdS02d2pOYVVlcU5RcVgtQk5SdTlPNHpiQ1AxR0lvM1FYMDZfcTF4aXl1X0UtYm4t?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:49:08,000 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:49:08,000 [INFO] Resolved Google News URL: https://delano.lu/article/french-nuclear-power-luxembourg-says-no-to-eu-subsidies
+2026-12-16 17:49:08,000 [INFO] URL: https://delano.lu/article/french-nuclear-power-luxembourg-says-no-to-eu-subsidies
+2026-12-16 17:49:08,353 [INFO] Text length: 4124 chars | source: full
+2026-12-16 17:49:08,353 [INFO] Text preview: On 8 December, Emmanuel Macron announced the four sites selected to host eight additional EPR2 reactors, at a rate of two per site: Chinon, Nogent-sur-Seine, Creys-Mépieu and Le Blayais. These eight r...
+2026-12-16 17:49:08,353 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:49:21,441 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: French nuclear power: Luxembourg says no to EU subsidies - P
+2026-12-16 17:49:21,441 [INFO] LLM extracted 1 deals | French nuclear power: Luxembourg says no to EU sub
+2026-12-16 17:49:21,442 [INFO] Not a signed deal — skipping: French nuclear power: Luxembourg says no to EU subsidies - P
+2026-12-16 17:49:21,442 [INFO] ------- Processing article n. 4: Equinor and Eni sign 10-year gas sales and purchase agreement for France - India -------
+2026-12-16 17:49:21,511 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2NHeUdSYlVYZTFjR0lQd1oxRHo4dHBtdGxZcC1XaDBPQ0lIcUxWckVUZVVhemxyQU41SmtVRGw1S0FlXy1nVS1RdzJJN0prd3E5bUJlZ19Eejh0RVMxa0hlN1Rqb1dWY3VqUllBZktsZFZsTzVPN2VKYWpjSTFuMi1TcERvbThSaXQxcUFUaHRlSWI5bDJ5Um4tYkNHQWRrNkxfLW9uOTZHNTJ4OGdTUVlfNExYc0dn0gG_AUFVX3lxTE8wdzkzc3BxdF8zeVU4aVF0TEY3akJQLVpiZEVJOHYzTlhkTGlvQkdYbkVkVzdKRWNRU2xZbXBrOFotNVlRREd0WFMxaW9vWmxUMXBQNGo1RExRUHNWaW5Jekhsd1pELXFYZXEwN2NnTFdjRTRYV1lqNkY5aFNJSEVHdFBsb202Vk80ejcwUVptczUtTkE2UDE1eGpSMmxxaS16bTE3RXhtTWdpM3E2enVhX01WQVktNzBuRTBBbWM4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:49:22,613 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:49:22,613 [INFO] Resolved Google News URL: https://www.indianchemicalnews.com/gas/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agreement
+2026-12-16 17:49:22,613 [INFO] URL: https://www.indianchemicalnews.com/gas/equinor-and-eni-sign-10-year-gas-sales-and-purchase-agreement-for-france-33038
+2026-12-16 17:49:23,113 [INFO] Text length: 1302 chars | source: full
+2026-12-16 17:49:23,113 [INFO] Text preview: The new agreement further strengthens the energy partnership between Equinor and Eni
+The Kollsnes processing plant in Øygarden, west of Bergen. Photo: Ole Jørgen Bratland / ©Equinor
+Equinor and Italia...
+2026-12-16 17:49:23,113 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:49:36,706 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:49:36,707 [INFO] LLM extracted 1 deals | Equinor and Eni sign 10-year gas sales and purchas
+2026-12-16 17:49:36,708 [INFO] Not a signed deal — skipping: Equinor and Eni sign 10-year gas sales and purchase agreemen
+2026-12-16 17:49:36,708 [INFO] ------- Processing article n. 4: Telehouse signs new power agreement for London Docklands campus - Telecompaper -------
+2026-12-16 17:49:36,757 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalZnNF9yaHh3MG9uRHNaS3diaVRzVFIzczduT0lVZzlja2hPdGR6ZHlaYUk5R1ZFc0dFcy03YzN6QnB0bWdjbFFuaHZnOU5hMV9Tb0wtTDAtLWNEcFRJcUVyajY0bktsZHNMUWVSS3NxRmxsb25kYm0tVlhHaHVzcE4xTW0xRE11MExNV1JaUGFIZXNSZHdJU3U4cmtUZ0FTN2tub0hTdTRkUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:49:37,880 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:49:37,882 [INFO] Resolved Google News URL: https://www.telecompaper.com/news/telehouse-signs-new-power-agreement-for-london-docklands-campus--1
+2026-12-16 17:49:37,882 [INFO] URL: https://www.telecompaper.com/news/telehouse-signs-new-power-agreement-for-london-docklands-campus--1592091
+2026-12-16 17:49:38,249 [INFO] Text length: 356 chars | source: full
+2026-12-16 17:49:38,249 [INFO] Text preview: Before downloading the whitepaper, we would like to ask you to complete your profile with company and position. After confirming you will receive the white paper.
+Before downloading the whitepaper, we...
+2026-12-16 17:49:38,249 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:49:51,555 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Telehouse signs new power agreement for London Docklands cam
+2026-12-16 17:49:51,555 [INFO] LLM extracted 1 deals | Telehouse signs new power agreement for London Doc
+2026-12-16 17:49:51,556 [INFO] Not a signed deal — skipping: Telehouse signs new power agreement for London Docklands cam
+2026-12-16 17:49:51,556 [INFO] ------- Processing article n. 4: Equinor, Eni Seal 10-Year Gas Supply Deal for France - Offshore Engineer Magazin -------
+2026-12-16 17:49:51,603 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikwFBVV95cUxPTEdpdURBM0ZDeDg5aFc4Mm1HanhDem8tbjVnRGVNZFplcFc0QURBUXdlQ0oxSlRGN0VCUG5oZ21vN0NrUVkzcDdXZW1vMXNHdVdUQm1mMHhQUkc0YS1ZZ3pLX2pWSVpFX1RWanAwYWl2Rk5SUnNITjk3Z0xPLVJlZGszcEJXd0doMkJjaWQ0cVVoT3M?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:49:52,680 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:49:52,680 [INFO] Resolved Google News URL: https://www.oedigital.com/news/545114-equinor-eni-seal-10-year-gas-supply-deal-for-france
+2026-12-16 17:49:52,680 [INFO] URL: https://www.oedigital.com/news/545114-equinor-eni-seal-10-year-gas-supply-deal-for-france
+2026-12-16 17:49:52,934 [INFO] Text length: 1290 chars | source: full
+2026-12-16 17:49:52,934 [INFO] Text preview: Norwegian energy company Equinor has signed a 10-year natural gas sales and purchase agreement with Italy's Eni to supply approximately 1.6 billion cubic metres of gas annually to the French market, s...
+2026-12-16 17:49:52,934 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:50:06,774 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor, Eni Seal 10-Year Gas Supply Deal for France - Offsh
+2026-12-16 17:50:06,775 [INFO] LLM extracted 1 deals | Equinor, Eni Seal 10-Year Gas Supply Deal for Fran
+2026-12-16 17:50:06,776 [INFO] Not a signed deal — skipping: Equinor, Eni Seal 10-Year Gas Supply Deal for France - Offsh
+2026-12-16 17:50:06,776 [INFO] ------- Processing article n. 4: Eni signs a ten-year gas supply agreement with Equinor for France - euro petrole -------
+2026-12-16 17:50:06,873 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxOTW9aS1F2MTZqVmlaRkpFR2dZNFR4VlZqTUYtTF9UYjc2MDlMTXBHUGJVOHA3QVFHZVpQQTlhOWdNdHY1UWpRaDlhOElPVDQ0NmVpcDJFZW55eEJ0QTh2Y1pFMk1HUG9hLVhWdFpDS3FiRVQ2Q1ZKOFhJZGZ6VENhcmNpaU5Ia0lCYjdWMHdIVTFONEJWNUhTQWZka3FjbkRUWUVfdVNCOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:50:08,165 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:50:08,166 [INFO] Resolved Google News URL: https://www.euro-petrole.com/eni-signs-a-ten-year-gas-supply-agreement-with-equinor-for-france-n-i-3
+2026-12-16 17:50:08,166 [INFO] URL: https://www.euro-petrole.com/eni-signs-a-ten-year-gas-supply-agreement-with-equinor-for-france-n-i-31125
+2026-12-16 17:50:08,660 [WARNING] discarding data: https://www.euro-petrole.com/eni-signs-a-ten-year-gas-supply-agreement-with-equinor-for-france-n-i-31125
+2026-12-16 17:50:08,661 [INFO] Full text extraction empty: https://www.euro-petrole.com/eni-signs-a-ten-year-gas-supply-agreement-with-equi
+2026-12-16 17:50:08,661 [INFO] Text length: 173 chars | source: fallback
+2026-12-16 17:50:08,661 [INFO] Text preview: Eni signs a ten-year gas supply agreement with Equinor for France - euro petrole
+
+Eni signs a ten-year gas supply agreement with Equinor for France &nbsp;&nbsp; euro petrole...
+2026-12-16 17:50:08,661 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:50:21,819 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni signs a ten-year gas supply agreement with Equinor for F
+2026-12-16 17:50:21,819 [INFO] LLM extracted 1 deals | Eni signs a ten-year gas supply agreement with Equ
+2026-12-16 17:50:21,820 [INFO] Not a signed deal — skipping: Eni signs a ten-year gas supply agreement with Equinor for F
+2026-12-16 17:50:21,820 [INFO] ------- Processing article n. 4: Ørsted Secures 840 MW Capacity For Dadu 1 Offshore Wind Project In Taiwan - Sola -------
+2026-12-16 17:50:21,873 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDNYRVYwbkV2S212UUp1djBpRGNxdk9UZjVuVF9XMWJyYmg3VU5KbmZ0VUh5ZEVSYnROeWlWOE4xSUwtckZIUlJvVUw0LVZEODNJZWtqQi02VEhILTFLN3lHSWhnWEUtZHRjY3FnRy1qX1l2Ylk0aXh4S2NNVTI5UjRLMDRDMmlqY21JWWZaSi1NbmJFVk9aRFc5cHZOUTFaNkF2aUozUlhPMmczSldv?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:50:22,969 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:50:22,970 [INFO] Resolved Google News URL: https://solarquarter.com/2026/12/16/orsted-secures-840-mw-capacity-for-dadu-1-offshore-wind-project-
+2026-12-16 17:50:22,970 [INFO] URL: https://solarquarter.com/2026/12/16/orsted-secures-840-mw-capacity-for-dadu-1-offshore-wind-project-in-taiwan/
+2026-12-16 17:50:23,034 [INFO] Text length: 3183 chars | source: full
+2026-12-16 17:50:23,034 [INFO] Text preview: Ørsted has secured 840 MW of offshore wind capacity for its Dadu 1 project in Taiwan following the competitive Round 3.3 offshore wind capacity allocation process conducted by Taiwan’s Ministry of Eco...
+2026-12-16 17:50:23,034 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:50:36,566 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ørsted Secures 840 MW Capacity For Dadu 1 Offshore Wind Proj
+2026-12-16 17:50:36,567 [INFO] LLM extracted 1 deals | Ørsted Secures 840 MW Capacity For Dadu 1 Offshore
+2026-12-16 17:50:36,568 [INFO] Not a signed deal — skipping: Ørsted Secures 840 MW Capacity For Dadu 1 Offshore Wind Proj
+2026-12-16 17:50:36,568 [INFO] ------- Processing article n. 4: India-EU FTA marks beginning of new golden chapter in ties: PM Modi; Piyush Goya -------
+2026-12-16 17:50:36,616 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcElpNEpEaDNPZHhRVVkwNWRySXZqNnpJRUVobEpiM1FuWFI1RTNvNTI2ZUdIa3RwX1ZjY2tIblZ5enZNX2d5dnl3VUFoMlZsR1U0WXVQT3BVMkFGeXkwRUt5TG1mZVE0NXl2ZkU5NmR1aURERkUzMnNDTGJ4bGx4UU5YR0ZsdXE3U3lFQmwyN0k1c3R2THMxcHppR2RaQTBLZ09NY2ttS1ZINWkyN2pzcmNuMXJIOXE2RnFNSHJGTW9JTzYtOXpvdGhsSDYxaXFtd0loTkVCbV90RndjNmMyb0RNWU9UcjJkbWNnS2NsMDRtYWlsZlZWUldXNmoyNUs2NjlzVW12NV8wYTE0WVRfS1hCRGx4OTgzTUd2UGtjd2kyMk11T0x0emZ4RWlYS3ZVVU94MVhnNXg0V0ZZYnJXUdIBwAJBVV95cUxOcElpNEpEaDNPZHhRVVkwNWRySXZqNnpJRUVobEpiM1FuWFI1RTNvNTI2ZUdIa3RwX1ZjY2tIblZ5enZNX2d5dnl3VUFoMlZsR1U0WXVQT3BVMkFGeXkwRUt5TG1mZVE0NXl2ZkU5NmR1aURERkUzMnNDTGJ4bGx4UU5YR0ZsdXE3U3lFQmwyN0k1c3R2THMxcHppR2RaQTBLZ09NY2ttS1ZINWkyN2pzcmNuMXJIOXE2RnFNSHJGTW9JTzYtOXpvdGhsSDYxaXFtd0loTkVCbV90RndjNmMyb0RNWU9UcjJkbWNnS2NsMDRtYWlsZlZWUldXNmoyNUs2NjlzVW12NV8wYTE0WVRfS1hCRGx4OTgzTUd2UGtjd2kyMk11T0x0emZ4RWlYS3ZVVU94MVhnNXg0V0ZZYnJXUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:50:37,710 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:50:37,711 [INFO] Resolved Google News URL: https://m.economictimes.com/news/economy/foreign-trade/india-eu-fta-marks-beginning-of-new-golden-ch
+2026-12-16 17:50:37,711 [INFO] URL: https://m.economictimes.com/news/economy/foreign-trade/india-eu-fta-marks-beginning-of-new-golden-chapter-in-ties-pm-modi-piyush-goyal-says-deal-opens-33-billion-exports-to-zero-duty-access/amp_articleshow/136796705.cms
+2026-12-16 17:50:38,471 [INFO] Text length: 6218 chars | source: full
+2026-12-16 17:50:38,472 [INFO] Text preview: India-EU FTA marks beginning of new golden chapter in ties: PM Modi; Piyush Goyal says deal opens $33 billion exports to zero-duty access
+Synopsis
+India and the European Union signed a trade agreement...
+2026-12-16 17:50:38,472 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:50:51,709 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India-EU FTA marks beginning of new golden chapter in ties: 
+2026-12-16 17:50:51,709 [INFO] LLM extracted 1 deals | India-EU FTA marks beginning of new golden chapter
+2026-12-16 17:50:51,710 [INFO] Not a signed deal — skipping: India-EU FTA marks beginning of new golden chapter in ties: 
+2026-12-16 17:50:51,710 [INFO] ------- Processing article n. 4: Motherson to acquire stakes in two overseas firms valued at up to $533 mn - Busi -------
+2026-12-16 17:50:51,776 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaFZLUlFVVDF5YmtWYkpmYmhUdWhDY2oyVjlSWWtoN05kZ0xsb2dkNTF6Z0s5Vk93NC1CVFRmTXd3VE9yREJMVUlrVGhwUHpTYkNzYmlWdV9aTmhMZ3NYS0JNamluRXNXTVdXR0V1Z2pxVHRpTzhUUEt0NWNyMEQxVFFmNURHbUF3NkxNM3VuNlBaRjgtZ1pVRE1va3Q3Rm1mTkpxcm1hNVdNZTVNVm5wZkxtanIySTRYeTZWWXR5SFhzeGZSbVpGRGV3WlAtdGpHZkRmZ2pKcUrSAd4BQVVfeXFMUC1tRE5UNUZsUE9wZTZfd0gxNlpUb2dkQ0hDamJJblVNc1RQajlBbUpvM09aUW82UWNKUkN1UndOZl9RZGYzNk1ZUVdqb05kTXlULW91c3hJal9UQ25kTFBZM21SVHRFQnptZUtRWTZHVlpleGxKX1lXX1JteUpGZUloNFZSajBrYWlWOVhKeldiLTZZd1lwX3pLVmMxTHduZ0Jld2JJaFd4RGMzMmhIU0ZTWlVqbVJ5WVhhOVg2T2gxdC1id0p1U3B4SWMtVmg0QV9QZV9lRVV5M3dBVDZn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:50:52,925 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:50:52,925 [INFO] Resolved Google News URL: https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-v
+2026-12-16 17:50:52,925 [INFO] URL: https://www.business-standard.com/companies/news/motherson-to-acquire-stakes-in-two-overseas-firms-valued-at-up-to-533-mn-126121600532_1.html
+2026-12-16 17:50:53,013 [INFO] Text length: 5075 chars | source: full
+2026-12-16 17:50:53,013 [INFO] Text preview: Motherson to acquire stakes in two overseas firms valued at up to $533 mn
+The company has signed definitive agreements to acquire a majority stake in IMI and take control of Akebono through a cash ten...
+2026-12-16 17:50:53,013 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:51:06,705 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Motherson to acquire stakes in two overseas firms valued at 
+2026-12-16 17:51:06,705 [INFO] LLM extracted 1 deals | Motherson to acquire stakes in two overseas firms 
+2026-12-16 17:51:06,706 [INFO] Not a signed deal — skipping: Motherson to acquire stakes in two overseas firms valued at 
+2026-12-16 17:51:06,706 [INFO] ------- Processing article n. 4: Iberdrola and Nauterra will electrify part of the steam production at their Carb -------
+2026-12-16 17:51:06,764 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEtWX0lBN1FEcE9fUzhKMFZHMFNRQUc4XzJLN0d6M19COUE0d0JFaVFDZ1ZIelpFQVBRUkFEZm1OWDFhTVNaQ2hHemRUanc0cmd3eTFOUVhkbVY4UERtZ0ZkWk81M1F1SHktdlhCTUplWG94a1M4RjNUTno1bnRCWHJBNXpCTFJ2YmtWeGM2TU5udHp6cV81Zmwwa3o1ajY3NllvbXQzNEhlaU9lZ3F1RnV0VkR0MGJWVHN0UTRsSlRqM1JEb0HSAcsBQVVfeXFMTm1qYzVEYktLVXZMZEVUZnFYc29ORzRSSU1kUHNRdnlvNjVkNEVrc29VTmdVSHFMM0hsaGlrRjNpSHJWaVRfb3FGNUdwY05sMHVhdDhIYnJFQ05mN01RR2twWmlKMUdwQl8yOUhJUDJkWnB6SW13ZmtLTk4xZWR6MHQwQ0MxUGpiTFJKd19mU0xqa1pXTGh2ekRyUS0wYmlURmpVc3dFd1Vsb1lNNkZQaTBHUVJsNGxFNTgtZHVVeThVZDJYaGJSLTZGZmM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:51:07,874 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:51:07,875 [INFO] Resolved Google News URL: https://www.democrata.es/en/economy/iberdrola-and-nauterra-will-electrify-part-of-the-steam-producti
+2026-12-16 17:51:07,875 [INFO] URL: https://www.democrata.es/en/economy/iberdrola-and-nauterra-will-electrify-part-of-the-steam-production-at-their-carballo-plant/
+2026-12-16 17:51:07,972 [INFO] Text length: 90 chars | source: full
+2026-12-16 17:51:07,972 [INFO] Text preview: Iberdrola and Nauterra will electrify part of the steam production at their Carballo plant...
+2026-12-16 17:51:07,972 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:51:21,861 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola and Nauterra will electrify part of the steam prod
+2026-12-16 17:51:21,861 [INFO] LLM extracted 1 deals | Iberdrola and Nauterra will electrify part of the 
+2026-12-16 17:51:21,862 [INFO] Not a signed deal — skipping: Iberdrola and Nauterra will electrify part of the steam prod
+2026-12-16 17:51:21,862 [INFO] ------- Processing article n. 4: Energy security gets back on the right track - Latest news from Azerbaijan -------
+2026-12-16 17:51:21,922 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMic0FVX3lxTE9OY0dHQTFjTmdtZDdLMmNmUjM0SXBLdEFNOTZmN1QtMzJtOGk3MkN5dHk1UEI0eGtpYkhGVzVJOVZ1aXlRcUNvMDBTUUsxME9ITFRpREJpczJMcTF0YUNfd3RMT0FfZHUxQ2JmdE1fTGpfbVk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:51:23,039 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:51:23,040 [INFO] Resolved Google News URL: https://news.az/news/energy-security-gets-back-on-the-right-track
+2026-12-16 17:51:23,040 [INFO] URL: https://news.az/news/energy-security-gets-back-on-the-right-track
+2026-12-16 17:51:23,345 [INFO] Full text skipped (status 403): https://news.az/news/energy-security-gets-back-on-the-right-track
+2026-12-16 17:51:23,345 [INFO] Text length: 161 chars | source: fallback
+2026-12-16 17:51:23,345 [INFO] Text preview: Energy security gets back on the right track - Latest news from Azerbaijan
+
+Energy security gets back on the right track &nbsp;&nbsp; Latest news from Azerbaijan...
+2026-12-16 17:51:23,345 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:51:36,463 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energy security gets back on the right track - Latest news f
+2026-12-16 17:51:36,464 [INFO] LLM extracted 1 deals | Energy security gets back on the right track - Lat
+2026-12-16 17:51:36,464 [INFO] Not a signed deal — skipping: Energy security gets back on the right track - Latest news f
+2026-12-16 17:51:36,465 [INFO] ------- Processing article n. 4: India has trade deals with the US and EU. Can it now become a new global manufac -------
+2026-12-16 17:51:36,526 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZFgxT2gwUW1hS2Z4ZHdYMzZfRERWS0ItX3hFZkZ2MjNWQk1mSlJUekU5VzlZY0tDUWFCaGllMFVEV0Zod3ItZHRseGFHMF9QemZMaXRUaHRxYWdsT3FTaUJDdEhSSGNsLUN4YmJSQTlIaklmRDYtWXVONUtOYTIwVkptY1lHT1pHa3lhY0F3RTBsZDF1dXh6UjJMS3AtU19KU1ZCR0Jvcl9faWFROGQwanFyNUJvcV92azh2Z18xSndaM0NzNlBDUHFyUnZTbzJM0gHWAUFVX3lxTE0tVU9VMXZJV0dQZ083MVhGVjZ3dzBMRlBXUzYyZHFrbmRlZndqd3BNVFg2dEdDdVpNZXVfQjYxSDFRak82d1p3MjFTeFNMbGV0T0Y5Y05JVkVabm9kekxJUjZTaFl2NW9OZThqOHVsc3BQU0ltYU55SURkczB0VEhGd3Jza3ZuTHlSdG5JOWxoZ0ZkOHBzN0pkZUdOenBsMEl4ZFpCYXBPSHdBUjBGdG5lcm1rWVZJa0NfNThNNDV2VTJWSFBBMzhlemRIbjBRZFBSRWdzaEE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:51:37,629 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:51:37,630 [INFO] Resolved Google News URL: https://www.firstpost.com/india/india-has-trade-deals-with-the-us-and-eu-can-it-now-become-a-new-glo
+2026-12-16 17:51:37,630 [INFO] URL: https://www.firstpost.com/india/india-has-trade-deals-with-the-us-and-eu-can-it-now-become-a-new-global-manufacturing-hub-14067189.html
+2026-12-16 17:51:37,663 [INFO] Full text skipped (status 403): https://www.firstpost.com/india/india-has-trade-deals-with-the-us-and-eu-can-it-
+2026-12-16 17:51:37,663 [INFO] Text length: 219 chars | source: fallback
+2026-12-16 17:51:37,663 [INFO] Text preview: India has trade deals with the US and EU. Can it now become a new global manufacturing hub? - Firstpost
+
+India has trade deals with the US and EU. Can it now become a new global manufacturing hub? &nb...
+2026-12-16 17:51:37,663 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:51:51,697 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: India has trade deals with the US and EU. Can it now become 
+2026-12-16 17:51:51,698 [INFO] LLM extracted 1 deals | India has trade deals with the US and EU. Can it n
+2026-12-16 17:51:51,699 [INFO] Not a signed deal — skipping: India has trade deals with the US and EU. Can it now become 
+2026-12-16 17:51:51,699 [INFO] ------- Processing article n. 4: Equinor stock: Equinor and Eni sign 10-year France gas deal - AD HOC NEWS -------
+2026-12-16 17:51:51,825 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTNZNExRR2NCQl9QcnZWOWdxT2lKWV96VmYwczVCMGhqbGJNUmV6STJxdVZtc295bDFRVXdZNVlEZE1OZW52SC1nYTJvLTVfMVhyMXhTbVlvckMyR01WcU5uU0JNZFp6WTNQeTRkMFhyUS1QYTNfZmRKSGlIOWxiWkJjQ3ViU01GMmNQWHNBTUltejJ6RVJBbjBrbnJVeXA5R0I4QnZmZGd5U01HR29jZ2RIbFUyLXNDYkpqdGZB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:51:52,931 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:51:52,931 [INFO] Resolved Google News URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/equinor-stock-equinor-and-eni-sign-10-year-fra
+2026-12-16 17:51:52,931 [INFO] URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/equinor-stock-equinor-and-eni-sign-10-year-france-gas-deal/70679011
+2026-12-16 17:51:53,461 [INFO] Text length: 1110 chars | source: full
+2026-12-16 17:51:53,461 [INFO] Text preview: Equinor and Eni signed a ten-year natural gas sales and purchase agreement for the French market on Wednesday, December 16, 2026. The agreement gives Equinor a long-term supply arrangement with the It...
+2026-12-16 17:51:53,461 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:52:07,072 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Equinor stock: Equinor and Eni sign 10-year France gas deal 
+2026-12-16 17:52:07,072 [INFO] LLM extracted 1 deals | Equinor stock: Equinor and Eni sign 10-year France
+2026-12-16 17:52:07,073 [INFO] Not a signed deal — skipping: Equinor stock: Equinor and Eni sign 10-year France gas deal 
+2026-12-16 17:52:07,073 [INFO] ------- Processing article n. 4: Eni stock signs French gas deal with Equinor - AD HOC NEWS -------
+2026-12-16 17:52:07,124 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSjdiTF9rQUZfT0xGcnVMR0VCVU1uTlhnN0VDbmEzUm80ZGtydC1ZSWJhYVE1MDZ3TkNuUGU0OXFUTFktakpRcWFtLXExX2Fmel9pUldOYkh1cE8xWHhjcEY4T2NCZnNjbWR4LUtBamVzV2Q3WU1CUVBqU1hSLWhiM0FXWjNXVXpERFVkVHhJbkp6bFlGWXJlM3NsQVdvenlhV3c0TTFrYTRtQ3M?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:52:08,260 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:52:08,261 [INFO] Resolved Google News URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/eni-stock-signs-french-gas-deal-with-equinor/7
+2026-12-16 17:52:08,261 [INFO] URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/eni-stock-signs-french-gas-deal-with-equinor/70677728
+2026-12-16 17:52:08,930 [INFO] Text length: 2060 chars | source: full
+2026-12-16 17:52:08,930 [INFO] Text preview: Eni signed a ten-year natural gas sales and purchase agreement with Equinor for the French market on Wednesday, December 16, 2026, according to Eni. The agreement covers annual deliveries of approxima...
+2026-12-16 17:52:08,930 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:52:21,609 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni stock signs French gas deal with Equinor - AD HOC NEWS
+2026-12-16 17:52:21,609 [INFO] LLM extracted 1 deals | Eni stock signs French gas deal with Equinor - AD 
+2026-12-16 17:52:21,610 [INFO] Not a signed deal — skipping: Eni stock signs French gas deal with Equinor - AD HOC NEWS
+2026-12-16 17:52:21,610 [INFO] ------- Processing article n. 4: Pourquoi des agriculteurs ont construit un "château de cartes" avec des panneaux -------
+2026-12-16 17:52:21,658 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUWZlWUtGY0g0ZzU1blBpOFpoTFBzbDJ4ZnlrWmlubmpCcUVMaDk5UXRsZnR2TUhSLTVMQmFNWDR6aTVENnc5SU1VcG1oZnpGQXVzd0k0Tm1rMzRZUjh5bllhZ2k1TkI3UW1JekJiU1I4MWRrYmRuMmpPN09NZjY2RWxhejE4ZXNiSlprb2RabUFHUGdTODJJRmFfQkd6ekVpaklnNm10UjdJVWJodG1hSEJTM3cxakhEczVFN0NScFo0MVYwM182Y2tsSTZ5NUdkbW1GZFk1SDdZQ1dsSl9jWDFTanJiNXg2NkF1WXNpbS1hRWk2dmp2TExONlk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:52:22,758 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:52:22,759 [INFO] Resolved Google News URL: https://actu.fr/grand-est/nancy_54395/pourquoi-des-agriculteurs-ont-construit-un-chateau-de-cartes-a
+2026-12-16 17:52:22,759 [INFO] URL: https://actu.fr/grand-est/nancy_54395/pourquoi-des-agriculteurs-ont-construit-un-chateau-de-cartes-avec-des-panneaux-solaires-devant-la-prefecture-a-nancy_65189240.html
+2026-12-16 17:52:22,917 [INFO] Text length: 2186 chars | source: full
+2026-12-16 17:52:22,917 [INFO] Text preview: Ce mercredi 16 décembre 2026, à partir de 15h, une vingtaine d’agriculteurs sont venus manifester devant la préfecture de Meurthe-et-Moselle, près de la place Stanislas à Nancy. Ils ont notamment cons...
+2026-12-16 17:52:22,917 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:52:36,820 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Pourquoi des agriculteurs ont construit un "château de carte
+2026-12-16 17:52:36,820 [INFO] LLM extracted 1 deals | Pourquoi des agriculteurs ont construit un "châtea
+2026-12-16 17:52:36,821 [INFO] Not a signed deal — skipping: Pourquoi des agriculteurs ont construit un "château de carte
+2026-12-16 17:52:36,821 [INFO] ------- Processing article n. 4: Solaire partagé entre voisins : 2 ans après l'avoir créée, l'État supprime l'exo -------
+2026-12-16 17:52:36,907 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1F0cGtJOUQ1S1lvUXN2Y2dDRFY5SmU3MnRIcHhTS3kyVVNFRVlTR3NFQWg4LVYyVFU3Sm9WQ21oaTZuNERENlVycjNXNGRpdkhWeUktNGtKQ0pmQmJKT3VveXpUZXc3eVpiOUlGdFI1QnZVZE5uSEppdmR4U0tDeVBlckZTbDdwSFdVUGVDb1FyR2xneHphVVdPT040Sk9SVHo1dEVMMEdtRXdISTFLRXlhdFBSZ3M?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:52:37,999 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:52:38,000 [INFO] Resolved Google News URL: https://www.jechange.fr/energie/electricite/news/solaire-partage-voisins-exoneration-taxe-electricit
+2026-12-16 17:52:38,000 [INFO] URL: https://www.jechange.fr/energie/electricite/news/solaire-partage-voisins-exoneration-taxe-electricite-supprimee-2027
+2026-12-16 17:52:38,094 [INFO] Text length: 5811 chars | source: full
+2026-12-16 17:52:38,094 [INFO] Text preview: Le Sénat avait voté la suppression, le 49.3 l'a confirmée
+Le partage solaire entre voisins, que la loi appelle autoconsommation collective, réunit un producteur et des consommateurs proches dans une m...
+2026-12-16 17:52:38,095 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:52:51,640 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solaire partagé entre voisins : 2 ans après l'avoir créée, l
+2026-12-16 17:52:51,640 [INFO] LLM extracted 1 deals | Solaire partagé entre voisins : 2 ans après l'avoi
+2026-12-16 17:52:51,641 [INFO] Not a signed deal — skipping: Solaire partagé entre voisins : 2 ans après l'avoir créée, l
+2026-12-16 17:52:51,641 [INFO] ------- Processing article n. 4: Ce que vous réserve le début d’année 2027 pour les prix du gaz et de l’électrici -------
+2026-12-16 17:52:51,688 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizAFBVV95cUxNWXo0T2xxY1l5Ym1xdXQwU19uQUtTRjllaUdDclZjc2lBWXZDTXVnb1dPeTAyLUxsNnZqbHNhcHlCSEVLZF9vVFUxbDVad0oydC1IMEVHbDN1eUJ0TkY0LUFIdlcyT290cUw2MWt2ZTBYVGZPenZzX3ExVkdXdkZhWEEzWWJkbkhKVEZ5SGF2em50R3Y1NFJmQ3k2bml2NDJqQkFsaUg0YjB6d2hFb19qcjNtTVFTeS1nUjR3eWlrZUZJWHFzUFpBLUw2X0Q?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:52:52,788 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:52:52,789 [INFO] Resolved Google News URL: https://www.sudinfo.be/id1241711/article/2026-12-16/ce-que-vous-reserve-le-debut-dannee-2027-pour-le
+2026-12-16 17:52:52,789 [INFO] URL: https://www.sudinfo.be/id1241711/article/2026-12-16/ce-que-vous-reserve-le-debut-dannee-2027-pour-les-prix-du-gaz-et-de-lelectricite
+2026-12-16 17:52:52,870 [INFO] Full text skipped (status 403): https://www.sudinfo.be/id1241711/article/2026-12-16/ce-que-vous-reserve-le-debut
+2026-12-16 17:52:52,871 [INFO] Text length: 365 chars | source: fallback
+2026-12-16 17:52:52,871 [INFO] Text preview: Ce que vous réserve le début d’année 2027 pour les prix du gaz et de l’électricité : « Ceux qui ont signé un contrat fixe en novembre et décembre vont le regretter… » - Sudinfo
+
+Ce que vous réserve le...
+2026-12-16 17:52:52,871 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:53:06,826 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ce que vous réserve le début d’année 2027 pour les prix du g
+2026-12-16 17:53:06,827 [INFO] LLM extracted 1 deals | Ce que vous réserve le début d’année 2027 pour les
+2026-12-16 17:53:06,828 [INFO] Not a signed deal — skipping: Ce que vous réserve le début d’année 2027 pour les prix du g
+2026-12-16 17:53:06,828 [INFO] ------- Processing article n. 4: Vistra Is Down 23% in 2026. Texas Just Cut 11 GW From Its Data Center Line - TIK -------
+2026-12-16 17:53:06,879 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiowFBVV95cUxNcjhRQTdleTBBWFZUXzBkQml1d2N4bjVLSW43LUlBeHExS2NOc1o0UWlnSlIyUWZ1a0FTa19VU0Via0pWTmxfYWU1OVo2SFJId1VJNTh6c1BiNzFjNzh5STFOMXljQ2xFM2xOSDB1VzBTSXo3MTBVTllDVXpTU1lCMUFzSHA1em1NbzFwS2l3MTdaQ2laU0JmNWVZUm5weFRRMzc4?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:53:08,006 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:53:08,007 [INFO] Resolved Google News URL: https://www.tikr.com/fr/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-lin
+2026-12-16 17:53:08,007 [INFO] URL: https://www.tikr.com/fr/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line
+2026-12-16 17:53:08,079 [INFO] Text length: 6851 chars | source: full
+2026-12-16 17:53:08,079 [INFO] Text preview: Points clés
+- L'action Vistra a chuté de 22,8 % cette année et se situe environ 30 % en dessous de son plus haut sur 52 semaines, et ce malgré un troisième trimestre record.
+- L'EBITDA ajusté des opér...
+2026-12-16 17:53:08,079 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:53:22,382 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra Is Down 23% in 2026. Texas Just Cut 11 GW From Its Da
+2026-12-16 17:53:22,383 [INFO] LLM extracted 1 deals | Vistra Is Down 23% in 2026. Texas Just Cut 11 GW F
+2026-12-16 17:53:22,384 [INFO] Not a European deal — skipping: None / Vistra (United States, 486 MW)
+2026-12-16 17:53:22,384 [INFO] ------- Processing article n. 4: Apple s’offre 100 MW d’éolien en mer pour verdir l’usage de ses appareils en Eur -------
+2026-12-16 17:53:22,440 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEF3Xzl2ZHk1cFd5c25IQW5YcDlqaW1tdjJYQml1M1pMMjgtR1gxb0I3VExFdGo3eWY0RnVpNnBfT3NobGhiaFpUeW5lR1BGd2sybzRmNF9Pd1l5R1E4bFlqTE81R1hjdGFqZUVMeTY0Nmd3WG9oQzFVTUJlR0N5SnVOeEw3bmtPYmVlMjIxS1JmdHpFTnBjcGhiUjU4cW8?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:53:23,534 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:53:23,535 [INFO] Resolved Google News URL: https://dcmag.fr/apple-soffre-100-mw-deolien-en-mer-pour-verdir-lusage-de-ses-appareils-en-europe/
+2026-12-16 17:53:23,535 [INFO] URL: https://dcmag.fr/apple-soffre-100-mw-deolien-en-mer-pour-verdir-lusage-de-ses-appareils-en-europe/
+2026-12-16 17:53:35,678 [INFO] Full text fetch failed (HTTPSConnectionPool(host='dcmag.fr', port=443): Max retries exceeded with url: /apple-soffre-100-mw-deolien-en-mer-pour-verdir-lusage-de-ses-appareils-en-europe/ (Caused by NewConnectionError("HTTPSConnection(host='dcmag.fr', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))): https://dcmag.fr/apple-soffre-100-mw-deolien-en-mer-pour-verdir-lusage-de-ses-ap
+2026-12-16 17:53:35,678 [INFO] Text length: 195 chars | source: fallback
+2026-12-16 17:53:35,678 [INFO] Text preview: Apple s’offre 100 MW d’éolien en mer pour verdir l’usage de ses appareils en Europe - DCmag
+
+Apple s’offre 100 MW d’éolien en mer pour verdir l’usage de ses appareils en Europe &nbsp;&nbsp; DCmag...
+2026-12-16 17:53:35,678 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:53:37,097 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Apple s’offre 100 MW d’éolien en mer pour verdir l’usage de 
+2026-12-16 17:53:37,098 [INFO] LLM extracted 1 deals | Apple s’offre 100 MW d’éolien en mer pour verdir l
+2026-12-16 17:53:37,099 [INFO] NEW: Apple / None (None, 100 MW)
+2026-12-16 17:53:42,099 [INFO] ------- Processing article n. 5: L’expansion européenne de Jysk va prendre une nouvelle dimension - Meuble Info -------
+2026-12-16 17:53:42,152 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2E4em42TWZBck1WcnVsU0pIYUVuX0xZM2JfWG5oYUkycGRyYVV0NEpST3F6UjhsSVpwQWg3Y3hfSTZja0JXakE1bnlnZ3RUX2tMeVZiX0JRaXVaZ2VNamE5MUFiMjM0NmNrLUdENkJfaTFrZ2Q1UnlnTlVzRU1pTUpMUUxPa0hoQU5hRThrX3E?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:53:43,245 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:53:43,245 [INFO] Resolved Google News URL: https://meuble-info.fr/lexpansion-europeenne-de-jysk-va-prendre-une-nouvelle-dimension/
+2026-12-16 17:53:43,245 [INFO] URL: https://meuble-info.fr/lexpansion-europeenne-de-jysk-va-prendre-une-nouvelle-dimension/
+2026-12-16 17:53:44,962 [INFO] Text length: 4409 chars | source: full
+2026-12-16 17:53:44,962 [INFO] Text preview: Jysk prévoit une nouvelle étape de son développement européen en 2027, avec l’intégration de ses activités franchisées au Kosovo, en Albanie et en Macédoine du Nord, ainsi que l’ouverture de ses premi...
+2026-12-16 17:53:44,962 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:53:52,245 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L’expansion européenne de Jysk va prendre une nouvelle dimen
+2026-12-16 17:53:52,245 [INFO] LLM extracted 1 deals | L’expansion européenne de Jysk va prendre une nouv
+2026-12-16 17:53:52,247 [INFO] Non-electricity energy deal — skipping: L’expansion européenne de Jysk va prendre une nouvelle dimen
+2026-12-16 17:53:52,247 [INFO] ------- Processing article n. 5: Eni signe avec Equinor un accord d’achat-vente de gaz pour la France - Zonebours -------
+2026-12-16 17:53:52,331 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS3RJQ2pwZ1BHSWJkQ0w5ZzhkYm9WV3F3aTJlNk52MVc0cUphYm9EQ25VRnNLRFgtRTlHdklkZ2xWRUVxRTMwaFF1OU1xeDhUNC1MNnRGWU9WbnQ4X3FFZ3BSRWhQVGlzeWEtTGZJbFExYXhYY0pKSDJvSFd4NTE1d1pCeExtVW8yZ2tiUWNQMzlGc213R3BuVTRubU1rZHJpTFZ2Q0RRaXotQU1adWFzYnZmbmRmc2FRUld3RDVuVXEtV3VpZ1djXw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:53:53,419 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:53:53,420 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/eni-signe-avec-equinor-un-accord-da-achat-vente-de-gaz-po
+2026-12-16 17:53:53,420 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/eni-signe-avec-equinor-un-accord-da-achat-vente-de-gaz-pour-la-france-ce7850dfde8af723
+2026-12-16 17:53:53,482 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/eni-signe-avec-equinor-un-accord-da-a
+2026-12-16 17:53:53,482 [INFO] Text length: 189 chars | source: fallback
+2026-12-16 17:53:53,482 [INFO] Text preview: Eni signe avec Equinor un accord d’achat-vente de gaz pour la France - Zonebourse Suisse
+
+Eni signe avec Equinor un accord d’achat-vente de gaz pour la France &nbsp;&nbsp; Zonebourse Suisse...
+2026-12-16 17:53:53,482 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:54:07,096 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni signe avec Equinor un accord d’achat-vente de gaz pour l
+2026-12-16 17:54:07,096 [INFO] LLM extracted 1 deals | Eni signe avec Equinor un accord d’achat-vente de 
+2026-12-16 17:54:07,097 [INFO] Not a signed deal — skipping: Eni signe avec Equinor un accord d’achat-vente de gaz pour l
+2026-12-16 17:54:07,097 [INFO] ------- Processing article n. 5: Eni signe un accord de vente de gaz de 10 ans avec Equinor pour la France - Agen -------
+2026-12-16 17:54:07,151 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjNzX1JsbGdnelFYMmZBWGcxa192WGI1QlpQc3loTlFpcWZWZ3hSV2c4ZklSOEJJek1kTzMwWXNkOVRtVG5Dc1pRWjhUQ3RIMV9qSldTUXBWUU5xS25GTTJaTW14NWFtbGxiWXplS3pvc1NEYVJMN1JJeUZVMjZScHA5VHgwbnE5NE13cTlWVFI4RkVTZjYyTWswNlh0RFdVS05fVVpDVUpXb0pwa1JFakpiMGFpbEZCMHJaTW9tQjRqRHVNSEdNaFl4UktoRFBOWTNIM25Ob1BMM2ZqQUJ1b29lNE1CQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:54:08,254 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:54:08,255 [INFO] Resolved Google News URL: https://www.agenzianova.com/fr/news/Eni-a-sign%C3%A9-un-accord-d%27achat-et-de-vente-de-gaz-d%27une-
+2026-12-16 17:54:08,255 [INFO] URL: https://www.agenzianova.com/fr/news/Eni-a-sign%C3%A9-un-accord-d%27achat-et-de-vente-de-gaz-d%27une-dur%C3%A9e-de-dix-ans-pour-la-France-avec-Equinor./
+2026-12-16 17:54:08,303 [INFO] Full text skipped (status 403): https://www.agenzianova.com/fr/news/Eni-a-sign%C3%A9-un-accord-d%27achat-et-de-v
+2026-12-16 17:54:08,303 [INFO] Text length: 189 chars | source: fallback
+2026-12-16 17:54:08,303 [INFO] Text preview: Eni signe un accord de vente de gaz de 10 ans avec Equinor pour la France - Agenzia Nova
+
+Eni signe un accord de vente de gaz de 10 ans avec Equinor pour la France &nbsp;&nbsp; Agenzia Nova...
+2026-12-16 17:54:08,303 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:54:21,525 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni signe un accord de vente de gaz de 10 ans avec Equinor p
+2026-12-16 17:54:21,526 [INFO] LLM extracted 1 deals | Eni signe un accord de vente de gaz de 10 ans avec
+2026-12-16 17:54:21,526 [INFO] Not a signed deal — skipping: Eni signe un accord de vente de gaz de 10 ans avec Equinor p
+2026-12-16 17:54:21,526 [INFO] ------- Processing article n. 5: Mine d’or de Douta : l’État du Sénégal pourra détenir 17 % d’un projet de 300 mi -------
+2026-12-16 17:54:21,591 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnZ0TnNELTFOV2s2WldvTG8yaExCOGl5TGtTMmV4MEdIRkc2ZklfZUhnODNtUk9OMUZmeWREa0dFRy1vcWl5QllabmZHMEpiWkN0QVdBdENWV2R3UkRNeTBDQkhWZ2FfSmdLWkdXaDl4SDlOQkpDVnZBZ3RYM3NHQUNVdmFSYTlFSXRjRml1d3FocS1OVU5GVXNR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:54:22,698 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:54:22,699 [INFO] Resolved Google News URL: https://www.socialnetlink.org/2026/12/16/mine-or-douta-thor-explorations-senegal-17-pour-cent/
+2026-12-16 17:54:22,699 [INFO] URL: https://www.socialnetlink.org/2026/12/16/mine-or-douta-thor-explorations-senegal-17-pour-cent/
+2026-12-16 17:54:23,233 [INFO] Text length: 2855 chars | source: full
+2026-12-16 17:54:23,234 [INFO] Text preview: L’État du Sénégal pourra détenir jusqu’à 17 % de la future mine d’or de Douta, dans la région de Kédougou. Thor Explorations a annoncé le 1er décembre 2026 la signature de la convention minière et la ...
+2026-12-16 17:54:23,234 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:54:36,504 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Mine d’or de Douta : l’État du Sénégal pourra détenir 17 % d
+2026-12-16 17:54:36,504 [INFO] LLM extracted 1 deals | Mine d’or de Douta : l’État du Sénégal pourra déte
+2026-12-16 17:54:36,505 [INFO] Not a signed deal — skipping: Mine d’or de Douta : l’État du Sénégal pourra détenir 17 % d
+2026-12-16 17:54:36,506 [INFO] ------- Processing article n. 5: Iberdrola descarboniza con calor renovable la fábrica de Conservas Calvo en Carb -------
+2026-12-16 17:54:36,560 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTE84VkNBT3FIVThEazM3MXBuaWhYR2ZtTWlSY3V4UjdOS1l5YzdEWjFDYzJqcEZMSG1GREo0MTV4VzA3Y0tJTXBDd0M1bzdxOWt6MWRrMmdRUko4NXpYbzVmOFNGR1JLRkkzUnNIN2xYMElpU2dzQUhQaGdJUF9ULU1TeEQ4bmd0V3Z6NUxEQnRaQUVUMGZuTWtaand4YlJTQmdSQ0NTUURlQWRzSVBsZ1RGQmZzeTFoU0I4SFljbzBXZFFzTVhxVXlUZ1ppSmF3a2Y2T2VSY3NEaVF4TW9tblptb9IBzgFBVV95cUxORUZwSWZkUUdUV1BveUFoOTRNR1NycDdfd2lMVVR0WVNLdzRyRVMtLWsyTmJsUndTMkR5b19wejgweTBvWWNoelVrdHRxWnl4dUdsTTFCWExyN29hNHBteW5GSVFlMXUzWHNxVTNYcnZYSmJ1V2xvbXRNMFgydUt0UWt1aFRuZUZHRUdRcE16S3daUkhGNjlNSUxxMkJyZ3FHOFJOUG1PY3U5anhJSFhWZTYxZzJkQlk4dGVBM3B4LVJwR1hHRjVPZmJkckh5dw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:54:37,666 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:54:37,667 [INFO] Resolved Google News URL: https://www.eleconomista.es/energia/noticias/14036875/12/26/iberdrola-descarboniza-con-calor-renovab
+2026-12-16 17:54:37,667 [INFO] URL: https://www.eleconomista.es/energia/noticias/14036875/12/26/iberdrola-descarboniza-con-calor-renovable-la-fabrica-de-conservas-calvo-en-carballo.html
+2026-12-16 17:54:37,796 [INFO] Full text skipped (status 403): https://www.eleconomista.es/energia/noticias/14036875/12/26/iberdrola-descarboni
+2026-12-16 17:54:37,796 [INFO] Text length: 213 chars | source: fallback
+2026-12-16 17:54:37,796 [INFO] Text preview: Iberdrola descarboniza con calor renovable la fábrica de Conservas Calvo en Carballo - El Economista
+
+Iberdrola descarboniza con calor renovable la fábrica de Conservas Calvo en Carballo &nbsp;&nbsp; ...
+2026-12-16 17:54:37,796 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:54:51,838 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola descarboniza con calor renovable la fábrica de Con
+2026-12-16 17:54:51,838 [INFO] LLM extracted 1 deals | Iberdrola descarboniza con calor renovable la fábr
+2026-12-16 17:54:51,839 [INFO] Not a signed deal — skipping: Iberdrola descarboniza con calor renovable la fábrica de Con
+2026-12-16 17:54:51,839 [INFO] ------- Processing article n. 5: Uruguay y HIF firmaron un acuerdo: la planta será relocalizada en Paysandú y se  -------
+2026-12-16 17:54:51,889 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi4wFBVV95cUxNXzQ0TVROQkVCUl9oN2lWemlLLV9hMU5iYVdja21JSXpQcjEtaHNrcWNhTVlvQmxlZzJLZE0zNktjT3FOMS1NblEwc2QzOFdfWHNTd05lYXBQbThJTy1lQXNjU0FId2tLemc3cVZuem1ua1NBY3NJVzhhN1J1Q1NMN2JhVWVDYmRKcVZiclZYel9KSnJpTUlweWNJN0lVaXE2TlhnLWJHRGpkNGFpMXhJZWxzR20xZnJpXzhqOVRPQzgxeHljUnJZLWhjblRkNWhDcTlRMXphSW9XcU92UG1BM005bw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:54:52,973 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:54:52,974 [INFO] Resolved Google News URL: https://www.elentrerios.com/actualidad/uruguay-y-hif-firmaron-un-acuerdo-la-planta-sera-relocalizada
+2026-12-16 17:54:52,974 [INFO] URL: https://www.elentrerios.com/actualidad/uruguay-y-hif-firmaron-un-acuerdo-la-planta-sera-relocalizada-en-paysandu-y-se-inicia-con-un-parque-eolico.htm
+2026-12-16 17:54:53,569 [INFO] Text length: 4585 chars | source: full
+2026-12-16 17:54:53,569 [INFO] Text preview: HIF pagará a UTE un canon fijo por el módulo 1 mientras que UTE le comprará a la empresa la energía de los parques. El saldo será favorable al ente por unos US$ 24 millones anuales.
+En noviembre el in...
+2026-12-16 17:54:53,569 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:55:07,068 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Uruguay y HIF firmaron un acuerdo: la planta será relocaliza
+2026-12-16 17:55:07,069 [INFO] LLM extracted 1 deals | Uruguay y HIF firmaron un acuerdo: la planta será 
+2026-12-16 17:55:07,069 [INFO] Not a European deal — skipping: UTE / HIF Global (Uruguay, 250 MW)
+2026-12-16 17:55:07,069 [INFO] ------- Processing article n. 5: Con una inversión inicial de hasta US$ 2.400 millones, HIF apuesta a exportar co -------
+2026-12-16 17:55:07,120 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZExKbTRyLUpPOEV4MzZzeW82Z1I5a1JpQ3ZXbG1aMGdNN1BuanBhQlhycG1Yck5TQ2ZwS2JMN29Sd1dFZzFVcGU4SlZaLW5NSy0zZDBVeWpTOGhwR25vU2h5eWpCMjc3U3lJOFN1Nk55UFhSVzdqdmZWdy1BSVF5ZlpPVGFHZ2V4U3NvaDBOS1E0Y3pNbTNZb3pDOTRZcjNKTXBHN0d3MWxoekFLOVAzZEJNYllPSm16eGQ3VTFhWTdCMGhhcEdMa19DUzB3ZElyYk9wTmFfWE1YUUlpZnUzSFBOUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:55:08,226 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:55:08,226 [INFO] Resolved Google News URL: https://www.elobservador.com.uy/nacional/con-una-inversion-inicial-us-2400-millones-hif-apuesta-expo
+2026-12-16 17:55:08,227 [INFO] URL: https://www.elobservador.com.uy/nacional/con-una-inversion-inicial-us-2400-millones-hif-apuesta-exportar-combustibles-sinteticos-partir-2031-n6067336
+2026-12-16 17:55:08,582 [INFO] Text length: 8522 chars | source: full
+2026-12-16 17:55:08,582 [INFO] Text preview: “Considero que todas las cosas que el gobierno entendió que eran de su incumbencia –localización, costo de la energía– están resueltas, y eso es lo que va a ser comunicado en las próximas semanas”, an...
+2026-12-16 17:55:08,582 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:55:22,078 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Con una inversión inicial de hasta US$ 2.400 millones, HIF a
+2026-12-16 17:55:22,079 [INFO] LLM extracted 1 deals | Con una inversión inicial de hasta US$ 2.400 millo
+2026-12-16 17:55:22,080 [INFO] Not a signed deal — skipping: Con una inversión inicial de hasta US$ 2.400 millones, HIF a
+2026-12-16 17:55:22,080 [INFO] ------- Processing article n. 5: El mercado energético español gira hacia las baterías ante la caída de precios s -------
+2026-12-16 17:55:22,136 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWi1nbExlbUFlQTlMbjVPR0pfRHBpdjVDT05GX2hTWHVrSUs5TXdiVmxJX1VFNVBwTXhjYno2MmpEeTI5dDNkNzhwcHVGcUFYMzZVbUkwdEVYN3hPcWJoVVhISXlnVDZab1FzYVQzVWwyMzlyZ21JelhTT1lvS0VXb0RiQmxYZnA3bGFVWDRLbUcyWnRHZ2JoZVROWE9LWk5pczV0NTc1VE80LXdnMzdNMldGNzN1TkU3cGUzZ2hyWmRsRkExQjJDRmxLSXhDY2FoeFlCMXJxOEd2ckJBdlFwSTZ3ajAxdXPSAewBQVVfeXFMT2F5d3hZWHVLU3N6by1aSjYycjRadGJ4UDlFa1lMZjVmbjA0MTdTU04xMjlyeDFINUREcVBqUkEyNGl2LWNIb2FaNFZNMGpYckxDSTRRUWtyTkF5QUNHRldYVWh2S1VyRk1qMDkycG9LYTlIX2FIUnkybTVyV0ZSUkEwMjdzb2dHclhadENKZTNuQmk0QmZzejg2bE9rajJ3bF9lUWtXQnQ5amlPZ05lVWhwaFpnQndnVnFCZkN6UklJanJwdGYwUmdDTnFaVURDVmhTTzAzWkRfRzl2UXBpWDlTR3hDYWliNnZyb3A?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:55:23,224 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:55:23,225 [INFO] Resolved Google News URL: https://www.elespanol.com/eventos/2026/observatorio-energia/20261216/mercado-energetico-espanol-gira
+2026-12-16 17:55:23,225 [INFO] URL: https://www.elespanol.com/eventos/2026/observatorio-energia/20261216/mercado-energetico-espanol-gira-baterias-caida-precios-solares/1003744497113_0.html
+2026-12-16 17:55:23,367 [INFO] Text length: 3998 chars | source: full
+2026-12-16 17:55:23,367 [INFO] Text preview: El auge de la generación solar en España está transformando las reglas del juego en la contratación energética a largo plazo. La entrada masiva de nueva capacidad fotovoltaica está presionando los pre...
+2026-12-16 17:55:23,367 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:55:36,478 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: El mercado energético español gira hacia las baterías ante l
+2026-12-16 17:55:36,478 [INFO] LLM extracted 1 deals | El mercado energético español gira hacia las bater
+2026-12-16 17:55:36,479 [INFO] Not a signed deal — skipping: El mercado energético español gira hacia las baterías ante l
+2026-12-16 17:55:36,479 [INFO] ------- Processing article n. 5: No han arrancado viñas para poner estas placas solares en Toro (Zamora), pero sí -------
+2026-12-16 17:55:36,536 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDdjbWs1YTdzWDB0X3ZodmJPMnpHRi00OE1PZkE3NTl4WGtFSGIzOTR5azdJT05YQ2s4bkUxN0R4WGxoMVRRYUNpNm05MEYyUVUtUGFXMlpDbU1VY2tyVzF6eksyYU5SYVF0dGQwYUl1T0lBa1ZGSmhSeXVvSld6OG1nSEdYcUplcllsbW5ZQ1lvWmZSWF96Zlk0VkY4VnBxYm9SQk1tT19nZTVnVzBCZkNZQl9KNWhfZkhERW1iQkx3TUl4S1Iw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:55:37,615 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:55:37,616 [INFO] Resolved Google News URL: https://www.rtve.es/noticias/20261216/no-arrancado-vinas-placas-solares-toro-zamora-si-para-subestac
+2026-12-16 17:55:37,616 [INFO] URL: https://www.rtve.es/noticias/20261216/no-arrancado-vinas-placas-solares-toro-zamora-si-para-subestacion-electrica/17360338.shtml
+2026-12-16 17:55:37,851 [INFO] Text length: 4428 chars | source: full
+2026-12-16 17:55:37,851 [INFO] Text preview: Comparten en redes sociales un mensaje que asegura que "arrancan" viñas de Toro (Zamora) para que una empresa italiana produzca y venda energía. Es engañoso: las placas solares se instalaron en una zo...
+2026-12-16 17:55:37,851 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:55:52,014 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: No han arrancado viñas para poner estas placas solares en To
+2026-12-16 17:55:52,014 [INFO] LLM extracted 1 deals | No han arrancado viñas para poner estas placas sol
+2026-12-16 17:55:52,025 [INFO] NEW: Google / ERG (Spain, None MW)
+2026-12-16 17:55:57,026 [INFO] ------- Processing article n. 6: Iberdrola impulsa la electrificacion del calor industrial en la fábrica de Naute -------
+2026-12-16 17:55:57,087 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1Nsa0htZzJFUDEtYUo4X0VhMEw5Z04xLWliMnotWXYzTC1SSVo5OXFESWxfSzJvTzdNUTJ0V0prel9hT0ZZTVVwZDAyanF4ZWpXR1ZZM0RsNF9PN3Y2Y1R5MDFKZ050dVlwVTh5YUpwNDRmdHBYSC02bE9hZ05vTzNfS3hNSTRPUnAycFZpRGZZeDJmMExtYzNiTGQxX2pSTUhlN1VoQ3BwWDQzMDZjT1d5bUpHSjNieFlKNlJyc3EzdXFiaV9iZERsa0UtSDhOeVQ3T0U4VQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:55:58,195 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:55:58,195 [INFO] Resolved Google News URL: https://forbes.es/ultima-hora/1089908/iberdrola-impulsa-la-electrificacion-del-calor-industrial-en-l
+2026-12-16 17:55:58,195 [INFO] URL: https://forbes.es/ultima-hora/1089908/iberdrola-impulsa-la-electrificacion-del-calor-industrial-en-la-fabrica-de-nauterra-calvo-en-carballo/
+2026-12-16 17:55:58,572 [INFO] Text length: 3365 chars | source: full
+2026-12-16 17:55:58,572 [INFO] Text preview: En concreto, el proyecto contempla la instalación y operación por parte de la energética de una caldera eléctrica de 3,25 megavatios (MW) térmicos, que se integrará en los actuales sistemas de producc...
+2026-12-16 17:55:58,572 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:56:07,809 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Iberdrola impulsa la electrificacion del calor industrial en
+2026-12-16 17:56:07,809 [INFO] LLM extracted 1 deals | Iberdrola impulsa la electrificacion del calor ind
+2026-12-16 17:56:07,810 [INFO] Not a signed deal — skipping: Iberdrola impulsa la electrificacion del calor industrial en
+2026-12-16 17:56:07,810 [INFO] ------- Processing article n. 6: AleaSoft: los centros de datos suman 6,3 GW en permisos de demanda y ponen el fo -------
+2026-12-16 17:56:07,867 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaWtpQkdtM0JMNFpZM25mY05DUTNsaGExTGkxMnc3aktKVUFjaE92dDBBc1VRMWZEUEppeElmblluSXQ1TjFUTnRGa1c4WUxqeWoyb3FndHdZVldaeV9XYWl4OGdnM25VbmMtUjA2TVJpekVkMUFxajZCTTVRc0Y0MkcwdkloMzli?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:56:08,979 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:56:08,980 [INFO] Resolved Google News URL: https://comunicae.es/notas-de-prensa/aleasoft-los-centros-de-datos-suman-63-gw-en
+2026-12-16 17:56:08,980 [INFO] URL: https://comunicae.es/notas-de-prensa/aleasoft-los-centros-de-datos-suman-63-gw-en
+2026-12-16 17:56:09,552 [INFO] Text length: 4617 chars | source: full
+2026-12-16 17:56:09,553 [INFO] Text preview: AleaSoft: los centros de datos suman 6,3 GW en permisos de demanda y ponen el foco en la red eléctrica
+Los centros de datos suman 6,3 GW de potencia con permisos de demanda en España. Su desarrollo ab...
+2026-12-16 17:56:09,553 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:56:21,643 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: AleaSoft: los centros de datos suman 6,3 GW en permisos de d
+2026-12-16 17:56:21,643 [INFO] LLM extracted 1 deals | AleaSoft: los centros de datos suman 6,3 GW en per
+2026-12-16 17:56:21,644 [INFO] Not a signed deal — skipping: AleaSoft: los centros de datos suman 6,3 GW en permisos de d
+2026-12-16 17:56:21,644 [INFO] ------- Processing article n. 6: Nauterra e Iberdrola se alían para electrificar el calor industrial en la fábric -------
+2026-12-16 17:56:21,690 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxNWHRUa1FHanhZTDB0QmZVM1gyNE1LeU1PTDkyY0VtM3E0Mm91MjJNNGhfVWJCMncyY1l1TEY3c0U1cV9uUDdZdHRPRER2YVMwR29lc2huVmJQeFpZNGlVSWQxX1JvVG4wZ19GQ2FOM0dpZkhwZENZS2tnVVpKZTRMVFp2R3lYN3lqeWt6Q25BUHVRSWZYbUY3cENKT3pndw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:56:22,777 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:56:22,777 [INFO] Resolved Google News URL: https://www.diariocritico.com/empresas/nauterra-iberdrola-alian-calor-industrial-fabrica-carballo
+2026-12-16 17:56:22,777 [INFO] URL: https://www.diariocritico.com/empresas/nauterra-iberdrola-alian-calor-industrial-fabrica-carballo
+2026-12-16 17:56:22,953 [INFO] Full text skipped (status 403): https://www.diariocritico.com/empresas/nauterra-iberdrola-alian-calor-industrial
+2026-12-16 17:56:22,953 [INFO] Text length: 239 chars | source: fallback
+2026-12-16 17:56:22,953 [INFO] Text preview: Nauterra e Iberdrola se alían para electrificar el calor industrial en la fábrica de Carballo - Diariocrítico.com
+
+Nauterra e Iberdrola se alían para electrificar el calor industrial en la fábrica de ...
+2026-12-16 17:56:22,953 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:56:37,031 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nauterra e Iberdrola se alían para electrificar el calor ind
+2026-12-16 17:56:37,032 [INFO] LLM extracted 1 deals | Nauterra e Iberdrola se alían para electrificar el
+2026-12-16 17:56:37,033 [INFO] Not a signed deal — skipping: Nauterra e Iberdrola se alían para electrificar el calor ind
+2026-12-16 17:56:37,033 [INFO] ------- Processing article n. 6: Fotovoltaico nel Vicentino, nuovo impianto Greenvolt da 582 kWp - ViPiù -------
+2026-12-16 17:56:37,098 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTE1mZkJoZ0tfTGVfR0o0WGFObUN2WnBSem12Z2thVXA3UXA4WXhEd2Y1azYxNTVmOEItZnkyMHlUN1c1bmRtejRSWHRGX2tTaTBLd2MwdFotTmxPSnpOZ0hCLUctR2NCRjlvdHFJaXNnQUE3UkxOc1VzSFdJaTg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:56:38,203 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:56:38,203 [INFO] Resolved Google News URL: https://www.vipiu.it/leggi/fotovoltaico-nel-vicentino-greenvolt-adesivi/
+2026-12-16 17:56:38,204 [INFO] URL: https://www.vipiu.it/leggi/fotovoltaico-nel-vicentino-greenvolt-adesivi/
+2026-12-16 17:56:38,432 [INFO] Full text skipped (status 403): https://www.vipiu.it/leggi/fotovoltaico-nel-vicentino-greenvolt-adesivi/
+2026-12-16 17:56:38,432 [INFO] Text length: 155 chars | source: fallback
+2026-12-16 17:56:38,432 [INFO] Text preview: Fotovoltaico nel Vicentino, nuovo impianto Greenvolt da 582 kWp - ViPiù
+
+Fotovoltaico nel Vicentino, nuovo impianto Greenvolt da 582 kWp &nbsp;&nbsp; ViPiù...
+2026-12-16 17:56:38,432 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:56:51,962 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Fotovoltaico nel Vicentino, nuovo impianto Greenvolt da 582 
+2026-12-16 17:56:51,963 [INFO] LLM extracted 1 deals | Fotovoltaico nel Vicentino, nuovo impianto Greenvo
+2026-12-16 17:56:51,964 [INFO] Not a signed deal — skipping: Fotovoltaico nel Vicentino, nuovo impianto Greenvolt da 582 
+2026-12-16 17:56:51,964 [INFO] ------- Processing article n. 6: Milioni spesi per l’importazione di energia elettrica, ma il Kosovo resta al bui -------
+2026-12-16 17:56:52,020 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxPc1YySHRyU1pDTUJydWZGM2ZCVE92MXdYbjZVaV9Wc0tmR19ZeG45bzdlVGF0Rml0Q0p4clpWbmt0akxjWXNrZm1SWGJDa2JjZ1NReENFRFNHeXk1eDFzcG85enhOdUhsMkZ2bVZ4QW5nZFJnZGZQWEViU1NZS0JkUE1HS0pRQWJaZVJ5amdaSzAyUWNRLWg3TW5ZX0doZ0doM1lZWENkMWVSMTN5UU9hemdibnAxaFBIRnM2SnJfNA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:56:53,155 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:56:53,156 [INFO] Resolved Google News URL: https://www.balcanicaucaso.org/cp_article/milioni-spesi-per-limportazione-di-energia-elettrica-ma-il
+2026-12-16 17:56:53,156 [INFO] URL: https://www.balcanicaucaso.org/cp_article/milioni-spesi-per-limportazione-di-energia-elettrica-ma-il-kosovo-resta-al-buio/
+2026-12-16 17:56:53,648 [INFO] Text length: 9587 chars | source: full
+2026-12-16 17:56:53,648 [INFO] Text preview: Milioni spesi per l’importazione di energia elettrica, ma il Kosovo resta al buio
+I partiti di opposizione in Kosovo criticano il governo Kurti per non aver investito in nuove capacità di produzione e...
+2026-12-16 17:56:53,648 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:57:06,602 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Milioni spesi per l’importazione di energia elettrica, ma il
+2026-12-16 17:57:06,602 [INFO] LLM extracted 1 deals | Milioni spesi per l’importazione di energia elettr
+2026-12-16 17:57:06,603 [INFO] Not a signed deal — skipping: Milioni spesi per l’importazione di energia elettrica, ma il
+2026-12-16 17:57:06,603 [INFO] ------- Processing article n. 6: Eni, accordo con Equinor su acquisto gas per Francia da 1,6 mld mc annui - Marke -------
+2026-12-16 17:57:06,659 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixAFBVV95cUxQZXJuVWExMlB0N3dCSFkzZ0VnUkZxM1hEYW1ESU45M3Jxc3pQcnRoU2l6TXdoZ0dHWTJPLV9DT2hNSXJFNVBsUGI4SEVWR05rNDliMlQ2a0tmS3VDaWQtcDhvZ2lEY3NTaThyLWZwd2w2Q0RScTJra21pMFIwdVhCWFczNTFNSlRSdjJXWldiNkNEUmtwWW02TlQ5QlIxZ0I5MmFvZFg2TFNULVowYlBvTDFMRXQ3TzBTNE9fTFctcjh2Z1Fq?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:57:07,767 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:57:07,768 [INFO] Resolved Google News URL: https://it.marketscreener.com/notizie/eni-accordo-con-equinor-su-acquisto-gas-per-francia-da-1-6-mld
+2026-12-16 17:57:07,768 [INFO] URL: https://it.marketscreener.com/notizie/eni-accordo-con-equinor-su-acquisto-gas-per-francia-da-1-6-mld-mc-annui-ce7850dfde8ff42d
+2026-12-16 17:57:07,787 [INFO] Full text skipped (status 403): https://it.marketscreener.com/notizie/eni-accordo-con-equinor-su-acquisto-gas-pe
+2026-12-16 17:57:07,787 [INFO] Text length: 205 chars | source: fallback
+2026-12-16 17:57:07,787 [INFO] Text preview: Eni, accordo con Equinor su acquisto gas per Francia da 1,6 mld mc annui - MarketScreener Italia
+
+Eni, accordo con Equinor su acquisto gas per Francia da 1,6 mld mc annui &nbsp;&nbsp; MarketScreener I...
+2026-12-16 17:57:07,787 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:57:22,157 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni, accordo con Equinor su acquisto gas per Francia da 1,6 
+2026-12-16 17:57:22,157 [INFO] LLM extracted 1 deals | Eni, accordo con Equinor su acquisto gas per Franc
+2026-12-16 17:57:22,158 [INFO] Not a signed deal — skipping: Eni, accordo con Equinor su acquisto gas per Francia da 1,6 
+2026-12-16 17:57:22,158 [INFO] ------- Processing article n. 6: Il settore elettrico si trova ad affrontare tre sfide principali che devono esse -------
+2026-12-16 17:57:22,204 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxQaW9BOG9GMm1vQW52YTF6WFRlRG9aSU9MRk80SVhvU0xMOUh4V1Q4NVZZWUlFSFlMcTlFX2kzQTgxdG4xWHIwX0N2cllITHVlQ2RQUzV4aW1GUU9iSXZGZDNCaklTN01MbkE3Qzd2LXFraG1yVGcyamU2dzh2TkRDQnRBdzRUYndqNTR1QWVPYk5EN3pCOXdqeg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:57:23,305 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:57:23,305 [INFO] Resolved Google News URL: https://www.vietnam.vn/it/nganh-dien-dang-dung-truoc-ba-bai-toan-lon-can-giai-quyet-dong-thoi
+2026-12-16 17:57:23,305 [INFO] URL: https://www.vietnam.vn/it/nganh-dien-dang-dung-truoc-ba-bai-toan-lon-can-giai-quyet-dong-thoi
+2026-12-16 17:57:24,197 [INFO] Text length: 6006 chars | source: full
+2026-12-16 17:57:24,197 [INFO] Text preview: Il settore elettrico si trova ad affrontare tre sfide principali che devono essere affrontate simultaneamente.
+Si prevede che la domanda di elettricità aumenterà dell'11-13,4% per raggiungere gli obie...
+2026-12-16 17:57:24,197 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:57:36,542 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Il settore elettrico si trova ad affrontare tre sfide princi
+2026-12-16 17:57:36,543 [INFO] LLM extracted 1 deals | Il settore elettrico si trova ad affrontare tre sf
+2026-12-16 17:57:36,544 [INFO] Not a signed deal — skipping: Il settore elettrico si trova ad affrontare tre sfide princi
+2026-12-16 17:57:36,544 [INFO] ------- Processing article n. 6: L’intelligenza artificiale è digitale, ma i soldi si fanno nelle fabbriche - How -------
+2026-12-16 17:57:36,595 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiO0FVX3lxTE1wVk1qVS1TRk5SWncxM0lzWDEwdHhWZC01Sl9Zdkd2VGVlTmc3UmdqSjB0X3JJYVRiMVBZ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:57:37,692 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:57:37,693 [INFO] Resolved Google News URL: https://t.co/VbuSUDa6Og
+2026-12-16 17:57:37,693 [INFO] URL: https://t.co/VbuSUDa6Og
+2026-12-16 17:57:37,800 [WARNING] discarding data: https://t.co/VbuSUDa6Og
+2026-12-16 17:57:37,800 [INFO] Full text extraction empty: https://t.co/VbuSUDa6Og
+2026-12-16 17:57:37,801 [INFO] Text length: 185 chars | source: fallback
+2026-12-16 17:57:37,801 [INFO] Text preview: L’intelligenza artificiale è digitale, ma i soldi si fanno nelle fabbriche - Howl.Link
+
+L’intelligenza artificiale è digitale, ma i soldi si fanno nelle fabbriche &nbsp;&nbsp; Howl.Link...
+2026-12-16 17:57:37,801 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:57:51,581 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: L’intelligenza artificiale è digitale, ma i soldi si fanno n
+2026-12-16 17:57:51,582 [INFO] LLM extracted 1 deals | L’intelligenza artificiale è digitale, ma i soldi 
+2026-12-16 17:57:51,583 [INFO] Not a signed deal — skipping: L’intelligenza artificiale è digitale, ma i soldi si fanno n
+2026-12-16 17:57:51,583 [INFO] ------- Processing article n. 6: Ha Tinh: Promuovere l'energia solare sui tetti ed espandere la tecnologia delle  -------
+2026-12-16 17:57:51,635 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUZqM1hfUEUxOWw1cngtd1k4YWpTdFFDU2RmOVRmVVEyTmVIdExXbnBUWlFMMDFEaUNNa2FBQ3NqOFZiRDVJNmtmRDNPbTJqMWgxSWcyRUc4ODRtMzM2UXFzQXZoVVhQWVluUkNEcGdoVVp5ajhEdFhFblFaOVN3d1JzQldLY0hXSmFQN1pkZEs4R2Z4NVpOaDRHSQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:57:52,735 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:57:52,736 [INFO] Resolved Google News URL: https://www.vietnam.vn/it/ha-tinh-thuc-day-dien-mat-troi-mai-nha-mo-rong-pin-luu-tru-nang-luong
+2026-12-16 17:57:52,736 [INFO] URL: https://www.vietnam.vn/it/ha-tinh-thuc-day-dien-mat-troi-mai-nha-mo-rong-pin-luu-tru-nang-luong
+2026-12-16 17:57:53,677 [INFO] Text length: 7816 chars | source: full
+2026-12-16 17:57:53,677 [INFO] Text preview: Ha Tinh: Promuovere l'energia solare sui tetti ed espandere la tecnologia delle batterie per l'accumulo di energia.
+L'energia solare sta aiutando le imprese e le famiglie di Ha Tinh a ridurre i costi,...
+2026-12-16 17:57:53,678 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:58:06,912 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ha Tinh: Promuovere l'energia solare sui tetti ed espandere 
+2026-12-16 17:58:06,912 [INFO] LLM extracted 1 deals | Ha Tinh: Promuovere l'energia solare sui tetti ed 
+2026-12-16 17:58:06,913 [INFO] Not a European deal — skipping: industrial customers in Vung Ang economic zone / VinEnergo (Vietnam, 22 MW)
+2026-12-16 17:58:06,913 [INFO] ------- Processing article n. 6: "Chciałoby się, by polski elektryk był popularny jak maluch". Umowa z tajwańskim -------
+2026-12-16 17:58:06,958 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXNqRXVOR0oxb1BGWklQeU5sQWMtdUhweFZBSTVLQ1FXNnpjWnpDMXo5dFBOcmZUcVM1RXNsVHpsZkFDWUN3RmN4TWEtOWFSVWdyQ3NlOUJXekd6V3RPaTVYLXlWRGVhUnQzcjZNNjBid2Q5eWxDSUtxTEFMMHpfam9VTjdoSy04cjl6WnpXTnYxbDlScHlaQ0lENA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:58:08,049 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:58:08,050 [INFO] Resolved Google News URL: https://wyborcza.biz/biznes/7,156481,33182358,polska-z-tajwanem-szykuje-nowa-e-motoryzacje.html
+2026-12-16 17:58:08,050 [INFO] URL: https://wyborcza.biz/biznes/7,156481,33182358,polska-z-tajwanem-szykuje-nowa-e-motoryzacje.html
+2026-12-16 17:58:09,275 [INFO] Text length: 188 chars | source: full
+2026-12-16 17:58:09,275 [INFO] Text preview: Aby czytać nasze artykuły wyłącz AdBlocka/uBlocka lub dodaj wyjątek dla naszej domeny.
+Spokojnie, dodanie wyjątku nie wyłączy blokowania reklam.
+Nieznany błąd - nie można wyświetlić strony...
+2026-12-16 17:58:09,275 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:58:21,972 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: "Chciałoby się, by polski elektryk był popularny jak maluch"
+2026-12-16 17:58:21,972 [INFO] LLM extracted 1 deals | "Chciałoby się, by polski elektryk był popularny j
+2026-12-16 17:58:21,973 [INFO] Not a signed deal — skipping: "Chciałoby się, by polski elektryk był popularny jak maluch"
+2026-12-16 17:58:21,973 [INFO] ------- Processing article n. 6: Polacy zwrócili już 6,2 mld opakowań. System kaucyjny wchodzi w fazę stabilizacj -------
+2026-12-16 17:58:22,027 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0dCbnlyci1Na0U3VFBMcU9jd1FKdll3TVZ6c1lBazJxcVZyS3ZRbXhlYjhNd2lUMzU2QkM2SXY1MERJajZEQXdITkdmeHgxNnJfbUdXdFpWSEp2UFYtbFlYcmRzbHE4ZU1TcjVITFVtOHd2T1ZySE9NRnZCNlZWemdnamRtRVhkbVptSlBTT19mTGhpeXU3TTRtOE1SWWZJb2tOMUJhOTJHSlZOQUFNQW5pdHFqdTJXc2c4R2xENmNKR3puWUZ0djlJNWRZMnZSa21KbXg3QXU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:58:23,135 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:58:23,135 [INFO] Resolved Google News URL: https://www.wiadomoscihandlowe.pl/opakowania-i-recykling/rekord-systemu-kaucyjnego-6-2-mld-zwroconyc
+2026-12-16 17:58:23,135 [INFO] URL: https://www.wiadomoscihandlowe.pl/opakowania-i-recykling/rekord-systemu-kaucyjnego-6-2-mld-zwroconych-butelek-i-puszek-w-calej-polsce-2540252
+2026-12-16 17:58:23,625 [INFO] Text length: 2119 chars | source: full
+2026-12-16 17:58:23,625 [INFO] Text preview: Z artykułu dowiesz się:
+- Ile zwrotów przyjmują automaty kaucyjne?
+- Skąd wolniejsze tempo przyrostu sieci i zwrotów opakowań?
+- Rola małych sklepów w systemie kaucyjny...
+Dziękujemy, że nas czytasz!
+...
+2026-12-16 17:58:23,625 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:58:37,531 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Polacy zwrócili już 6,2 mld opakowań. System kaucyjny wchodz
+2026-12-16 17:58:37,531 [INFO] LLM extracted 1 deals | Polacy zwrócili już 6,2 mld opakowań. System kaucy
+2026-12-16 17:58:37,532 [INFO] Not a signed deal — skipping: Polacy zwrócili już 6,2 mld opakowań. System kaucyjny wchodz
+2026-12-16 17:58:37,532 [INFO] ------- Processing article n. 6: Umowa otwierająca nowe możliwości. Płockie liceum nawiązało współpracę z Uniwers -------
+2026-12-16 17:58:37,577 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZRDNBN3BDeUxMMnZ2RW5VQUR1bzBReHQxckwwaEtSeGF2Rjc1NElwY0Z2bkt5UXFvOXo4bm9xQ3g3aEJFTERZVUpQTk4tNmhoclRhcWQwMXU5bG9UcG9lTFlJZlowSllo?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:58:38,675 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:58:38,676 [INFO] Resolved Google News URL: https://tp.com.pl/artykul/umowa-otwierajaca-nowe-n1891247
+2026-12-16 17:58:38,676 [INFO] URL: https://tp.com.pl/artykul/umowa-otwierajaca-nowe-n1891247
+2026-12-16 17:58:38,748 [INFO] Full text skipped (status 403): https://tp.com.pl/artykul/umowa-otwierajaca-nowe-n1891247
+2026-12-16 17:58:38,748 [INFO] Text length: 245 chars | source: fallback
+2026-12-16 17:58:38,748 [INFO] Text preview: Umowa otwierająca nowe możliwości. Płockie liceum nawiązało współpracę z Uniwersytetem Mazowieckim - Tygodnik Płocki
+
+Umowa otwierająca nowe możliwości. Płockie liceum nawiązało współpracę z Uniwersyt...
+2026-12-16 17:58:38,748 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:58:52,404 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Umowa otwierająca nowe możliwości. Płockie liceum nawiązało 
+2026-12-16 17:58:52,405 [INFO] LLM extracted 1 deals | Umowa otwierająca nowe możliwości. Płockie liceum 
+2026-12-16 17:58:52,405 [INFO] Not a signed deal — skipping: Umowa otwierająca nowe możliwości. Płockie liceum nawiązało 
+2026-12-16 17:58:52,405 [INFO] ------- Processing article n. 6: Nadara e NKT assinam contrato de 10 anos para fornecimento de energia eólica em  -------
+2026-12-16 17:58:52,450 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiygFBVV95cUxObEFFSXVLZFlvdnVRZDYyWXl3ZlRFNkc0MHpsMjdWdC1iX24zSF9PZVBvZ1BDSGhyVTJhbVgwd3l2RVhDc3VBRjhqa2Y3bXFsUmpQclZraldkT29wMEdNd0E4bUpucVVVZjdFakxKQVp0dkVNYWNZMjZJZlB3aWJuMHZhemJ2cmMwQmZCNjdjRmdrbE85VDZtUjRISDhoNklleDhuZF9rQVE1dlpTVUdIbUpONDBjb2VMZDFUcU9hLURacU1DMlBvc19n?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:58:53,544 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:58:53,544 [INFO] Resolved Google News URL: https://jornaleconomico.sapo.pt/noticias/nadara-e-nkt-assinam-contrato-de-10-anos-para-fornecimento-
+2026-12-16 17:58:53,545 [INFO] URL: https://jornaleconomico.sapo.pt/noticias/nadara-e-nkt-assinam-contrato-de-10-anos-para-fornecimento-de-energia-eolica-em-portugal/
+2026-12-16 17:58:54,097 [INFO] Text length: 2347 chars | source: full
+2026-12-16 17:58:54,097 [INFO] Text preview: A Nadara e a fabricante de cabos NKT anunciaram hoje a assinatura de um contrato de compra e venda de energia (PPA) corporativo de dez anos para um novo parque eólico terrestre em Portugal, com 18 meg...
+2026-12-16 17:58:54,097 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:59:07,038 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nadara e NKT assinam contrato de 10 anos para fornecimento d
+2026-12-16 17:59:07,038 [INFO] LLM extracted 1 deals | Nadara e NKT assinam contrato de 10 anos para forn
+2026-12-16 17:59:07,049 [INFO] UPDATE: NKT / Nadara (Portugal, 18 MW) — canonical ID: 2236
+2026-12-16 17:59:12,050 [INFO] ------- Processing article n. 7: Britânica Nadara assina contrato de energia de 10 anos em Portugal com a dinamar -------
+2026-12-16 17:59:12,102 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcElXbXFUYXZlcnZlY1V3cm5ubmJIaXVFVG9ZMHVWYkUtRjZiOWhNNHdfN21Zb0ttbU1qODVDdFJKa2tOWHExMEJ2Nkp5Uno3Z1FvZDhPdkxNVmptbUwzZkRWbU0ySHNDNXJaendIVEhTZGFXZVAxUW5sanpTZU5QdkFJTUtRbm9UZnVyM3hMdTJvb3VwLVFydW0xTDNHMElSeHRJRkg5YXZfLWpaS241azhXNmtxWmNQSE1pc19iLTQwdjMycmJnTGZlVEJvNDNVX3BaYVBOSmRUeDltS0Vv?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:59:13,218 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:59:13,218 [INFO] Resolved Google News URL: https://www.jornaldenegocios.pt/empresas/energia/detalhe/britanica-nadara-assina-contrato-de-energia
+2026-12-16 17:59:13,218 [INFO] URL: https://www.jornaldenegocios.pt/empresas/energia/detalhe/britanica-nadara-assina-contrato-de-energia-de-10-anos-em-portugal-com-a-dinamarquesa-nkt
+2026-12-16 17:59:13,918 [INFO] Text length: 2494 chars | source: full
+2026-12-16 17:59:13,918 [INFO] Text preview: Britânica Nadara assina contrato de energia de 10 anos em Portugal com a dinamarquesa NKT
+A fabricante nórdica de cabos de energia – que investiu 50 milhões de euros na expansão da sua fábrica em Espo...
+2026-12-16 17:59:13,918 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:59:22,218 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Britânica Nadara assina contrato de energia de 10 anos em Po
+2026-12-16 17:59:22,219 [INFO] LLM extracted 1 deals | Britânica Nadara assina contrato de energia de 10 
+2026-12-16 17:59:22,229 [INFO] UPDATE: NKT / Nadara (Portugal, 18 MW) — canonical ID: 2236
+2026-12-16 17:59:27,230 [INFO] ------- Processing article n. 8: PS acusa Governo de cortar 40% na habitação - dnoticias.pt -------
+2026-12-16 17:59:27,284 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjFYdkoybWZ6Tnk2X3FGVy1IWEZXWm5qa0tzSmFxSmxWeHFYNkl0RUhHTEZ3RjF1N1RDZFFHY3ltMjZBMFhjYTQydkJZQ18zMVBRVFBMeWNBcl81RDFGUDdYNlNldHpLTGV4LXFuTVRXNWoyaDBPUEFYcU9IVlRuQUNfcHNTelZMUWFqTTNxNA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:59:28,463 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:59:28,464 [INFO] Resolved Google News URL: https://www.dnoticias.pt/2026/12/16/516547-ps-acusa-governo-de-cortar-40-na-habitacao/
+2026-12-16 17:59:28,464 [INFO] URL: https://www.dnoticias.pt/2026/12/16/516547-ps-acusa-governo-de-cortar-40-na-habitacao/
+2026-12-16 17:59:28,705 [INFO] Text length: 1809 chars | source: full
+2026-12-16 17:59:28,706 [INFO] Text preview: O PS acusou, esta tarde, o Governo Regional de reduzir em 40% as verbas destinadas Ã habitaÃ§Ã£o em 2027, questionando a prioridade atribuÃda pelo Executivo a um sector em que a Madeira apresenta nece...
+2026-12-16 17:59:28,706 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:59:36,801 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: PS acusa Governo de cortar 40% na habitação - dnoticias.pt
+2026-12-16 17:59:36,801 [INFO] LLM extracted 1 deals | PS acusa Governo de cortar 40% na habitação - dnot
+2026-12-16 17:59:36,802 [INFO] Not a signed deal — skipping: PS acusa Governo de cortar 40% na habitação - dnoticias.pt
+2026-12-16 17:59:36,802 [INFO] ------- Processing article n. 8: Índia e UE concluem Acordo de Livre Comércio, envolvendo energia, tecnologia e s -------
+2026-12-16 17:59:36,850 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOG5LNWI4OHFLdDh6QTNCVWx2cmxHSGtMbWU5MkZwT29UTzJETkFUZ2t1LWR2bG1UVHBIaTRaOGVMa09vSmpSRC1rNnMtYkNRbDVMSGlPLW1yQS1iSVBPcmJmVl9VOE9OUGJxZ3Y3OVlxakk2eG1vRzFFM3NMa190U1Bub0RIeHB3R2hBV05UeHpWZkk0RnVDN2JDa1k4eFVsT09JQW5MS1k5RlBmbFdOWHVXTmVWOXZFaUxvMkhQWVo4NDhGdU1fbHM5c0RVYVhCLTVXcURXUC0wdjdINzRVR3FNeExsaHNfQ0tB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:59:37,954 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:59:37,955 [INFO] Resolved Google News URL: https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/india-e-ue-concluem-acordo-de-livre
+2026-12-16 17:59:37,955 [INFO] URL: https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/india-e-ue-concluem-acordo-de-livre-comercio-envolvendo-energia-tecnologia-e-seguranca.htm
+2026-12-16 17:59:37,999 [INFO] Full text skipped (status 403): https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/16/india-e-ue-conc
+2026-12-16 17:59:37,999 [INFO] Text length: 219 chars | source: fallback
+2026-12-16 17:59:37,999 [INFO] Text preview: Índia e UE concluem Acordo de Livre Comércio, envolvendo energia, tecnologia e segurança - UOL Economia
+
+Índia e UE concluem Acordo de Livre Comércio, envolvendo energia, tecnologia e segurança &nbsp;...
+2026-12-16 17:59:37,999 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 17:59:52,886 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Índia e UE concluem Acordo de Livre Comércio, envolvendo ene
+2026-12-16 17:59:52,886 [INFO] LLM extracted 1 deals | Índia e UE concluem Acordo de Livre Comércio, envo
+2026-12-16 17:59:52,887 [INFO] Not a signed deal — skipping: Índia e UE concluem Acordo de Livre Comércio, envolvendo ene
+2026-12-16 17:59:52,887 [INFO] ------- Processing article n. 8: EDP acerta compra de distribuidora de energia no Espírito Santo - MegaWhat -------
+2026-12-16 17:59:52,946 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxOVTQ3bXBzTlFVV0FKME9OQndHek1mTkJrTjdPbEY4VlR3YUhNMW0zMEFrRUw1aUUxUXptNFJSYU1nRUwxb3oyTTBTaTZtbGszZWRrT18xNUpVWG5tVEM0X3ZhMVplRFoxUDFKTmRPbzJSNmtROGNMZzhrVlFwenpEcENray1VeW8wUVM1SDJxMThxcnd3MW04U0dUbzNhb1o1OTR3RUVYSzNLamZKLU9YaVZsamx1V1RYUlBvSXBR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 17:59:54,050 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 17:59:54,051 [INFO] Resolved Google News URL: https://megawhat.uol.com.br/economia-e-politica/empresas/edp-acerta-compra-de-distribuidora-de-energ
+2026-12-16 17:59:54,051 [INFO] URL: https://megawhat.uol.com.br/economia-e-politica/empresas/edp-acerta-compra-de-distribuidora-de-energia-no-espirito-santo/
+2026-12-16 17:59:54,936 [INFO] Text length: 3025 chars | source: full
+2026-12-16 17:59:54,936 [INFO] Text preview: A EDP Espírito Santo assinou contrato para comprar a Empresa Luz e Força Santa Maria (ELFSM), responsável pelo fornecimento de energia em 11 municípios da região Noroeste do Espírito Santo. Com a conc...
+2026-12-16 17:59:54,936 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 18:00:07,290 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EDP acerta compra de distribuidora de energia no Espírito Sa
+2026-12-16 18:00:07,290 [INFO] LLM extracted 1 deals | EDP acerta compra de distribuidora de energia no E
+2026-12-16 18:00:07,291 [INFO] Not a signed deal — skipping: EDP acerta compra de distribuidora de energia no Espírito Sa
+2026-12-16 18:00:07,291 [INFO] ------- Processing article n. 8: Lula explica que não assinou declaração final do G20 por discordar e considerar  -------
+2026-12-16 18:00:07,337 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxPdHdad3RuR3NjTDlqX2xQWHNUYjY5c0pUQ1cwd3EtOVBkelFRbm9WNjNRbDlseTdzMlNEMzk2ZkhiQUpJQVAzVERIRndhcGU4ZFliUjBhX2ZlcFhuS2RYOExodXFNMGFIOEpLaUNpMkhfU3g3Mm5Hbk1PNVRBaWR2OFU1Y3JReFhMSDlCWnJIZm9ycTZWbnhGNktTbEc2S1lkbGstd0NPdHkyRU5VdHRSTUZuQ09CS1BsMWw3Vnk5ODk5clJhb3BmQlRQMA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 18:00:08,459 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 18:00:08,459 [INFO] Resolved Google News URL: https://avozdocampo.com/bahia/lula-explica-que-nao-assinou-declaracao-final-do-g20-por-discordar-e-c
+2026-12-16 18:00:08,459 [INFO] URL: https://avozdocampo.com/bahia/lula-explica-que-nao-assinou-declaracao-final-do-g20-por-discordar-e-considerar-decisoes-inoperantes/
+2026-12-16 18:00:09,484 [INFO] Text length: 2718 chars | source: full
+2026-12-16 18:00:09,484 [INFO] Text preview: O presidente Lula afirmou que o Brasil não assinou a declaração final do G20 porque discordava do conteúdo e considerava as decisões inoperantes. O Brasil foi o único país a não assinar o documento di...
+2026-12-16 18:00:09,484 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 18:00:21,589 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Lula explica que não assinou declaração final do G20 por dis
+2026-12-16 18:00:21,589 [INFO] LLM extracted 1 deals | Lula explica que não assinou declaração final do G
+2026-12-16 18:00:21,590 [INFO] Not a signed deal — skipping: Lula explica que não assinou declaração final do G20 por dis
+2026-12-16 18:00:21,590 [INFO] ------- Processing article n. 8: Egito: Banco Africano de Desenvolvimento aprova 100 milhões de dólares para o pr -------
+2026-12-16 18:00:21,631 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUFIUFRIcFIwZ3cxVFlQa2g4Wi1SSmFrQWprUmRnTEtXZW9HdjM1RXB2XzJ4TEN0TE9pX3h5OHU1eHdBckdRTnFzUmVYV3lobVk5b1pFa1FrdU9tNHBfRWNGV2NHTjU3VnJNVmIxcThROWFPQTRaalNYNXRQOWVob29XWUFTaHdOQ0VEdW5YZ0wwcnZVYzRVVnRxV1liazRRR19USjJOQnl4MUE4Sy1zTE92dkFCUTNYd09Fdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-16 18:00:22,822 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-16 18:00:22,822 [INFO] Resolved Google News URL: https://www.afdb.org/pt/noticias-e-eventos/comunicados-de-imprensa/egito-banco-africano-desenvolvime
+2026-12-16 18:00:22,822 [INFO] URL: https://www.afdb.org/pt/noticias-e-eventos/comunicados-de-imprensa/egito-banco-africano-desenvolvimento-aprova-100-99460
+2026-12-16 18:00:22,899 [INFO] Full text skipped (status 403): https://www.afdb.org/pt/noticias-e-eventos/comunicados-de-imprensa/egito-banco-a
+2026-12-16 18:00:22,900 [INFO] Text length: 367 chars | source: fallback
+2026-12-16 18:00:22,900 [INFO] Text preview: Egito: Banco Africano de Desenvolvimento aprova 100 milhões de dólares para o projeto Energy Valley de energia solar e armazenamento em baterias - African Development Bank Group
+
+Egito: Banco Africano...
+2026-12-16 18:00:22,900 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-16 18:00:37,380 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Egito: Banco Africano de Desenvolvimento aprova 100 milhões 
+2026-12-16 18:00:37,380 [INFO] LLM extracted 1 deals | Egito: Banco Africano de Desenvolvimento aprova 10
+2026-12-16 18:00:37,381 [INFO] Not a signed deal — skipping: Egito: Banco Africano de Desenvolvimento aprova 100 milhões 
+2026-12-16 18:00:37,381 [INFO] Run complete. New deals: 5, Updates: 3
+2026-12-16 18:00:37,394 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1605 deals)
+2026-12-16 18:00:51,708 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-16 18:00:51,708 [INFO] Email log summary generated by groq-120b
+2026-12-16 18:00:53,416 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
