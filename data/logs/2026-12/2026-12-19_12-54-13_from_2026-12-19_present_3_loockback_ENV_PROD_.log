@@ -1,0 +1,101 @@
+2026-12-19 12:54:13,533 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-19 12:54:13,542 [INFO] Loaded 1818 existing deals for dedup matching
+2026-12-19 12:54:13,543 [INFO] Searching from 2026-12-19 to present with 3 loockback days
+2026-12-19 12:54:13,666 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-19 12:54:14,736 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-19 12:54:15,863 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-19 12:54:17,203 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-19&hl=en&gl=US&ceid=US:en: 4 results
+2026-12-19 12:54:19,487 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-19&hl=en&gl=US&ceid=US:en: 1 results
+2026-12-19 12:54:21,727 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-19&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-19 12:54:23,952 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-19&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-19 12:54:26,217 [WARNING] Google News RSS error [fr] 'contrat d'achat d'électricité signé': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-19&hl=fr&gl=FR&ceid=FR:fr
+2026-12-19 12:54:28,469 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-19&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-19 12:54:30,686 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-19&hl=es&gl=ES&ceid=ES:es: 1 results
+2026-12-19 12:54:32,956 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-19&hl=es&gl=ES&ceid=ES:es: 0 results
+2026-12-19 12:54:35,170 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-19&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-19 12:54:37,413 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-19&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-19 12:54:39,655 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-19&hl=pl&gl=PL&ceid=PL:pl: 0 results
+2026-12-19 12:54:41,858 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-19&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-19 12:54:44,077 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-19&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-19 12:54:46,403 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-19&hl=pt&gl=PT&ceid=PT:pt: 1 results
+2026-12-19 12:54:48,649 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-19&hl=pt&gl=PT&ceid=PT:pt: 0 results
+2026-12-19 12:54:50,649 [INFO] Total raw articles collected: 7
+2026-12-19 12:54:50,929 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-19 12:54:52,439 [INFO] Extra RSS [elperiodicodelaenergia.com]: 2 results
+2026-12-19 12:54:53,448 [INFO] Unique unseen articles: 6
+2026-12-19 12:54:53,449 [INFO] ------- Processing article n. 0: Rhetoric has hit a roadblock: Turkey is left out of the loop on trade, energy, a -------
+2026-12-19 12:54:53,537 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd0s3VlpKYV9pMHJBM1RWM0x3UHVvaFV6Wkw0a0tiTUxVVEhJemJfRE1Bb0xXRGxjdDdFV2prRDc3dmV5MTZVellFc0U1U1gwVzZrbEdaYkdINkZyZGp2QjFDVDA3bnE3X2ZReXhCRXVNd1FLY0ZiN2hnaER4dEFBaGZUYmpndHNzM0ZjcWZZdng3YUZPNUc4VDdTa1RnWHpjOHF5eE1WcjltcnZkYUloTjdEMjBhWHpqNGJmel8zSjk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:54:54,640 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:54:54,640 [INFO] Resolved Google News URL: https://www.birgun.net/haber/rhetoric-has-hit-a-roadblock-turkey-is-left-out-of-the-loop-on-trade-en
+2026-12-19 12:54:54,640 [INFO] URL: https://www.birgun.net/haber/rhetoric-has-hit-a-roadblock-turkey-is-left-out-of-the-loop-on-trade-energy-and-defence-752957
+2026-12-19 12:54:54,749 [INFO] Text length: 7265 chars | source: full
+2026-12-19 12:54:54,749 [INFO] Text preview: International News
+Turkey, which has been turned into Europe’s refugee warehouse, bears the burden of the continent’s cheap labour and defence needs, and plays a key role in the US’s imperialist plans...
+2026-12-19 12:54:54,749 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:54:55,119 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Rhetoric has hit a roadblock: Turkey is left out of the loop
+2026-12-19 12:54:55,119 [INFO] LLM extracted 1 deals | Rhetoric has hit a roadblock: Turkey is left out o
+2026-12-19 12:54:55,121 [INFO] Not a signed deal — skipping: Rhetoric has hit a roadblock: Turkey is left out of the loop
+2026-12-19 12:54:55,122 [INFO] ------- Processing article n. 0: Assem Korayem Elevated to Chief Operating Officer at TotalEnergies in Egypt - hr -------
+2026-12-19 12:54:55,171 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDJJOWttc09JUGk5d3otTmtzZHUwQ01jUWQ5bkZraUpocnRJR1I5czZJRkVFcTVkSTRjeVVqYU96MFVPZmNjTU80M3Z3eDE1UmJhcUdXaUpwc056WXhXWjRvTU1zWHZLZ3RwSWU1d2xGUEs1Rk40ZHl5RVVJeXdKd3VEMlJJdU9KMEp6TEpSX1EtTjc2RWVzUkRNQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:54:56,299 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:54:56,300 [INFO] Resolved Google News URL: https://hrtoday.in/assem-korayem-elevated-to-chief-operating-officer-at-totalenergies-in-egypt/
+2026-12-19 12:54:56,300 [INFO] URL: https://hrtoday.in/assem-korayem-elevated-to-chief-operating-officer-at-totalenergies-in-egypt/
+2026-12-19 12:54:56,358 [INFO] Full text skipped (status 403): https://hrtoday.in/assem-korayem-elevated-to-chief-operating-officer-at-totalene
+2026-12-19 12:54:56,359 [INFO] Text length: 189 chars | source: fallback
+2026-12-19 12:54:56,359 [INFO] Text preview: Assem Korayem Elevated to Chief Operating Officer at TotalEnergies in Egypt - hrtoday.in
+
+Assem Korayem Elevated to Chief Operating Officer at TotalEnergies in Egypt &nbsp;&nbsp; hrtoday.in...
+2026-12-19 12:54:56,359 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:55:10,235 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Assem Korayem Elevated to Chief Operating Officer at TotalEn
+2026-12-19 12:55:10,236 [INFO] LLM extracted 1 deals | Assem Korayem Elevated to Chief Operating Officer 
+2026-12-19 12:55:10,237 [INFO] Not a signed deal — skipping: Assem Korayem Elevated to Chief Operating Officer at TotalEn
+2026-12-19 12:55:10,237 [INFO] ------- Processing article n. 0: US announces US$5.9bn in Africa summit deals spanning power, cable and minerals  -------
+2026-12-19 12:55:10,291 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVlMb0ExWVVQMHBpV2ZmSE9lNWVzcXZUV2xZRGxKYkxOMlZDNjhjOURlNG5tdWdtSllFNERORUFESkowcFhMZVQyNzhkUDliQ3pHRGktUjhqOVJadGFhWUxXRWFhRVE1Zi16anZSVjlqQ2RQa2J5LWdrWFQyVkVaWXEta1JlLTZfaGxidU9EVWY2UWJyZ2FwZmdxdWZhWHhJa0JCVnEteV8tVFk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:55:11,392 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:55:11,392 [INFO] Resolved Google News URL: https://www.londondaily.news/us-announces-us5-9bn-in-africa-summit-deals-spanning-power-cable-and-mi
+2026-12-19 12:55:11,392 [INFO] URL: https://www.londondaily.news/us-announces-us5-9bn-in-africa-summit-deals-spanning-power-cable-and-minerals/
+2026-12-19 12:55:11,552 [INFO] Text length: 4038 chars | source: full
+2026-12-19 12:55:11,552 [INFO] Text preview: The United States announced US$5.9 billion in commercial deals, investments and financing commitments associated with the 18th US–Africa Business Summit, held in Port Louis, Mauritius, from 6 to 9 Dec...
+2026-12-19 12:55:11,552 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:55:25,483 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: US announces US$5.9bn in Africa summit deals spanning power,
+2026-12-19 12:55:25,483 [INFO] LLM extracted 1 deals | US announces US$5.9bn in Africa summit deals spann
+2026-12-19 12:55:25,485 [INFO] Not a signed deal — skipping: US announces US$5.9bn in Africa summit deals spanning power,
+2026-12-19 12:55:25,485 [INFO] ------- Processing article n. 0: Eni stock: Ten-year Equinor gas deal anchors weekly review - AD HOC NEWS -------
+2026-12-19 12:55:25,548 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEMyc2c0cGlFM0RiaTdJbDRlSVh6MS01R1pXSERkbDZ2YjJBaGtLWHpFMEFSSTVmZlBXSnhaSnhxLTMwSFNPcGpqS1NRVzc4TjZaQ1ZKeHB4bDJzQ0tJaFNvR2tUSHFiV2RicXRoTzdlWGJaaEhzVHUtZUU2WG1LUEwwNVdMMWZjZ0ZMTEVfQWswM2Q4cjRzWGVYZ1oxRXUtczg4aFAyRWRSSmxBVUxSbHFxTkFheWJHaGZBMQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:55:26,634 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:55:26,634 [INFO] Resolved Google News URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/eni-stock-ten-year-equinor-gas-deal-anchors-we
+2026-12-19 12:55:26,634 [INFO] URL: https://www.ad-hoc-news.de/boerse/news/corporate-news/eni-stock-ten-year-equinor-gas-deal-anchors-weekly-review/70689124
+2026-12-19 12:55:27,359 [INFO] Text length: 1125 chars | source: full
+2026-12-19 12:55:27,359 [INFO] Text preview: Eni announced on Wednesday, December 16, that it had signed a ten-year natural gas sales and purchase agreement with Equinor for the French market. The company said the contract will provide approxima...
+2026-12-19 12:55:27,359 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:55:40,169 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni stock: Ten-year Equinor gas deal anchors weekly review -
+2026-12-19 12:55:40,170 [INFO] LLM extracted 1 deals | Eni stock: Ten-year Equinor gas deal anchors weekl
+2026-12-19 12:55:40,171 [INFO] Not a signed deal — skipping: Eni stock: Ten-year Equinor gas deal anchors weekly review -
+2026-12-19 12:55:40,171 [INFO] ------- Processing article n. 0: 6 MW rooftop PV goes live in Ireland thanks to funded PPA model - pv magazine Gl -------
+2026-12-19 12:55:40,234 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxQbU5pZU1ENnFwNjBvWmZpTGZNSlNjUnNmVlU5WVRzWW9XU3ZpM1pWRWQxOTdaSkcyeU9KV2VIUy1oZmZ3MnZMb1RZTVFQa1pGcUo4dWt0UG5pNW1TM0Zia19fcldWSU14YjdoaThhRnNOOEpEWGtSbnJfenZLX0dRbXcycEhvUjNfbU1pdU9ZZVRyQ3RmVmFaU2Q2dTI3b3NlSDRSTFpB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:55:41,321 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:55:41,322 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-mod
+2026-12-19 12:55:41,322 [INFO] URL: https://www.pv-magazine.com/2026/12/19/6-mw-rooftop-pv-goes-live-in-ireland-thanks-to-funded-ppa-model/
+2026-12-19 12:55:41,579 [INFO] Text length: 3903 chars | source: full
+2026-12-19 12:55:41,580 [INFO] Text preview: As Europe deals with a slowdown in the C&I market, Ciaran Marron, founder and CEO of Activ8 Solar Energies – one of Ireland’s most active installers – knows companies like his have to work hard to kee...
+2026-12-19 12:55:41,580 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:55:55,837 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: 6 MW rooftop PV goes live in Ireland thanks to funded PPA mo
+2026-12-19 12:55:55,838 [INFO] LLM extracted 2 deals | 6 MW rooftop PV goes live in Ireland thanks to fun
+2026-12-19 12:55:55,853 [INFO] NEW: Mannok / Activ8 Solar Energies (Ireland, 6 MW)
+2026-12-19 12:56:00,864 [INFO] UPDATE: Gyproc Ireland / Activ8 Solar Energies (Ireland, 2.5 MW) — canonical ID: 1389
+2026-12-19 12:56:05,866 [INFO] ------- Processing article n. 2: Prefeito Vilela e Ministério Público assinam acordo para regularizar imóveis de  -------
+2026-12-19 12:56:05,926 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi-wFBVV95cUxQX0J2VFRlZGdiVldLRjFITmttaHoxTWNYT19LV3ZtdlVZU3ZocmdsSWJ2MF8zbTJkSnVrSTgwZFlJa3ZCR1Frakp5d3lJTWZId2ZyamltdlB3WEhleXlJZFU0Z3phQ3JzdVU0dm9yRm01TVZXRmMyWF8zQXFTX1pzQ3BjUHIxLWFENDRYSWJkcUxTYnZWcTg0OFpXNHVCaFpycHY3cUtZZ1MtcjlCVXVTMlM2RE1Tc2laWVM3T0ZvVnF5aW5GZjYxNHlWM3RLeGcxOE03R0g2dlJWNjJ2eHdDWVR1bGI4UHM3NG9xUG9XVXdXdUNTMkI4Vmp5NA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-19 12:56:07,024 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-19 12:56:07,024 [INFO] Resolved Google News URL: https://ciberjornal.com.br/aparecida-de-goiana-ultimas-noticias/prefeito-vilela-e-ministerio-publico
+2026-12-19 12:56:07,025 [INFO] URL: https://ciberjornal.com.br/aparecida-de-goiana-ultimas-noticias/prefeito-vilela-e-ministerio-publico-assinam-acordo-para-regularizar-imoveis-de-11-mil-familias/309221/
+2026-12-19 12:56:07,687 [INFO] Text length: 6809 chars | source: full
+2026-12-19 12:56:07,687 [INFO] Text preview: Esperado há 10 anos, é um dos maiores acordos para regularização fundiária já realizados no estado de Goiás; outro termo assinado com o MP regulariza uma área na região da Serra da Areia equivalente a...
+2026-12-19 12:56:07,687 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-19 12:56:10,186 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Prefeito Vilela e Ministério Público assinam acordo para reg
+2026-12-19 12:56:10,187 [INFO] LLM extracted 1 deals | Prefeito Vilela e Ministério Público assinam acord
+2026-12-19 12:56:10,189 [INFO] Not a signed deal — skipping: Prefeito Vilela e Ministério Público assinam acordo para reg
+2026-12-19 12:56:10,189 [INFO] Run complete. New deals: 1, Updates: 1
+2026-12-19 12:56:10,206 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1613 deals)
+2026-12-19 12:56:25,259 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-19 12:56:25,259 [INFO] Email log summary generated by groq-120b
+2026-12-19 12:56:26,057 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
