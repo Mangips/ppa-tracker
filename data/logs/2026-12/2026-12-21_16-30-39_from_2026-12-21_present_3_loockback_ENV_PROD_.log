@@ -1,0 +1,759 @@
+2026-12-21 16:30:39,144 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-21 16:30:39,154 [INFO] Loaded 1820 existing deals for dedup matching
+2026-12-21 16:30:39,155 [INFO] Searching from 2026-12-21 to present with 3 loockback days
+2026-12-21 16:30:39,302 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-21 16:30:40,404 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-21 16:30:41,522 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-21 16:30:43,076 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-21&hl=en&gl=US&ceid=US:en: 30 results
+2026-12-21 16:30:45,385 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-21&hl=en&gl=US&ceid=US:en: 2 results
+2026-12-21 16:30:47,663 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-21&hl=de&gl=DE&ceid=DE:de: 2 results
+2026-12-21 16:30:49,907 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-21&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-21 16:30:52,264 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-21&hl=fr&gl=FR&ceid=FR:fr: 10 results
+2026-12-21 16:30:54,754 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-21&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-21 16:30:57,054 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-21&hl=es&gl=ES&ceid=ES:es: 9 results
+2026-12-21 16:30:59,306 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-21&hl=es&gl=ES&ceid=ES:es: 2 results
+2026-12-21 16:31:01,597 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-21&hl=it&gl=IT&ceid=IT:it: 3 results
+2026-12-21 16:31:03,855 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-21&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-21 16:31:06,108 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-21&hl=pl&gl=PL&ceid=PL:pl: 1 results
+2026-12-21 16:31:08,348 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-21&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-21 16:31:10,588 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-21&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-21 16:31:12,900 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-21&hl=pt&gl=PT&ceid=PT:pt: 3 results
+2026-12-21 16:31:15,222 [WARNING] Google News RSS error [pt] 'PPA energia renovável Portugal': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-21&hl=pt&gl=PT&ceid=PT:pt
+2026-12-21 16:31:17,222 [INFO] Total raw articles collected: 62
+2026-12-21 16:31:17,434 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-21 16:31:18,957 [INFO] Extra RSS [elperiodicodelaenergia.com]: 3 results
+2026-12-21 16:31:19,966 [INFO] Unique unseen articles: 59
+2026-12-21 16:31:19,967 [INFO] ------- Processing article n. 0: EDP and MET Group Sign Long-Term Toll Agreement for Two Battery Storage Projects -------
+2026-12-21 16:31:20,069 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTJ3MVdQT3hqekNWenNGWHo2RGFhckhrU0lVX0pwYVJpSlpEWlZqTGt3T3UyQWZKYjVEQUNWaVc4bTlqajMzbXBXLTJ4bGxyV2RnT2tXSGNudGoxMVROcWRJZHZtbVgwSjd6eUJ3aFoyLVlBY1RaT2VnTWVyVURVcTEtUldlVDB6ZVRHczlWRnc5OVQzb3VWWQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:31:21,151 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:31:21,152 [INFO] Resolved Google News URL: https://www.renewableenergymagazine.com/storage/edp-and-met-group-sign-longterm-toll-20261221
+2026-12-21 16:31:21,152 [INFO] URL: https://www.renewableenergymagazine.com/storage/edp-and-met-group-sign-longterm-toll-20261221
+2026-12-21 16:31:21,366 [INFO] Text length: 3313 chars | source: full
+2026-12-21 16:31:21,367 [INFO] Text preview: Together, the projects will have a combined power capacity of over 166 MWac (178 MWdc) and an energy storage capacity of over 660 MWh, with both systems designed for four-hour storage duration. Under ...
+2026-12-21 16:31:21,367 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:31:21,973 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EDP and MET Group Sign Long-Term Toll Agreement for Two Batt
+2026-12-21 16:31:21,974 [INFO] LLM extracted 1 deals | EDP and MET Group Sign Long-Term Toll Agreement fo
+2026-12-21 16:31:21,988 [INFO] Not a signed deal — skipping: EDP and MET Group Sign Long-Term Toll Agreement for Two Batt
+2026-12-21 16:31:21,988 [INFO] ------- Processing article n. 0: Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW  -------
+2026-12-21 16:31:22,087 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGxKcUV3WTlLOE4yQnRUM2lzNmZUeTdXSm9Ud2haNW53VlY0VG5JSzY4V0J3eWI5LVpkU01OcVR6ZUZPZTlQT2tHb3FLWUllS1d5Vmdja0c2TEpad1JJb2hLUklTTGJ3UW1VTjAtbVdHY1pDRUN2Z1JNclgwWFRQZmprWmc0OTZDVjREa29vck5acklVVHFlR29mSkVGbnc3eGppbENodzU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:31:23,186 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:31:23,187 [INFO] Resolved Google News URL: https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-va
+2026-12-21 16:31:23,187 [INFO] URL: https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/
+2026-12-21 16:31:23,314 [INFO] Text length: 20003 chars | source: full
+2026-12-21 16:31:23,315 [INFO] Text preview: X-energy and competitive power producer Vistra have signed a joint development agreement (JDA) for a proposed 960-MW advanced nuclear facility at Vistra’s two-unit, 1,872-MW Beaver Valley Nuclear Powe...
+2026-12-21 16:31:23,315 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:31:37,282 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver V
+2026-12-21 16:31:37,282 [INFO] LLM extracted 1 deals | Amazon Signs 20-Year Nuclear PPA for Pennsylvania’
+2026-12-21 16:31:37,285 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:31:37,285 [INFO] ------- Processing article n. 0: Electrification benefits in terms of resilience depend on how power markets tran -------
+2026-12-21 16:31:37,371 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxOS0ROcUZ1NlNBMjQtSWpGc3Y0RUFDeW9mcVIwckJZWFdFWGZ5V0RIa3p6SEtOQVpYQ2wzZUR6SUptWnBUQWtPVWl2aUFXUERKY0xXNnNZaXJNbEJ4dWxlQWEzaFBNTnBKVlA3YU91dG5sc3l4WEpWdEZYOFRIOXEyemREaUhSdG5tMF9kQkxzVjA2QQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:31:38,486 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:31:38,487 [INFO] Resolved Google News URL: https://techxplore.com/news/2026-12-electrification-benefits-terms-resilience-power.html
+2026-12-21 16:31:38,487 [INFO] URL: https://techxplore.com/news/2026-12-electrification-benefits-terms-resilience-power.html
+2026-12-21 16:31:38,565 [INFO] Full text skipped (status 403): https://techxplore.com/news/2026-12-electrification-benefits-terms-resilience-po
+2026-12-21 16:31:38,565 [INFO] Text length: 231 chars | source: fallback
+2026-12-21 16:31:38,565 [INFO] Text preview: Electrification benefits in terms of resilience depend on how power markets transmit gas prices - Tech Xplore
+
+Electrification benefits in terms of resilience depend on how power markets transmit gas ...
+2026-12-21 16:31:38,565 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:31:51,946 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Electrification benefits in terms of resilience depend on ho
+2026-12-21 16:31:51,946 [INFO] LLM extracted 1 deals | Electrification benefits in terms of resilience de
+2026-12-21 16:31:51,948 [INFO] Not a signed deal — skipping: Electrification benefits in terms of resilience depend on ho
+2026-12-21 16:31:51,948 [INFO] ------- Processing article n. 0: Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley n -------
+2026-12-21 16:31:52,429 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejlkWTRuUFh2emJ3ZDh6aEY4NmhXeWxSQS1VYmpxUXdNWnJSSlAtTmstVXk3TS1NeHhBbFNnZzVUWFI2THJoZWFRQ2YxZXRlNGpYNkRoalA1NzhYLXBBQ1lTR2x1TzFSbzdGQkNBLTBfVS1GOW9GU1ZmSVVxQmJjTDNTQXpoaVEySndPa3JWd3cwWnptMzlCWHdQc3RzaXlKdTJta0VlS3pEeFJpa3E5bnZ4LTZUVDBNM2RLQ1ZQRnRXZE1UbS1DUEI2cTdvR3JjNzdjLTA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-21 16:31:52,429 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejlkWTRuUFh2emJ3ZDh6aEY
+2026-12-21 16:31:52,429 [INFO] URL: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejlkWTRuUFh2emJ3ZDh6aEY4NmhXeWxSQS1VYmpxUXdNWnJSSlAtTmstVXk3TS1NeHhBbFNnZzVUWFI2THJoZWFRQ2YxZXRlNGpYNkRoalA1NzhYLXBBQ1lTR2x1TzFSbzdGQkNBLTBfVS1GOW9GU1ZmSVVxQmJjTDNTQXpoaVEySndPa3JWd3cwWnptMzlCWHdQc3RzaXlKdTJta0VlS3pEeFJpa3E5bnZ4LTZUVDBNM2RLQ1ZQRnRXZE1UbS1DUEI2cTdvR3JjNzdjLTA?oc=5
+2026-12-21 16:31:52,725 [WARNING] discarding data: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejlkWTRuUFh2emJ3ZDh6aEY4NmhXeWxSQS1VYmpxUXdNWnJSSlAtTmstVXk3TS1NeHhBbFNnZzVUWFI2THJoZWFRQ2YxZXRlNGpYNkRoalA1NzhYLXBBQ1lTR2x1TzFSbzdGQkNBLTBfVS1GOW9GU1ZmSVVxQmJjTDNTQXpoaVEySndPa3JWd3cwWnptMzlCWHdQc3RzaXlKdTJta0VlS3pEeFJpa3E5bnZ4LTZUVDBNM2RLQ1ZQRnRXZE1UbS1DUEI2cTdvR3JjNzdjLTA?oc=5
+2026-12-21 16:31:52,725 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS3VKVzJaOGJFakpjU1RaUE1kejl
+2026-12-21 16:31:52,726 [INFO] Text length: 275 chars | source: fallback
+2026-12-21 16:31:52,726 [INFO] Text preview: Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania - Data Center Dynamics
+
+Amazon partners with Vistra and X-energy on 960MW SMR project at Be...
+2026-12-21 16:31:52,726 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:32:06,959 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon partners with Vistra and X-energy on 960MW SMR projec
+2026-12-21 16:32:06,959 [INFO] LLM extracted 1 deals | Amazon partners with Vistra and X-energy on 960MW 
+2026-12-21 16:32:06,961 [INFO] Not a signed deal — skipping: Amazon partners with Vistra and X-energy on 960MW SMR projec
+2026-12-21 16:32:06,961 [INFO] ------- Processing article n. 0: Ulrich Helm explores the growing potential for litigation and arbitration as glo -------
+2026-12-21 16:32:07,024 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVDN2bEVJMjNfQXpqZ0JDWmRLS05KLTdHdHFMNVNJZl9SODRtbnI2QVZHNkFMSWh0d1VCSk5BMUNDMEExbGdIUFVQSXlXdmVmQWdvWUhQc0VtU2ZrVDhtZ0ZaZXdxcjh4cHBDZU51bThBbHZXSFk5N1BzQ0Y4c3ZLMi1aOFFRWXUxRXRfM3ZzLWpaR3lrdXgtaE5DR1IxQVhEMTRUNy0zM1MwNi0zbDVOOGJIZTU2b3J3X3JKZGJfWmxiYmlYTTN0RHN6RkN3YlJRYzNhUWRTUk9ucWx6T1NLaEpKNng4NDlKbm5iV3lhSUFMdEd6NmxFa00yTGw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:32:08,135 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:32:08,135 [INFO] Resolved Google News URL: https://signaturelitigation.com/ulrich-helm-explores-the-growing-potential-for-litigation-and-arbitr
+2026-12-21 16:32:08,135 [INFO] URL: https://signaturelitigation.com/ulrich-helm-explores-the-growing-potential-for-litigation-and-arbitration-as-global-energy-policies-evolve-in-the-energy-industry-times/
+2026-12-21 16:32:08,541 [INFO] Full text skipped (status 520): https://signaturelitigation.com/ulrich-helm-explores-the-growing-potential-for-l
+2026-12-21 16:32:08,541 [INFO] Text length: 331 chars | source: fallback
+2026-12-21 16:32:08,541 [INFO] Text preview: Ulrich Helm explores the growing potential for litigation and arbitration as global energy policies evolve, in The Energy Industry Times - Signature Litigation
+
+Ulrich Helm explores the growing potent...
+2026-12-21 16:32:08,541 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:32:21,887 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ulrich Helm explores the growing potential for litigation an
+2026-12-21 16:32:21,887 [INFO] LLM extracted 1 deals | Ulrich Helm explores the growing potential for lit
+2026-12-21 16:32:21,889 [INFO] Not a signed deal — skipping: Ulrich Helm explores the growing potential for litigation an
+2026-12-21 16:32:21,889 [INFO] ------- Processing article n. 0: Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project - Y -------
+2026-12-21 16:32:21,949 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihAFBVV95cUxNcGNBSlVqdFU4OVQwTnRWR01XNjJqZC1XOFpPMmdtVjhPSk1TZFJCWDk0T3Z1NXBadmtSaWo0Ulk1X0hKMFZxOHlZNFhZVDVuRXZ3eF9nT0F6SGV4cWw0TGJxWGpseUJfVUEzQTBmZGYzdWR5LWRwbDlaanpVMHlESm1kWkY?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:32:23,423 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:32:23,424 [INFO] Resolved Google News URL: https://ca.finance.yahoo.com/news/vistra-amazon-backed-x-energy-104241727.html
+2026-12-21 16:32:23,424 [INFO] URL: https://ca.finance.yahoo.com/news/vistra-amazon-backed-x-energy-104241727.html
+2026-12-21 16:32:23,735 [INFO] Text length: 1344 chars | source: full
+2026-12-21 16:32:23,735 [INFO] Text preview: Dec 21 (Reuters) - Vistra has signed a joint development agreement with Amazon-backed X-energy to advance a proposed nuclear project at its Beaver Valley plant in Pennsylvania, the companies said on M...
+2026-12-21 16:32:23,735 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:32:37,260 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra, Amazon-backed X-energy sign agreement on proposed US
+2026-12-21 16:32:37,260 [INFO] LLM extracted 1 deals | Vistra, Amazon-backed X-energy sign agreement on p
+2026-12-21 16:32:37,262 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, None MW)
+2026-12-21 16:32:37,262 [INFO] ------- Processing article n. 0: Albania signs deal for its first long-range precision artillery - Stars and Stri -------
+2026-12-21 16:32:37,329 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMinwFBVV95cUxNSF9FS25EendhLUFLcUVSNlRvWlZPbi1Qb0t5ck84OTlxNThkSDZDdGUtVlRPQjd1aTR4Y2RQX2F4X3BzbF9qUGUyTUxNaHlaV0N6a1k4YXh0VDQ5U1U1WUVncTF5b05DWl94NERMN2FUR1dtT3IzaEd6R2NVeHNZT05kR2FDVlNFaTVmN3ljX0JXT3U1NlNfdm1vTGI1bTA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:32:38,429 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:32:38,430 [INFO] Resolved Google News URL: https://www.stripes.com/theaters/europe/2026-12-21/albania-purchase-himars-artillery-23822289.html
+2026-12-21 16:32:38,430 [INFO] URL: https://www.stripes.com/theaters/europe/2026-12-21/albania-purchase-himars-artillery-23822289.html
+2026-12-21 16:32:38,571 [INFO] Text length: 2342 chars | source: full
+2026-12-21 16:32:38,571 [INFO] Text preview: Albania has signed a deal to purchase American-made mobile rocket launchers, giving one of NATO’s smallest militaries its first long-range precision artillery capability.
+The agreement to buy two High...
+2026-12-21 16:32:38,571 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:32:51,889 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Albania signs deal for its first long-range precision artill
+2026-12-21 16:32:51,889 [INFO] LLM extracted 1 deals | Albania signs deal for its first long-range precis
+2026-12-21 16:32:51,891 [INFO] Not a signed deal — skipping: Albania signs deal for its first long-range precision artill
+2026-12-21 16:32:51,891 [INFO] ------- Processing article n. 0: Zelestra, BKW sign 144-MW tolling agreement for BESS in Germany - Renewables Now -------
+2026-12-21 16:32:52,001 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWJ4LVJ3ZTlEbEZ4d2o5VE9FcTlGcFNXeFdiTjB4MVZvak1BVlFGWUtZZTZzUjNQbzZQTFNnVC1pUjJKQmhHTEQtY0NoMlFnUklJYnl5S0RCSkpKa1ZZdnFmcUdNLWlNU3lXRGFJckgwcUpMcG8tZXZteWtmaWpvNlRCNnQybHQ0LThNdGlFYTlJcVRUTzR1d2NnaHYyVXM0Q0Jjaw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:32:53,135 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:32:53,135 [INFO] Resolved Google News URL: https://renewablesnow.com/news/zelestra-bkw-sign-144-mw-tolling-agreement-for-bess-in-germany-130712
+2026-12-21 16:32:53,136 [INFO] URL: https://renewablesnow.com/news/zelestra-bkw-sign-144-mw-tolling-agreement-for-bess-in-germany-1307128/
+2026-12-21 16:32:53,206 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/zelestra-bkw-sign-144-mw-tolling-agreement-for-be
+2026-12-21 16:32:53,206 [INFO] Text length: 173 chars | source: fallback
+2026-12-21 16:32:53,206 [INFO] Text preview: Zelestra, BKW sign 144-MW tolling agreement for BESS in Germany - Renewables Now
+
+Zelestra, BKW sign 144-MW tolling agreement for BESS in Germany &nbsp;&nbsp; Renewables Now...
+2026-12-21 16:32:53,206 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:33:06,810 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra, BKW sign 144-MW tolling agreement for BESS in Germ
+2026-12-21 16:33:06,811 [INFO] LLM extracted 1 deals | Zelestra, BKW sign 144-MW tolling agreement for BE
+2026-12-21 16:33:06,813 [INFO] Not a signed deal — skipping: Zelestra, BKW sign 144-MW tolling agreement for BESS in Germ
+2026-12-21 16:33:06,813 [INFO] ------- Processing article n. 0: Weekly Recap: Amazon agrees to fund proposed nuclear project and plans EU court  -------
+2026-12-21 16:33:06,897 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnFmNWFuaVNpV0xXQkotNkVPWnIxNjY2WUxrYW41YWlaWF9WUmxqMjNROHQ4U3dxMHU3eGw3MkNSVlJmeWN0Smx3eHpOcEJXUXNpMjIycGpUbTE2ZVhXc29wMlhWbHpMZ1IxbXVQQnR0M1h3Vl9WbjlEaFZWUHpqNzREQXhReEFOZzJkMURvSTl0N2l6WDJZalFueU8xRTBGbE1RR09JeWRPSFFrYmxRb0Vfdk13aHlpQTVDaUdqRjZ5UTFtTjMtanppQ1BST19ZcmMtZWd0djFycGJZTjFKYnd4WXA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:33:07,984 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:33:07,984 [INFO] Resolved Google News URL: https://www.tradingview.com/news/tradingview:e292d9efaecc9:0-weekly-recap-amazon-agrees-to-fund-prop
+2026-12-21 16:33:07,985 [INFO] URL: https://www.tradingview.com/news/tradingview:e292d9efaecc9:0-weekly-recap-amazon-agrees-to-fund-proposed-nuclear-project-and-plans-eu-court-challenge/
+2026-12-21 16:33:08,160 [INFO] Text length: 2471 chars | source: full
+2026-12-21 16:33:08,160 [INFO] Text preview: Weekly Recap: Amazon agrees to fund proposed nuclear project and plans EU court challenge
+Amazon.com, Inc. Shs Unsponsored Canadian Depository Receipt Hedged Reg S (NASDAQ:AMZN) agreed to fund develop...
+2026-12-21 16:33:08,160 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:33:22,194 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Weekly Recap: Amazon agrees to fund proposed nuclear project
+2026-12-21 16:33:22,195 [INFO] LLM extracted 1 deals | Weekly Recap: Amazon agrees to fund proposed nucle
+2026-12-21 16:33:22,197 [INFO] Not a European deal — skipping: Amazon.com, Inc. / Vistra (United States, None MW)
+2026-12-21 16:33:22,197 [INFO] ------- Processing article n. 0: SECI Tenders 1,500 MW of Pumped Storage Under 40-Year Contracts - ESG News -------
+2026-12-21 16:33:22,280 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTE13Tk1GVXNES1U5RWV2b3k2YnNvNVhUaFdiWTA3d2R4UWxaRXVCbW4xUjBFdUpyQVBmSlY1OTdiSGJyRzlFV1N5UFNzU2lQZXVzeVhHS0hsTm1ZY0lXNml4WmNnRXVfMkx3VTVFN1pzYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:33:23,389 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:33:23,390 [INFO] Resolved Google News URL: https://esgnews.com/seci-pumped-storage-tender-psp-ii-1500-mw/
+2026-12-21 16:33:23,390 [INFO] URL: https://esgnews.com/seci-pumped-storage-tender-psp-ii-1500-mw/
+2026-12-21 16:33:23,602 [INFO] Text length: 3188 chars | source: full
+2026-12-21 16:33:23,602 [INFO] Text preview: SECI Tenders 1,500 MW of Pumped Storage Under 40-Year Contracts
+Highlights
+- 1,500 MW sought: SECI wants 1,500 MW, or 12,000 MWh, of pumped storage capacity under its PSP-II tender.
+- 40-year contract...
+2026-12-21 16:33:23,603 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:33:36,873 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: SECI Tenders 1,500 MW of Pumped Storage Under 40-Year Contra
+2026-12-21 16:33:36,874 [INFO] LLM extracted 1 deals | SECI Tenders 1,500 MW of Pumped Storage Under 40-Y
+2026-12-21 16:33:36,876 [INFO] Not a signed deal — skipping: SECI Tenders 1,500 MW of Pumped Storage Under 40-Year Contra
+2026-12-21 16:33:36,876 [INFO] ------- Processing article n. 0: OX2 starts building its first hybrid solar and battery project in Sweden - Energ -------
+2026-12-21 16:33:37,003 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiakFVX3lxTE12ZUp4czAtSG9mQU9jNHJLeHlSUnkwSjhqdkNRdVNfZUZOVFNNTllyd3BsM1laZUlVRE96bTVfUDVXZW9IR0ZjWDVzTUpRc003TEVVSkRWWGp4M0FleFZLX2s2clFSUGdpMEE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:33:38,113 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:33:38,114 [INFO] Resolved Google News URL: https://energywatch.com/EnergyNews/sun/article19946501.ece
+2026-12-21 16:33:38,114 [INFO] URL: https://energywatch.com/EnergyNews/sun/article19946501.ece
+2026-12-21 16:33:38,216 [INFO] Full text skipped (status 202): https://energywatch.com/EnergyNews/sun/article19946501.ece
+2026-12-21 16:33:38,217 [INFO] Text length: 185 chars | source: fallback
+2026-12-21 16:33:38,217 [INFO] Text preview: OX2 starts building its first hybrid solar and battery project in Sweden - EnergyWatch
+
+OX2 starts building its first hybrid solar and battery project in Sweden &nbsp;&nbsp; EnergyWatch...
+2026-12-21 16:33:38,217 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:33:51,823 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: OX2 starts building its first hybrid solar and battery proje
+2026-12-21 16:33:51,824 [INFO] LLM extracted 1 deals | OX2 starts building its first hybrid solar and bat
+2026-12-21 16:33:51,826 [INFO] Not a signed deal — skipping: OX2 starts building its first hybrid solar and battery proje
+2026-12-21 16:33:51,826 [INFO] ------- Processing article n. 0: Eni Awards 10-Year Gas Supply Contract to Equinor for France - Rigzone -------
+2026-12-21 16:33:51,891 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxPc205R2hqYjFST21HWGZrcmliVXBjRy1MQXd1ZUFUdkdFMGk4cXBJd1RfQUZJMHF4aXpFb1Q3UjE1SENhTmdvdVh5Q2NOWTBDSVRaX1FUR0tzTHlhbW1idldEODhzVm9ycGJScEdrWjhaVjItX0hwR1FUNHEtVkxnUnZWc3Z5eloxby1qY3QxODNUMG93em5qb3VKX19JeGstVnZiRVJoTVRmNkpRRTk4OTZ6ekRmdjQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:33:52,988 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:33:52,989 [INFO] Resolved Google News URL: https://www.rigzone.com/news/eni_awards_10year_gas_supply_contract_to_equinor_for_france-21-dec-2026
+2026-12-21 16:33:52,989 [INFO] URL: https://www.rigzone.com/news/eni_awards_10year_gas_supply_contract_to_equinor_for_france-21-dec-2026-185360-article/
+2026-12-21 16:33:53,274 [INFO] Text length: 4678 chars | source: full
+2026-12-21 16:33:53,274 [INFO] Text preview: Eni Awards 10-Year Gas Supply Contract to Equinor for France
+Equinor ASA has signed a 10-year deal to supply Eni SpA about 18 terawatt-hours (TWh) or 1.6 billion cubic meters (about 56.5 billion cubic...
+2026-12-21 16:33:53,274 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:34:06,958 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Eni Awards 10-Year Gas Supply Contract to Equinor for France
+2026-12-21 16:34:06,958 [INFO] LLM extracted 1 deals | Eni Awards 10-Year Gas Supply Contract to Equinor 
+2026-12-21 16:34:06,960 [INFO] Not a signed deal — skipping: Eni Awards 10-Year Gas Supply Contract to Equinor for France
+2026-12-21 16:34:06,960 [INFO] ------- Processing article n. 0: Amazon, Vistra and X-Energy team up on 960MW nuclear project in Pennsylvania - T -------
+2026-12-21 16:34:07,026 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNkhaUEFiQXFiQllDZVNtbWlpTU51d1gweHQ0RTVzM2VocDlPb1A5dWpVZWtMaDFpZW5ZVTZJWmZYSUtJbEZlZE9CNklxUXZVeVE4Z2JjMTZqbk15Ti1QYl9aTWhvd1JJZE5KTGhTZ2JxTTFJSFRGVXotaUxzd0xrZVpVbHhRcU4yMGdWcmJtRWdvNVZ5ZVB5U3FIeTZDb3A2eUdfcnpNMXlWTjhCa2pkUU1TUlR2bEZC0gG0AUFVX3lxTE1aTnNBRU5GOHJLdUlSQ05UN1dhN3k4X0RoeFlMUi13RWRwb0hPSXRwbmRKUVpaTlc4UU9TSXJsWVRGSDJSU1ZuUTBTM1lBVHBFU3VUaExBd2ZyN1cyQTJmM24ya1ktMmR4SWJEN24yN2dYcDBEQjB0QTRITmNMUjdlajVya0luMDhuQVQ2NmFBbnJVWEcyTk1vRjV0c1hmV1l4RmdlcF9TX1I5RDRUbDZnN2RLNg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:34:08,124 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:34:08,125 [INFO] Resolved Google News URL: https://www.thenews.com.pk/latest/1428540-amazon-vistra-and-x-energy-team-up-on-960mw-nuclear-projec
+2026-12-21 16:34:08,125 [INFO] URL: https://www.thenews.com.pk/latest/1428540-amazon-vistra-and-x-energy-team-up-on-960mw-nuclear-project-in-pennsylvania
+2026-12-21 16:34:08,387 [INFO] Text length: 2351 chars | source: full
+2026-12-21 16:34:08,387 [INFO] Text preview: Amazon, Vistra and X-Energy team up on 960MW nuclear project in Pennsylvania
+Vistra and X-energy signed a joint development deal co-funded by Amazon to evaluate a 12-unit Xe-100 nuclear project at Bea...
+2026-12-21 16:34:08,387 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:34:22,153 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon, Vistra and X-Energy team up on 960MW nuclear project
+2026-12-21 16:34:22,153 [INFO] LLM extracted 1 deals | Amazon, Vistra and X-Energy team up on 960MW nucle
+2026-12-21 16:34:22,155 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:34:22,155 [INFO] ------- Processing article n. 0: Vistra, X-Energy shares surge on Amazon nuclear energy deal at Beaver Valley By  -------
+2026-12-21 16:34:22,221 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRC1leEJhTGFxOS1hbzFEcVNfY0NnVEhOemxOdTFNd0tPTTJGR2JlQTdLNnNBYVNNR2o4TG1EcWxVNjlIeVV2WExtTUN4TkdGcmMxVkNtazh4RXpIMjg1MktXTHE1TFFjbWpRUWstWXdHQVlwR0VNSmVuTTJXdFpUbDZPZTYxdTlvR0YzMW5LaFgzcEI0N1Fmck5LUnoxZ0VUaU43TlJ3Z1ZaTVlTTjk5eGJKQmRmenJHU0VxRjk2aE4zRmxsOE5qbFBsdjVUakIx?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:34:23,331 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:34:23,332 [INFO] Resolved Google News URL: https://za.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-amazon-nuclear-energy
+2026-12-21 16:34:23,332 [INFO] URL: https://za.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-amazon-nuclear-energy-deal-at-beaver-valley-93CH-4638340
+2026-12-21 16:34:23,392 [INFO] Full text skipped (status 403): https://za.investing.com/news/stock-market-news/vistra-xenergy-shares-surge-on-a
+2026-12-21 16:34:23,392 [INFO] Text length: 257 chars | source: fallback
+2026-12-21 16:34:23,392 [INFO] Text preview: Vistra, X-Energy shares surge on Amazon nuclear energy deal at Beaver Valley By Investing.com - Investing.com South Africa
+
+Vistra, X-Energy shares surge on Amazon nuclear energy deal at Beaver Valley...
+2026-12-21 16:34:23,392 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:34:36,956 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra, X-Energy shares surge on Amazon nuclear energy deal 
+2026-12-21 16:34:36,957 [INFO] LLM extracted 1 deals | Vistra, X-Energy shares surge on Amazon nuclear en
+2026-12-21 16:34:36,959 [INFO] Not a European deal — skipping: Amazon / Vistra, X-Energy (United States, None MW)
+2026-12-21 16:34:36,959 [INFO] ------- Processing article n. 0: OX2 launches 148MW Swedish hybrid project - reNEWS -------
+2026-12-21 16:34:37,035 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMie0FVX3lxTE54dFpMcFVuMXhoZDJhYzhlNmozQTB4Z0h5SXNlUWpFUFdBT0dDZHJ4RTFXNWtUU1BBeVNaQW1KckZDSmpqeldScWQ4ME05UzFmbXhrWUd1LUhCdzB1TFpuUVg0dlVteHl0cUFyV2xnQW5sbXNHTXYyYlJnQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:34:38,148 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:34:38,148 [INFO] Resolved Google News URL: https://www.renews.biz/solar/ox2-launches-148mw-swedish-hybrid-project/
+2026-12-21 16:34:38,149 [INFO] URL: https://www.renews.biz/solar/ox2-launches-148mw-swedish-hybrid-project/
+2026-12-21 16:34:38,564 [INFO] Text length: 1726 chars | source: full
+2026-12-21 16:34:38,564 [INFO] Text preview: OX2 has taken a final investment decision to start construction of its first hybrid solar and battery energy storage project in Sweden.
+The company said the 148MW Korsberga facility is located between...
+2026-12-21 16:34:38,564 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:34:52,030 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: OX2 launches 148MW Swedish hybrid project - reNEWS
+2026-12-21 16:34:52,031 [INFO] LLM extracted 1 deals | OX2 launches 148MW Swedish hybrid project - reNEWS
+2026-12-21 16:34:52,047 [INFO] NEW: Statkraft / OX2 (Sweden, 148 MW)
+2026-12-21 16:34:57,052 [INFO] ------- Processing article n. 1: XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Proje -------
+2026-12-21 16:34:57,111 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVkdtYUhtRXg3TEgzdkNrY1pYN0t0MWsxLURySUVnbU5obWJqUnk2YlQ3NDN5VnhpclVJRGNKemhHSUdWdGtzX3Z3MEFOOW1pSC1pQ1ZLcW5jWkdUelpMTVItdGktLU5JN3BTWEJhV3FvbmJfMGxnTnRXTkJXMjYzbU10U004RzJSa3VHLVZZTUJqdWNacXY0MmZYRVBoZ280aUdHRm9Cbi1lLWpvaTNkYlp0TmFpZVdYZWxzR1JMeG1CRDh3YWNobzZFY1JfV011b1YxWENHSmZSQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:34:58,213 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:34:58,214 [INFO] Resolved Google News URL: https://www.tradingview.com/news/stocktwits:9bacf2bc8094b:0-xe-stock-rockets-as-x-energy-partners-wi
+2026-12-21 16:34:58,214 [INFO] URL: https://www.tradingview.com/news/stocktwits:9bacf2bc8094b:0-xe-stock-rockets-as-x-energy-partners-with-vistra-amazon-on-960mw-nuclear-project/
+2026-12-21 16:34:58,381 [INFO] Text length: 3570 chars | source: full
+2026-12-21 16:34:58,381 [INFO] Text preview: XE Stock Rockets As X-Energy Partners With Vistra, Amazon On 960MW Nuclear Project
+- Vistra and X-energy plan to develop a potential 12-unit Xe-100 reactor facility, with Amazon funding the project’s ...
+2026-12-21 16:34:58,382 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:35:07,243 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: XE Stock Rockets As X-Energy Partners With Vistra, Amazon On
+2026-12-21 16:35:07,244 [INFO] LLM extracted 1 deals | XE Stock Rockets As X-Energy Partners With Vistra,
+2026-12-21 16:35:07,246 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1900 MW)
+2026-12-21 16:35:07,246 [INFO] ------- Processing article n. 1: Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanc -------
+2026-12-21 16:35:07,345 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMUxVb3VYbEcwZU1ISnM1bF9VNS16VEc3d0Rwc0h4NXJ6ZTJqU0lUYmRMSXdDVnJnSHAxU2pqeVMwQ1RqUDFEU2NYSlR1ekVSX0dJRTRWU1ZRSUR2YTdJQkVnRkRuVFVtM3ZsOHhCVkhxLV92aXAxWW5vT0k2Vm1NbHZKTEszNXgzYXNtekp6cGlyVXR5cndLcG9QRVdCd2NfcnRwWHpDcDFHaGZKNWFFV2RIelAyREZpOTdyRjVTWWVPMXNzZTgtRFRsYXpLeHFHQXQ4SXFrbXN6aUJnRkxyU1RIRnhFQ1JrNVFCX0k1LUVGUDI4SkVZ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:35:08,449 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:35:08,450 [INFO] Resolved Google News URL: https://www.tradingview.com/news/prnewswire:fa37c6c8ee2ae:0-vistra-amazon-and-x-energy-partner-to-ad
+2026-12-21 16:35:08,450 [INFO] URL: https://www.tradingview.com/news/prnewswire:fa37c6c8ee2ae:0-vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm/
+2026-12-21 16:35:08,642 [INFO] Text length: 10308 chars | source: full
+2026-12-21 16:35:08,642 [INFO] Text preview: Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM
+Potential 12-unit Xe-100 SMR plant would add 960 megawatts of carbon-free capacity to PJM grid...
+2026-12-21 16:35:08,643 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:35:22,155 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra, Amazon, and X-energy Partner to Advance Development 
+2026-12-21 16:35:22,155 [INFO] LLM extracted 1 deals | Vistra, Amazon, and X-energy Partner to Advance De
+2026-12-21 16:35:22,157 [INFO] Non-electricity energy deal — skipping: Vistra, Amazon, and X-energy Partner to Advance Development 
+2026-12-21 16:35:22,158 [INFO] ------- Processing article n. 1: Vistra Signs 20-Year Amazon Power Deal, Evaluates 960-MW Nuclear Project - Tradi -------
+2026-12-21 16:35:22,236 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizgFBVV95cUxPVk9kMGVXSFF6V3FXVlktNUNVbDFPNUpPZk1rSHN4ZU9oR2RPWGNvTzltaGR4bGZHYXU0M3J3T3huZk9QdnZHclp6VEM0Q0NiMzFuYV94eEdQRjBFcUxtNGowZzJqVW5OT1JfbThkckRHZjAyZFFKeE44TG9wVDJTMEEzVUZ3aEJIT2s1WjBLUzUxMzVTRlhfaGY2c3UxcnJlUjFVQnltejk2eWZlamVyQnVvbEFGTngxakwyMzRQUUVyZ1FkM2k3RFNpeU1wZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:35:23,366 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:35:23,367 [INFO] Resolved Google News URL: https://www.tradingview.com/news/tradingview:ac0ee29040b33:0-vistra-signs-20-year-amazon-power-deal-
+2026-12-21 16:35:23,367 [INFO] URL: https://www.tradingview.com/news/tradingview:ac0ee29040b33:0-vistra-signs-20-year-amazon-power-deal-evaluates-960-mw-nuclear-project/
+2026-12-21 16:35:23,551 [INFO] Text length: 920 chars | source: full
+2026-12-21 16:35:23,552 [INFO] Text preview: Vistra Signs 20-Year Amazon Power Deal, Evaluates 960-MW Nuclear Project
+Less than 1 min read
+Vistra signed a 20-year agreement to supply Amazon with 1,872 MW from Beaver Valley and will evaluate a po...
+2026-12-21 16:35:23,552 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:35:37,214 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra Signs 20-Year Amazon Power Deal, Evaluates 960-MW Nuc
+2026-12-21 16:35:37,214 [INFO] LLM extracted 1 deals | Vistra Signs 20-Year Amazon Power Deal, Evaluates 
+2026-12-21 16:35:37,219 [INFO] Not a European deal — skipping: Amazon / Vistra Corp. (United States, 1872 MW)
+2026-12-21 16:35:37,219 [INFO] ------- Processing article n. 1: China Launches State-Owned Specialty Chemicals Group - European Coatings -------
+2026-12-21 16:35:37,287 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXo1RnZfR1QxU0lRRTdGdWYtT1ltaUdGX3RaSVVsY3ZuenlSWlVLbFMySkxnUFAyRXkyeXdUX1QxNVRNVDB0Ylg1eXRqRWd1MWZEd1h5SGFNemlBNWEzSVZaeXZYZGg1TkZKNldUN01JbjJUazlOaGJEbWJ6Nk1hOU0tUUQ0YV9NR2ZMZlF3cU5KMUlmLTNOSVhZQmVHUW9GYnFzZXUwWVdHVFlZaTFz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:35:38,376 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:35:38,377 [INFO] Resolved Google News URL: https://www.european-coatings.com/news/markets-companies/china-launches-state-owned-specialty-chemic
+2026-12-21 16:35:38,377 [INFO] URL: https://www.european-coatings.com/news/markets-companies/china-launches-state-owned-specialty-chemicals-group/
+2026-12-21 16:35:38,870 [INFO] Text length: 2492 chars | source: full
+2026-12-21 16:35:38,870 [INFO] Text preview: China Launches State-Owned Specialty Chemicals Group
+China has established a new centrally administered state-owned enterprise focused on specialty chemicals. The China Specialty Chemical Group aims t...
+2026-12-21 16:35:38,870 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:35:51,889 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: China Launches State-Owned Specialty Chemicals Group - Europ
+2026-12-21 16:35:51,890 [INFO] LLM extracted 1 deals | China Launches State-Owned Specialty Chemicals Gro
+2026-12-21 16:35:51,893 [INFO] Not a signed deal — skipping: China Launches State-Owned Specialty Chemicals Group - Europ
+2026-12-21 16:35:51,893 [INFO] ------- Processing article n. 1: Press Release - Mining.com -------
+2026-12-21 16:35:51,958 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMickFVX3lxTFBHWGlYTVhNUHRQYmRaWUY3Qm9jT1RxQ1NfRjVmLXdENGxSUmNxZzZmaUlxVjkzNkpUOEJiQ0gxZmsweFotYVo2VnZxV1EtalhhTkpmOWtfNTlHc09QTmhISVluemlxT01fZllNV0R1bm5uQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:35:53,043 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:35:53,044 [INFO] Resolved Google News URL: https://www.mining.com/press-release?id=6b28e146c4f24d42d5e7c99c
+2026-12-21 16:35:53,044 [INFO] URL: https://www.mining.com/press-release?id=6b28e146c4f24d42d5e7c99c
+2026-12-21 16:35:53,824 [INFO] Text length: 8830 chars | source: full
+2026-12-21 16:35:53,824 [INFO] Text preview: (via TheNewswire)
+VANCOUVER, BRITISH COLUMBIA – DECEMBER 21st, 2026 – TheNewswire - HYPERSCALE TECHNOLOGIES LTD. (CSE: HYPE) (OTC: HYPAF) (FWB: N7S0) (the “Company” or “HyperScale”) announces that it ...
+2026-12-21 16:35:53,824 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:36:06,892 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Press Release - Mining.com
+2026-12-21 16:36:06,892 [INFO] LLM extracted 1 deals | Press Release - Mining.com
+2026-12-21 16:36:06,894 [INFO] Not a signed deal — skipping: Press Release - Mining.com
+2026-12-21 16:36:06,894 [INFO] ------- Processing article n. 1: Zelestra and BKW ink German battery deal - reNEWS -------
+2026-12-21 16:36:06,988 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilAFBVV95cUxOVWNjbHZvUGZfUEVYUW83b3IzaTdld2hId0xIWDh3dW9sb2hlRlJKa01JRHg2QloyelcyS1A2aHh5VXhyNXRUY3haalh3bEJfV2pRRUxZSjVwNXNnTDAtM0hqaEVFeEEtM05JcUVHcmhYQkR0NWFoYS1rSnhqOXE4RkY2TjJlOGtUd3RkSFBYdFlFN1Mz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:36:08,081 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:36:08,082 [INFO] Resolved Google News URL: https://www.renews.biz/other-news/energy-storage/zelestra-and-bkw-ink-german-battery-deal/
+2026-12-21 16:36:08,082 [INFO] URL: https://www.renews.biz/other-news/energy-storage/zelestra-and-bkw-ink-german-battery-deal/
+2026-12-21 16:36:08,593 [INFO] Text length: 1497 chars | source: full
+2026-12-21 16:36:08,594 [INFO] Text preview: Zelestra and BKW have signed a seven-year financial tolling agreement covering 144MW of the Thunder battery energy storage project in Mecklenburg-Vorpommern, Germany.
+Zelestra said the standalone batt...
+2026-12-21 16:36:08,594 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:36:22,365 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra and BKW ink German battery deal - reNEWS
+2026-12-21 16:36:22,365 [INFO] LLM extracted 2 deals | Zelestra and BKW ink German battery deal - reNEWS
+2026-12-21 16:36:22,371 [INFO] Not a signed deal — skipping: Zelestra and BKW ink German battery deal - reNEWS
+2026-12-21 16:36:22,386 [INFO] NEW: BKW / Zelestra (Italy, None MW)
+2026-12-21 16:36:27,388 [INFO] ------- Processing article n. 2: Noida Power Signs 25-Year Deal for 215 MW of Round-the-Clock Renewables - ESG Ne -------
+2026-12-21 16:36:27,471 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiakFVX3lxTE9BcUFlVzF4elVUUUljSGt1TWJvMjZLQTFqdGJKX1FzYWthbjRtMk9sX3JEY2YtNHptdWpxWTd6YlZjZ0hSYlBVNXdrZmZsOHFMWlVEdzFjUHRHTExRWFlIbF8zekRNVmN0OEE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:36:28,583 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:36:28,584 [INFO] Resolved Google News URL: https://esgnews.com/noida-power-renewable-ppa-cesc-215-mw/
+2026-12-21 16:36:28,584 [INFO] URL: https://esgnews.com/noida-power-renewable-ppa-cesc-215-mw/
+2026-12-21 16:36:28,754 [INFO] Text length: 3104 chars | source: full
+2026-12-21 16:36:28,755 [INFO] Text preview: Noida Power Signs 25-Year Deal for 215 MW of Round-the-Clock Renewables
+Highlights
+- Power deal: Noida Power Company will buy 215 MW of round-the-clock renewable power for 25 years.
+- In-group supplie...
+2026-12-21 16:36:28,755 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:36:37,049 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Noida Power Signs 25-Year Deal for 215 MW of Round-the-Clock
+2026-12-21 16:36:37,049 [INFO] LLM extracted 1 deals | Noida Power Signs 25-Year Deal for 215 MW of Round
+2026-12-21 16:36:37,051 [INFO] Not a European deal — skipping: Noida Power Company / DRP Renewable Private Limited (India, 215 MW)
+2026-12-21 16:36:37,051 [INFO] ------- Processing article n. 2: Sonnedix to supply Bondalti’s operations in Portugal and Spain under decade-long -------
+2026-12-21 16:36:37,121 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxQcEx2VTBjTExLTTlENTdfRXdVZ2x4NUlZSWRSdGVBUTBIVVB6MTVha01vLUk0X0FUUmtPSENsS2xIQ0NkRkc0cmJKRzdnQmtiZU13a3JncTBTaDJzcTV6d0ZvQzdWeUJvVDR6a213M0FrVXVXV1Z5OTJCS0tKUmo1Tk10WFlRbXVCcWotU0U4OEhISnR4Z1JwMjFlbHM1NkFwMThmRVlhSE9qZ095Mkx4c0psNGZVc2FCclJmTlFMWmRQaEF5QUJUZWVSbw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:36:38,230 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:36:38,230 [INFO] Resolved Google News URL: https://theenergyst.com/sonnedix-to-supply-bondaltis-operations-in-portugal-and-spain-under-decade-l
+2026-12-21 16:36:38,230 [INFO] URL: https://theenergyst.com/sonnedix-to-supply-bondaltis-operations-in-portugal-and-spain-under-decade-long-renewable-energy-agreement/
+2026-12-21 16:36:38,526 [INFO] Text length: 2056 chars | source: full
+2026-12-21 16:36:38,526 [INFO] Text preview: Sonnedix, a global renewable energy company with a total capacity of 12GW, has signed a ten-year agreement with the Bondalti group, one of Portugal’s leading chemical industrial groups and a major ind...
+2026-12-21 16:36:38,526 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:36:52,114 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Sonnedix to supply Bondalti’s operations in Portugal and Spa
+2026-12-21 16:36:52,114 [INFO] LLM extracted 1 deals | Sonnedix to supply Bondalti’s operations in Portug
+2026-12-21 16:36:52,130 [INFO] NEW: Bondalti group / Sonnedix (Portugal, Spain, None MW)
+2026-12-21 16:36:57,133 [INFO] ------- Processing article n. 3: Edison: QatarEnergy extends force majeure until early May 2027 - euro petrole -------
+2026-12-21 16:36:57,210 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiogFBVV95cUxPNnh5NzRIQXdldWRGNC10enYwR3c5WV8wU2VHZWZpYjEyMlNoWEF0dlhFb3IzRm5fTDV1RkZwYzNYbHItSlZzQTBiMVlFS29FcWtWQ290amRDOHhxaWRRTXB5MFZDZ2dOTEZnMzRGQzVCSkJtNXA4S2NnWDVZWjM4cTBNNndjbVVLNkNGaEQ2WmVCeFUtSjFVeU9PUDVtWjY1elE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:36:58,316 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:36:58,317 [INFO] Resolved Google News URL: https://www.euro-petrole.com/edison-qatarenergy-extends-force-majeure-until-early-may-2027-n-i-31161
+2026-12-21 16:36:58,317 [INFO] URL: https://www.euro-petrole.com/edison-qatarenergy-extends-force-majeure-until-early-may-2027-n-i-31161
+2026-12-21 16:36:58,946 [INFO] Text length: 2607 chars | source: full
+2026-12-21 16:36:58,946 [INFO] Text preview: - The Qatari group has also informed Edison that, subject the availability of volumes, it will contact the Italian energy group to propose delivery of any cargo that may become available.
+Edison annou...
+2026-12-21 16:36:58,946 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:37:06,865 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Edison: QatarEnergy extends force majeure until early May 20
+2026-12-21 16:37:06,865 [INFO] LLM extracted 1 deals | Edison: QatarEnergy extends force majeure until ea
+2026-12-21 16:37:06,867 [INFO] Not a signed deal — skipping: Edison: QatarEnergy extends force majeure until early May 20
+2026-12-21 16:37:06,867 [INFO] ------- Processing article n. 3: Lyten Signs Definitive Agreement to Acquire Northvolt Drei Assets in Germany - C -------
+2026-12-21 16:37:06,937 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYlFzOXdwbGVtcXhyVnFXdnBSUWFDeTd3VGtLSFVZbWotWk1XLVdhdVExRDF2dkJ2VWFyZm02OFRDMGh3bHVlR2tkMl9rSHFqa1FTZ3ozeWlYOEZEbV90NldmSWc3TVVuZklQTEpYa1U2eDRBaU5rbzA5R0FGY3hXWlM5TnBzeDRPTFNVZnpBNU5Ta2owYUlrMUlFSWljT3l3ZkE1ZDYzbGRidG55MG5fa3RxdGEzeENP?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:37:08,042 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:37:08,042 [INFO] Resolved Google News URL: https://news.cision.com/lyten/r/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in
+2026-12-21 16:37:08,042 [INFO] URL: https://news.cision.com/lyten/r/lyten-signs-definitive-agreement-to-acquire-northvolt-drei-assets-in-germany,c4439038
+2026-12-21 16:37:08,553 [INFO] Text length: 7238 chars | source: full
+2026-12-21 16:37:08,553 [INFO] Text preview: Lyten Signs Definitive Agreement to Acquire Northvolt Drei Assets in Germany
+SAN JOSE, California and HEIDE, Germany – 21 December 2026 – On Friday, 18 December 2026, Lyten, Inc., a global developer a...
+2026-12-21 16:37:08,553 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:37:21,883 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Lyten Signs Definitive Agreement to Acquire Northvolt Drei A
+2026-12-21 16:37:21,883 [INFO] LLM extracted 1 deals | Lyten Signs Definitive Agreement to Acquire Northv
+2026-12-21 16:37:21,885 [INFO] Not a signed deal — skipping: Lyten Signs Definitive Agreement to Acquire Northvolt Drei A
+2026-12-21 16:37:21,885 [INFO] ------- Processing article n. 3: Vistra Shares Rise 5.3% on 20-Year Amazon Nuclear Supply Deal, SMR Feasibility A -------
+2026-12-21 16:37:21,945 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiYkFVX3lxTE83NkF5ZjBXR21sODZINDFKZ1lackRuVmpMbk92Wnp1VGFMZ21rR3NFaTh3U095Rm5ySzVmLXpKV2RKNTBNNzBQeENMbEhrOUtid0d1NS1tVmJvUHBNeGx0Qnh3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:37:23,034 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:37:23,034 [INFO] Resolved Google News URL: https://news.jkn.co.kr/editions/english/post/1184089
+2026-12-21 16:37:23,034 [INFO] URL: https://news.jkn.co.kr/editions/english/post/1184089
+2026-12-21 16:37:24,339 [INFO] Text length: 616 chars | source: full
+2026-12-21 16:37:24,339 [INFO] Text preview: Shares of Vistra Corp. (VST) rose $7.40, or 5.29%, to $147.26 as of 9:49 a.m.
+ET on Monday after the power producer announced commercial agreements with Amazon and X-energy. The transactions include a...
+2026-12-21 16:37:24,339 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:37:36,996 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra Shares Rise 5.3% on 20-Year Amazon Nuclear Supply Dea
+2026-12-21 16:37:36,996 [INFO] LLM extracted 1 deals | Vistra Shares Rise 5.3% on 20-Year Amazon Nuclear 
+2026-12-21 16:37:37,002 [INFO] Not a European deal — skipping: Amazon / Vistra Corp. (United States, 1872 MW)
+2026-12-21 16:37:37,002 [INFO] ------- Processing article n. 3: West Bengal Inks 2.5 GW Green Power Deal with Adani - Energetica India Magazine -------
+2026-12-21 16:37:37,064 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTVKVlNiMzlwMUR3dmEwMTUxRzR2UXpXY2lKQ3pFSUlvZXVybmxJeXlRdGswSTdkeTY2RUt5M3lwUkpTSHhOUmF6dWZqSi1QYXl6eTlPUWFsVXNtdkhqSmRUQ0xyUl8yUS1wU05RV2V1M3pXNlcwcDltSGlDT2FqZzZaUVJpMW40OVh5Uw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:37:38,179 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:37:38,180 [INFO] Resolved Google News URL: https://energetica-india.net/news/west-bengal-inks-25-gw-green-power-deal-with-adani
+2026-12-21 16:37:38,180 [INFO] URL: https://energetica-india.net/news/west-bengal-inks-25-gw-green-power-deal-with-adani
+2026-12-21 16:37:39,174 [INFO] Text length: 1760 chars | source: full
+2026-12-21 16:37:39,174 [INFO] Text preview: West Bengal Inks 2.5 GW Green Power Deal with Adani
+West Bengal has signed 2.5 GW green power deal with Adani, which pledges INR 50,000 crore in investments.
+December 21, 2026. By EI News Network
+The ...
+2026-12-21 16:37:39,174 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:37:52,264 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: West Bengal Inks 2.5 GW Green Power Deal with Adani - Energe
+2026-12-21 16:37:52,264 [INFO] LLM extracted 1 deals | West Bengal Inks 2.5 GW Green Power Deal with Adan
+2026-12-21 16:37:52,266 [INFO] Not a European deal — skipping: West Bengal State Electricity Distribution Company Ltd. (WBSEDCL) / Powerpulse Trading Solutions Ltd. (India, 2500 MW)
+2026-12-21 16:37:52,266 [INFO] ------- Processing article n. 3: Tuy Phuoc Power Company, in coordination with local authorities, is implementing -------
+2026-12-21 16:37:52,335 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0NBNEVwWWRWWGwyNFVsQXJfYnZ4OUpzYWo5WU5QSzBlemZySHdzckVWaHZlaGk5NWRlRVNWd2I0QUtZUWFzaTJWVUpkYW9kcmJmVHh5VTg5eGItYzdpdmFhNHdYV0FSZ1RlX2RSRnFXTUJPc1NuZDBLV3l2VkhmRFF2cTRxT05ycnd0YWtCNEhPQUNsUW52ZXBnTlQ0Yzd0M3NWUzl6dE1BRHZNODJzZ2ZBWQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:37:53,439 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:37:53,440 [INFO] Resolved Google News URL: https://www.vietnam.vn/en/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien
+2026-12-21 16:37:53,440 [INFO] URL: https://www.vietnam.vn/en/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien-theo-mau-moi
+2026-12-21 16:37:54,037 [INFO] Text length: 2391 chars | source: full
+2026-12-21 16:37:54,037 [INFO] Text preview: The implementation is carried out in accordance with the Electricity Law No. 61/2024/QH15 and Decree No. 18/2025/ND-CP, aiming for transparency of information and clearly defining the rights and respo...
+2026-12-21 16:37:54,037 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:38:06,840 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Tuy Phuoc Power Company, in coordination with local authorit
+2026-12-21 16:38:06,840 [INFO] LLM extracted 1 deals | Tuy Phuoc Power Company, in coordination with loca
+2026-12-21 16:38:06,842 [INFO] Not a signed deal — skipping: Tuy Phuoc Power Company, in coordination with local authorit
+2026-12-21 16:38:06,842 [INFO] ------- Processing article n. 3: NNPCL, Oando seal 430MW power deal, project $2.1bn revenue over 10 years - Newsp -------
+2026-12-21 16:38:06,928 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxOcTh1U1l4QTduT1ZrM2ZRbDlBM2dIcng3SkhGUy1kT2xpaWRiWDBDMjRnVU84R1BDdTY4WXFpWVp5UEVabHNudkZjWDM2WHpERzVKSW5fTFhqc3FEWEFkOURJWjRmbHNvMmItWXpFenVwNkF4T2pRbDZLbVBUQUNZNmlKYkNFdUFDbUFha1RvaXNyRUVPT0QtU1JOMklDUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:38:08,067 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:38:08,068 [INFO] Resolved Google News URL: https://newspeakonline.com/nnpcl-oando-seal-430mw-power-deal-project-2-1bn-revenue-over-10-years/
+2026-12-21 16:38:08,068 [INFO] URL: https://newspeakonline.com/nnpcl-oando-seal-430mw-power-deal-project-2-1bn-revenue-over-10-years/
+2026-12-21 16:38:09,155 [INFO] Text length: 1966 chars | source: full
+2026-12-21 16:38:09,155 [INFO] Text preview: The Nigerian National Petroleum Company Limited (NNPCL) and Oando joint venture (JV) has signed bilateral power purchase agreements (PPAs) for 430 megawatts (MW) of electricity from the Okpai Independ...
+2026-12-21 16:38:09,155 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:38:22,154 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NNPCL, Oando seal 430MW power deal, project $2.1bn revenue o
+2026-12-21 16:38:22,154 [INFO] LLM extracted 1 deals | NNPCL, Oando seal 430MW power deal, project $2.1bn
+2026-12-21 16:38:22,156 [INFO] Not a European deal — skipping: Nigerian National Petroleum Company Limited, Oando joint venture / Okpai Independent Power Plant (Nigeria, 430 MW)
+2026-12-21 16:38:22,156 [INFO] ------- Processing article n. 3: Amazon Rents the Whole Plant: Vistra (VST) Stock Jumps on Beaver Valley Deal - B -------
+2026-12-21 16:38:22,234 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxQY0VIcnh4RDVsbUJ1Q2xQbTNHU2k5SUJVb3g4cGZ6WGpMdC0yTExiX2dndWF4Z2I4eElWaHh4VWRjX0tBRFRkSGlFN3N0Mld5WXJMeXpmb1JKVHNrYTNLSVlQN045cnVpbXZ4Vng2cHJ4cTU5SWg1bjBndGpJSU5DZ3JsN3VnMllEX2d4Y3haQ1hoRWxYdGJzdXZsZjdYdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:38:23,338 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:38:23,339 [INFO] Resolved Google News URL: https://blockonomi.com/amazon-rents-the-whole-plant-vistra-vst-stock-jumps-on-beaver-valley-deal/
+2026-12-21 16:38:23,339 [INFO] URL: https://blockonomi.com/amazon-rents-the-whole-plant-vistra-vst-stock-jumps-on-beaver-valley-deal/
+2026-12-21 16:38:23,473 [INFO] Text length: 2401 chars | source: full
+2026-12-21 16:38:23,473 [INFO] Text preview: - Vistra stock rose 5.9% in pre-open trading Monday after two Amazon-linked nuclear deals.
+- Amazon will buy all of Beaver Valley’s existing output, about 1,872 MW, under a 20-year contract.
+- Vistra ...
+2026-12-21 16:38:23,473 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:38:37,124 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon Rents the Whole Plant: Vistra (VST) Stock Jumps on Be
+2026-12-21 16:38:37,124 [INFO] LLM extracted 1 deals | Amazon Rents the Whole Plant: Vistra (VST) Stock J
+2026-12-21 16:38:37,127 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:38:37,127 [INFO] ------- Processing article n. 3: Statkraft inks CfD PPA with Anesco for 16-MW solar farm in England - Renewables  -------
+2026-12-21 16:38:37,208 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1VVcDItWDRxaFcxYmdSdmZJTVpRZEJybVJyWmJsbDA4Wm1Cb1Ayek8tNV8zbXZPTGVIZURIVWxLbURqU3pfVWlnQ2pzQjNtTG1EYmFSM0RWSmRvSDV6bnlWcGZVOEdCX2I5TGJwR0FWc2RSVG9pcTNRZEhCT3RBbElCUWxWRGRWRGl2alhadV9TamNoSmpIUy1lNm15Rm5BSE5ZYzVLRkFGZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:38:38,297 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:38:38,298 [INFO] Resolved Google News URL: https://renewablesnow.com/news/statkraft-inks-cfd-ppa-with-anesco-for-16-mw-solar-farm-in-england-13
+2026-12-21 16:38:38,298 [INFO] URL: https://renewablesnow.com/news/statkraft-inks-cfd-ppa-with-anesco-for-16-mw-solar-farm-in-england-1307109/
+2026-12-21 16:38:38,369 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/statkraft-inks-cfd-ppa-with-anesco-for-16-mw-sola
+2026-12-21 16:38:38,369 [INFO] Text length: 179 chars | source: fallback
+2026-12-21 16:38:38,369 [INFO] Text preview: Statkraft inks CfD PPA with Anesco for 16-MW solar farm in England - Renewables Now
+
+Statkraft inks CfD PPA with Anesco for 16-MW solar farm in England &nbsp;&nbsp; Renewables Now...
+2026-12-21 16:38:38,369 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:38:51,875 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Statkraft inks CfD PPA with Anesco for 16-MW solar farm in E
+2026-12-21 16:38:51,875 [INFO] LLM extracted 1 deals | Statkraft inks CfD PPA with Anesco for 16-MW solar
+2026-12-21 16:38:51,891 [INFO] NEW: Statkraft / Anesco (United Kingdom, 16 MW)
+2026-12-21 16:38:56,893 [INFO] ------- Processing article n. 4: EPH unterzeichnet Kaufvertrag zur Übernahme von Neptune Energy - Neptune Energy -------
+2026-12-21 16:38:56,961 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxNekwyZ1hoM29QWlZRX3g3Y1FhWUk5eVFNMnFHOTJNUkw0TUF6b3RZYm5qXzVZOGxnT0NzdlpZbzNGbHBHbFhNZUFLcGtBOFp1N1FMMmpadDJjdC1XNTE2dUQwSXRiNWo1VTFneWYwd2VpNlhPeTV6T0JvWGNmcl9yVW5peXZvTzNrbi1iYkc0SUtaVjBoejdFTk9fVEVnMzFPeThHbW1QRGw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:38:58,037 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:38:58,040 [INFO] Resolved Google News URL: https://www.neptuneenergy.de/mediencenter/eph-unterzeichnet-kaufvertrag-zur-uebernahme-von-neptune-e
+2026-12-21 16:38:58,041 [INFO] URL: https://www.neptuneenergy.de/mediencenter/eph-unterzeichnet-kaufvertrag-zur-uebernahme-von-neptune-energy
+2026-12-21 16:38:58,581 [INFO] Text length: 3816 chars | source: full
+2026-12-21 16:38:58,581 [INFO] Text preview: Neptune Energy gibt heute bekannt, dass die Energetický a průmyslový holding (EPH) über ihre hundertprozentige Tochtergesellschaft EP Terravis einen Kaufvertrag über den Erwerb sämtlicher Anteile an N...
+2026-12-21 16:38:58,581 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:39:06,903 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EPH unterzeichnet Kaufvertrag zur Übernahme von Neptune Ener
+2026-12-21 16:39:06,903 [INFO] LLM extracted 1 deals | EPH unterzeichnet Kaufvertrag zur Übernahme von Ne
+2026-12-21 16:39:06,905 [INFO] Not a signed deal — skipping: EPH unterzeichnet Kaufvertrag zur Übernahme von Neptune Ener
+2026-12-21 16:39:06,905 [INFO] ------- Processing article n. 4: Das Energieunternehmen Tuy Phuoc setzt in Abstimmung mit den lokalen Behörden di -------
+2026-12-21 16:39:06,986 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmpiWjVUNlRjeW1pdnVSREdTT0pkbGdGSkU2a0hVZ0FYbDBvRnl3TEhlR0hYTUtzZUJoQ0ZONElXVmFkOXJQVlVyMVRmZmxuTFVha2xHMUtoNnowVUNqYnI4VzNvSVlXaUVobmF5bDhYNTBlTnh3MXczVWJWTDR2Yzk2M1N5RUQ5U29PN0FZTjluSDRjdjZHZkt2ZWNYaVc2bUtlalVmVDMxdnhESkllQWhPQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:39:08,071 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:39:08,071 [INFO] Resolved Google News URL: https://www.vietnam.vn/de/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien
+2026-12-21 16:39:08,072 [INFO] URL: https://www.vietnam.vn/de/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien-theo-mau-moi
+2026-12-21 16:39:08,397 [INFO] Text length: 2584 chars | source: full
+2026-12-21 16:39:08,397 [INFO] Text preview: Die Umsetzung erfolgt gemäß dem Elektrizitätsgesetz Nr. 61/2024/QH15 und dem Dekret Nr. 18/2025/ND-CP mit dem Ziel der Informationstransparenz und der klaren Definition der Rechte und Pflichten der am...
+2026-12-21 16:39:08,397 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:39:22,048 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Das Energieunternehmen Tuy Phuoc setzt in Abstimmung mit den
+2026-12-21 16:39:22,048 [INFO] LLM extracted 1 deals | Das Energieunternehmen Tuy Phuoc setzt in Abstimmu
+2026-12-21 16:39:22,050 [INFO] Not a signed deal — skipping: Das Energieunternehmen Tuy Phuoc setzt in Abstimmung mit den
+2026-12-21 16:39:22,051 [INFO] ------- Processing article n. 4: Nucléaire : Amazon s’offre vingt ans d’électricité et prépare déjà la suite - Éc -------
+2026-12-21 16:39:22,113 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihgFBVV95cUxNM1BnY3NUN1puY0YySk4yb3k2eG00XzJPdFJPcnZpR1BKV1NsVzBlczZRZUJRX1FDTngyaU5ycGtuS0lMd2JKVWJGcjl1Z2N5YW5PVGc3RkdqM2p2b0xyWHg5UUhwbk1CREdhMlF5VGZuRzlRZ09xS2ZWcDczOHllTEhGVVBuUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:39:23,228 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:39:23,229 [INFO] Resolved Google News URL: https://www.economiematin.fr/amazon-electricite-nucleaire-contrat-vistra-20-ans
+2026-12-21 16:39:23,229 [INFO] URL: https://www.economiematin.fr/amazon-electricite-nucleaire-contrat-vistra-20-ans
+2026-12-21 16:39:23,577 [INFO] Text length: 3890 chars | source: full
+2026-12-21 16:39:23,577 [INFO] Text preview: Le géant américain du commerce en ligne a signé un contrat d’achat d’électricité nucléaire portant sur près de 1 900 MW. Il finance également un projet qui pourrait augmenter de moitié la puissance de...
+2026-12-21 16:39:23,577 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:39:37,510 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nucléaire : Amazon s’offre vingt ans d’électricité et prépar
+2026-12-21 16:39:37,510 [INFO] LLM extracted 2 deals | Nucléaire : Amazon s’offre vingt ans d’électricité
+2026-12-21 16:39:37,513 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:39:37,513 [INFO] Not a European deal — skipping: Amazon Web Services / Vistra (United States, 1200 MW)
+2026-12-21 16:39:37,513 [INFO] ------- Processing article n. 4: Amazon signe vingt ans d'électricité nucléaire avec Vistra - Mediaterranee -------
+2026-12-21 16:39:37,578 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1B5TjBxT1R0RjJMMjllQ0EyTTJhbzFkakhzYmNfbTVzZy12TGxBUmtTaXM5TXhVSFRZX0g2OVNNZGR1YzhSVkItMU56Ymo4QU1jVWxmMGRlb1RucFdoTmR1ZWF0ZmhuTWJMYlU2VjYtN253d3J2SC1XSFdTeGoyaTdSMDdtV3ZmN2hTZUhMRmNiMFc0NGsxcXBRZVZzVEdSRkE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:39:38,664 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:39:38,664 [INFO] Resolved Google News URL: https://www.mediaterranee.com/2112026-amazon-signe-vingt-ans-delectricite-nucleaire-avec-vistra.html
+2026-12-21 16:39:38,664 [INFO] URL: https://www.mediaterranee.com/2112026-amazon-signe-vingt-ans-delectricite-nucleaire-avec-vistra.html
+2026-12-21 16:39:39,189 [INFO] Text length: 5352 chars | source: full
+2026-12-21 16:39:39,189 [INFO] Text preview: Amazon signe vingt ans d'électricité nucléaire avec Vistra
+Vistra, Amazon et X-energy ont annoncé le 21 décembre 2026 deux accords autour de la centrale nucléaire Beaver Valley, en Pennsylvanie. Le pr...
+2026-12-21 16:39:39,189 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:39:51,991 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon signe vingt ans d'électricité nucléaire avec Vistra -
+2026-12-21 16:39:51,992 [INFO] LLM extracted 1 deals | Amazon signe vingt ans d'électricité nucléaire ave
+2026-12-21 16:39:51,994 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1900 MW)
+2026-12-21 16:39:51,994 [INFO] ------- Processing article n. 4: Amazon et Vistra signent un accord nucléaire en Pennsylvanie pour étudier de nou -------
+2026-12-21 16:39:52,059 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihgFBVV95cUxOeElWVWQ4TG9DSEszV2wwZ29iWXdBOFczbURpeXMzV200bVVNWElqalV4ZUZaRjFRVnpTa2RIUlhDcVBMOEtUZld4MkViWkxvcFowTm5XX0IzQmVuUVRwRktUU3hPRkJoc3o3a0JYSHNBRWhzdkpyRWJFTko0NENzYlk4eWwwdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:39:53,157 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:39:53,158 [INFO] Resolved Google News URL: https://fr.qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126
+2026-12-21 16:39:53,158 [INFO] URL: https://fr.qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126
+2026-12-21 16:39:53,341 [INFO] Text length: 3496 chars | source: full
+2026-12-21 16:39:53,341 [INFO] Text preview: Vistra et Amazon $AMZN ont annoncé des accords avec le développeur de réacteurs X $TWTR-energy lundi pour commencer une étude de faisabilité pour une centrale nucléaire modulaire de 12 unités proposée...
+2026-12-21 16:39:53,341 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:40:07,333 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon et Vistra signent un accord nucléaire en Pennsylvanie
+2026-12-21 16:40:07,333 [INFO] LLM extracted 1 deals | Amazon et Vistra signent un accord nucléaire en Pe
+2026-12-21 16:40:07,336 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1900 MW)
+2026-12-21 16:40:07,336 [INFO] ------- Processing article n. 4: Amazon achète l’électricité nucléaire, mais tout le réseau américain en profiter -------
+2026-12-21 16:40:07,413 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMifEFVX3lxTE9ab2pURTN5X3h3bkNscWZFTTJ0a1FST0plaE5JbmxNWnVWa2JicFVycURaYkVaMWlHWE9FRkdDckM4NWpuZUN6X1l0SXIxR3BOTTBxM3ItZ245cUZlRXpNTmE1TzV3Ql84dkpCNnR1SjhhMlpGMGxjcmc0dXE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:40:08,524 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:40:08,525 [INFO] Resolved Google News URL: https://les-smartgrids.fr/amazon-nucleaire-reseau-electrique-pjm-960-mw/
+2026-12-21 16:40:08,525 [INFO] URL: https://les-smartgrids.fr/amazon-nucleaire-reseau-electrique-pjm-960-mw/
+2026-12-21 16:40:08,848 [INFO] Text length: 3497 chars | source: full
+2026-12-21 16:40:08,848 [INFO] Text preview: À qui ira l’électricité des douze réacteurs nucléaires qu’Amazon envisage de faire construire en Pennsylvanie ? À Amazon, serait-on tenté de répondre. Après tout, le groupe américain participe au fina...
+2026-12-21 16:40:08,848 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:40:22,194 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Amazon achète l’électricité nucléaire, mais tout le réseau a
+2026-12-21 16:40:22,195 [INFO] LLM extracted 1 deals | Amazon achète l’électricité nucléaire, mais tout l
+2026-12-21 16:40:22,197 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:40:22,197 [INFO] ------- Processing article n. 4: Pourquoi l’action Vistra bondit-elle aujourd’hui ? - Investing.com France -------
+2026-12-21 16:40:22,257 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelZfa0ROcS1pVjhuVXJwMFNLMWQ0TXJSVEoxcnpNSGFjcEVCci1GMkZTV2RtYWNGWTRybGVpUXNVcng0MGtiN1p0UmtoSl91T01DREVHVFRIT1o5Z3FDSWE1eW1xQWI2WC1Ob2Zkd1FKZG8tV0E0dTBTZHVtcVJha0tFTEZTZHMwZTlCRnF2NW1MVi14aDlpN1hrWFM1NUx3c2RpUDd3VXFBS2s?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:40:23,352 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:40:23,353 [INFO] Resolved Google News URL: https://fr.investing.com/news/stock-market-news/pourquoi-laction-vistra-bonditelle-aujourdhui--93CH-
+2026-12-21 16:40:23,353 [INFO] URL: https://fr.investing.com/news/stock-market-news/pourquoi-laction-vistra-bonditelle-aujourdhui--93CH-3742805
+2026-12-21 16:40:23,420 [INFO] Full text skipped (status 403): https://fr.investing.com/news/stock-market-news/pourquoi-laction-vistra-bonditel
+2026-12-21 16:40:23,420 [INFO] Text length: 159 chars | source: fallback
+2026-12-21 16:40:23,420 [INFO] Text preview: Pourquoi l’action Vistra bondit-elle aujourd’hui ? - Investing.com France
+
+Pourquoi l’action Vistra bondit-elle aujourd’hui ? &nbsp;&nbsp; Investing.com France...
+2026-12-21 16:40:23,420 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:40:36,826 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Pourquoi l’action Vistra bondit-elle aujourd’hui ? - Investi
+2026-12-21 16:40:36,827 [INFO] LLM extracted 1 deals | Pourquoi l’action Vistra bondit-elle aujourd’hui ?
+2026-12-21 16:40:36,829 [INFO] Not a signed deal — skipping: Pourquoi l’action Vistra bondit-elle aujourd’hui ? - Investi
+2026-12-21 16:40:36,829 [INFO] ------- Processing article n. 4: EPR2 : combien vont coûter les travaux de génie civil pour les centrales nucléai -------
+2026-12-21 16:40:36,910 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOW1zaUlfam5SV053RXYtcUtwNlFZZlhDR0VOUmN3c2NYMS1Ld0hZazM4OUM5T2tUdXN0R196aHZyRTBUSW94UzJhRDR2N2c3LWhRemtwMVlTZTlaWDlMRDNSVnVrSWF0am51OV9YT2dOUm50VzVHbE9RdFRtZnpfRFJaelVyOV83aHdVV0ZFYjV3WUUwUTg5OFY3NzdZbVIyV0hQT1RlYk9KcWYySGkxdFlaMzVpRkhQU1hTLWJrWmtrZ2ZSQUQ4NjVfcjZGbTBteG1YcUcwSWNkenJkS09mVl9lbkZlM180Zk4xejM4XzJqLUE5XzgtVnRlTkZ3U3M?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:40:38,002 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:40:38,003 [INFO] Resolved Google News URL: https://actu.fr/normandie/petit-caux_76618/epr2-combien-vont-couter-les-travaux-de-genie-civil-pour-
+2026-12-21 16:40:38,003 [INFO] URL: https://actu.fr/normandie/petit-caux_76618/epr2-combien-vont-couter-les-travaux-de-genie-civil-pour-les-centrales-nucleaires-de-penly-gravelines-et-du-bugey_65205889.html
+2026-12-21 16:40:38,324 [INFO] Text length: 2290 chars | source: full
+2026-12-21 16:40:38,324 [INFO] Text preview: Les annonces se multiplient ces derniers jours concernant les constructions des réacteurs EPR2 en France et notamment à Penly (Seine-Maritime).
+Après avoir obtenu le feu vert pour construire les réact...
+2026-12-21 16:40:38,324 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:40:51,859 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EPR2 : combien vont coûter les travaux de génie civil pour l
+2026-12-21 16:40:51,860 [INFO] LLM extracted 1 deals | EPR2 : combien vont coûter les travaux de génie ci
+2026-12-21 16:40:51,862 [INFO] Not a signed deal — skipping: EPR2 : combien vont coûter les travaux de génie civil pour l
+2026-12-21 16:40:51,862 [INFO] ------- Processing article n. 4: Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Stud -------
+2026-12-21 16:40:51,932 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUUycEFYLTdnR2haS1NuTVlGUTdwTFNJNGlQNlNycnV0aUd2TmlrNDlGb3c4SXp0LWhxejJNX2JfeXdUSEgyYncwdWQ1UTNmaHdxcEJyZ1VZT3VyN0NtQ21STG0zR0I3ZFR0XzRJU1dNSlZMUmdkYU5MUmFTMUVxbHFIQ2t6eE5Wd0FyQndSZ3EzcmpCNDEyNlc3NklpMmE4M1FYU1oyQXJpMzR3YWUw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:40:53,033 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:40:53,034 [INFO] Resolved Google News URL: https://www.tikr.com/fr/blog/vistra-soars-6-on-20-year-amazon-nuclear-deal-and-12-reactor-beaver-val
+2026-12-21 16:40:53,034 [INFO] URL: https://www.tikr.com/fr/blog/vistra-soars-6-on-20-year-amazon-nuclear-deal-and-12-reactor-beaver-valley-study?
+2026-12-21 16:40:53,226 [INFO] Text length: 4658 chars | source: full
+2026-12-21 16:40:53,226 [INFO] Text preview: Points clés
+- L'action Vistra a bondi de 6% après qu'Amazon a signé un contrat de 20 ans pour la capacité nucléaire existante de près de 1 900 MW de Beaver Valley.
+- L'argent à court terme est dans ce...
+2026-12-21 16:40:53,226 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:41:07,291 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reacto
+2026-12-21 16:41:07,292 [INFO] LLM extracted 2 deals | Vistra Soars 6% on 20-Year Amazon Nuclear Deal and
+2026-12-21 16:41:07,294 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1900 MW)
+2026-12-21 16:41:07,294 [INFO] Not a European deal — skipping: Amazon / Constellation Energy (United States, 690 MW)
+2026-12-21 16:41:07,294 [INFO] ------- Processing article n. 4: La compagnie d'électricité de Tuy Phuoc, en coordination avec les autorités loca -------
+2026-12-21 16:41:07,560 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxPMURHamxBYVFwN3NrdGJUZmhjbTZLRnRDdS1YYkREYXRBZm1xc2Z2bXA5ZkdFQmMxX2dZeU5IVHd5YTFTV1VuTm5zWUN3VnFkYTBLNmtDZ1ptYmRpYmh0TExONDN0SVRLNFE4MWItcUF4Q2ZvWFpSdWRXZmRFR3pPRk1CMFhUcmVBQnBSSF9jLUs0bW5ZU0ZsZFVoN2YzZ09BN2hSTEdGRmRORFljejNWREtKOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-21 16:41:07,561 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMiswFBVV95cUxPMURHamxBYVFwN3NrdGJUZmhjbTZLRnRDdS1YYkREYXRBZm1
+2026-12-21 16:41:07,561 [INFO] URL: https://news.google.com/rss/articles/CBMiswFBVV95cUxPMURHamxBYVFwN3NrdGJUZmhjbTZLRnRDdS1YYkREYXRBZm1xc2Z2bXA5ZkdFQmMxX2dZeU5IVHd5YTFTV1VuTm5zWUN3VnFkYTBLNmtDZ1ptYmRpYmh0TExONDN0SVRLNFE4MWItcUF4Q2ZvWFpSdWRXZmRFR3pPRk1CMFhUcmVBQnBSSF9jLUs0bW5ZU0ZsZFVoN2YzZ09BN2hSTEdGRmRORFljejNWREtKOA?oc=5
+2026-12-21 16:41:07,804 [WARNING] discarding data: https://news.google.com/rss/articles/CBMiswFBVV95cUxPMURHamxBYVFwN3NrdGJUZmhjbTZLRnRDdS1YYkREYXRBZm1xc2Z2bXA5ZkdFQmMxX2dZeU5IVHd5YTFTV1VuTm5zWUN3VnFkYTBLNmtDZ1ptYmRpYmh0TExONDN0SVRLNFE4MWItcUF4Q2ZvWFpSdWRXZmRFR3pPRk1CMFhUcmVBQnBSSF9jLUs0bW5ZU0ZsZFVoN2YzZ09BN2hSTEdGRmRORFljejNWREtKOA?oc=5
+2026-12-21 16:41:07,804 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMiswFBVV95cUxPMURHamxBYVFwN3NrdGJUZmhjbTZ
+2026-12-21 16:41:07,804 [INFO] Text length: 417 chars | source: fallback
+2026-12-21 16:41:07,804 [INFO] Text preview: La compagnie d'électricité de Tuy Phuoc, en coordination avec les autorités locales, met en œuvre la signature des contrats d'achat et de vente d'électricité en utilisant le nouveau modèle. - Vietnam....
+2026-12-21 16:41:07,804 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:41:22,018 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La compagnie d'électricité de Tuy Phuoc, en coordination ave
+2026-12-21 16:41:22,018 [INFO] LLM extracted 1 deals | La compagnie d'électricité de Tuy Phuoc, en coordi
+2026-12-21 16:41:22,021 [INFO] Not a signed deal — skipping: La compagnie d'électricité de Tuy Phuoc, en coordination ave
+2026-12-21 16:41:22,021 [INFO] ------- Processing article n. 4: Les actions de Vistra et X-Energy bondissent après un accord nucléaire d’Amazon  -------
+2026-12-21 16:41:22,084 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSHo4TmRFVllrU2VzNE40SEFkdnBXTURHd080M1hXVmJoWmJqcnkzVWVFZTMzb01pYXRnUU13UlI3Q1FEOGYzcFhjc09FRVhiVGVjMXdXTUpZQXdTMlNXd1lGTjZ3ZmZQUXRZendlbkIwT01lWGRyelFNelhyQzMzcG56enc1YThHLTcxaXBDNFVGVVVQVEw1QTlTZ3h0T3pQRmp2ZklZNDRRUG1EcjNlZUhUazctRGptRHpyUHFPVkJNSS1rMElMTm9wcTIxVkJvbmRaWA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:41:23,244 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:41:23,245 [INFO] Resolved Google News URL: https://fr.investing.com/news/stock-market-news/les-actions-de-vistra-et-xenergy-bondissent-apres-un
+2026-12-21 16:41:23,245 [INFO] URL: https://fr.investing.com/news/stock-market-news/les-actions-de-vistra-et-xenergy-bondissent-apres-un-accord-nucleaire-damazon-93CH-3742689
+2026-12-21 16:41:23,273 [INFO] Full text skipped (status 403): https://fr.investing.com/news/stock-market-news/les-actions-de-vistra-et-xenergy
+2026-12-21 16:41:23,274 [INFO] Text length: 217 chars | source: fallback
+2026-12-21 16:41:23,274 [INFO] Text preview: Les actions de Vistra et X-Energy bondissent après un accord nucléaire d’Amazon - Investing.com France
+
+Les actions de Vistra et X-Energy bondissent après un accord nucléaire d’Amazon &nbsp;&nbsp; Inv...
+2026-12-21 16:41:23,274 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:41:37,112 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Les actions de Vistra et X-Energy bondissent après un accord
+2026-12-21 16:41:37,112 [INFO] LLM extracted 1 deals | Les actions de Vistra et X-Energy bondissent après
+2026-12-21 16:41:37,114 [INFO] Non-electricity energy deal — skipping: Les actions de Vistra et X-Energy bondissent après un accord
+2026-12-21 16:41:37,114 [INFO] ------- Processing article n. 4: Accord – Energie solaire : Le Sénégal relance les producteurs privés avec «Sunu  -------
+2026-12-21 16:41:37,218 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxORjF0YTVPT01LYlBQY1FnTnZrT2p0ak91Y3VVMm9oMUJPWXM0dk9XV2V1RzZ5QzVkZ0lsNktjWXJ6UV8zZUhNUE5RSXlVWmxQSVBQNEMtQ1NwNHhXcWU5RGVSc0FJdlM1dk9UVUh0ay03U1dMaWQ1azZBOFItcC1NblVsVmdOckRUeE51WURRTDF2bkhpQ0wtTjhSRlRlb0FnQng1MDhR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:41:38,332 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:41:38,333 [INFO] Resolved Google News URL: https://lequotidien.sn/accord-energie-solaire-le-senegal-relance-les-producteurs-prives-avec-sunu-ja
+2026-12-21 16:41:38,333 [INFO] URL: https://lequotidien.sn/accord-energie-solaire-le-senegal-relance-les-producteurs-prives-avec-sunu-jant/
+2026-12-21 16:41:39,525 [INFO] Text length: 6126 chars | source: full
+2026-12-21 16:41:39,525 [INFO] Text preview: L’État du Sénégal a signé, mercredi 16 décembre à Dakar, un mandat de conseil en transactions avec la Société financière internationale (Sfi) pour développer « Sunu Jant », un programme solaire photov...
+2026-12-21 16:41:39,525 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:41:51,963 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Accord – Energie solaire : Le Sénégal relance les producteur
+2026-12-21 16:41:51,964 [INFO] LLM extracted 1 deals | Accord – Energie solaire : Le Sénégal relance les 
+2026-12-21 16:41:51,966 [INFO] Not a signed deal — skipping: Accord – Energie solaire : Le Sénégal relance les producteur
+2026-12-21 16:41:51,966 [INFO] ------- Processing article n. 4: Sonnedix sella un contrato a diez años con Bondalti para suministrarle energía r -------
+2026-12-21 16:41:52,035 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjJidkoySW4weEZjLVFVTi1LcHNBSWtqYWxNd3FoTWYxenVlS29HQ1pWTUt0UVVENm4wRDRSbjNFWjJZbVdDZnU5QVREYU90MzM4dE5WeEpTa3QxeEdVcTJwSF9TUDg4enpKczBzWjNYeDI0MnR6eDZFdzIwZi03Z1FXWXZNZkljMS1IeU9GUmtsUnEwZml3UTc4UlNXb2liWnc0dktpVjVITGRMd3ltWVBMQjJMeE9tc3YteXhwb0cxWFVYUm1RTEk3V1lIWVZ6VGRVNU9vTjZZT2F6aF9hUDNLX2VSNlpR0gHTAUFVX3lxTE5NRFUxc2JCbUVPRDlESl8tVTdtUDgtQmc1R2p3YjVXZmFzQ2lNdGZQU0diR0VFeHNMY0FDSjRJMWVaVjl0R0Jzblp2c0xxeExZV1pfTzdWeEZjeDZfUGxTX3pqR0c4OWpqRWxIZEcxb2VwdVYxTjFMTzlTS0xQMWZOcWJfdm56V1NxdTBkUjlrVTdEM1JSUW5KTTRiLUlXS0w0THRkdkJFZFN4YUo2VjhGWEpfRUpyLWJTRjRscGl6VF9MV0hCMER1WEFPbjF1aFd1U0U?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:41:53,144 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:41:53,145 [INFO] Resolved Google News URL: https://www.eleconomista.es/energia/noticias/14038579/12/26/sonnedix-sella-un-contrato-a-diez-anos-c
+2026-12-21 16:41:53,145 [INFO] URL: https://www.eleconomista.es/energia/noticias/14038579/12/26/sonnedix-sella-un-contrato-a-diez-anos-con-bondalti-para-suministrarle-energia-renovable.html
+2026-12-21 16:41:53,403 [INFO] Full text skipped (status 403): https://www.eleconomista.es/energia/noticias/14038579/12/26/sonnedix-sella-un-co
+2026-12-21 16:41:53,403 [INFO] Text length: 221 chars | source: fallback
+2026-12-21 16:41:53,403 [INFO] Text preview: Sonnedix sella un contrato a diez años con Bondalti para suministrarle energía renovable - El Economista
+
+Sonnedix sella un contrato a diez años con Bondalti para suministrarle energía renovable &nbsp...
+2026-12-21 16:41:53,403 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:42:07,404 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Sonnedix sella un contrato a diez años con Bondalti para sum
+2026-12-21 16:42:07,404 [INFO] LLM extracted 1 deals | Sonnedix sella un contrato a diez años con Bondalt
+2026-12-21 16:42:07,407 [INFO] Non-electricity energy deal — skipping: Sonnedix sella un contrato a diez años con Bondalti para sum
+2026-12-21 16:42:07,407 [INFO] ------- Processing article n. 4: Vistra Corp. (VST) firma un acuerdo de compra de energía a 20 años con Amazon pa -------
+2026-12-21 16:42:07,464 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTFBoNzVUQk1WSmxxbGJLSnZmM1VFSk1TZURuQXlpemJiOVJwdE14dDY1WnczS3lYOFAyVU1hQkZNLURMbllfS09zRktiYTFka0RNaGNNM1BLa1FzdHdhQXh1XzZsY0k3dU5wcDZ2ag?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:42:08,567 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:42:08,568 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:6f8cbb9900b76:0/
+2026-12-21 16:42:08,568 [INFO] URL: https://es.tradingview.com/news/tradingview:6f8cbb9900b76:0/
+2026-12-21 16:42:10,928 [INFO] Text length: 934 chars | source: full
+2026-12-21 16:42:10,928 [INFO] Text preview: Vistra Corp. (VST) firma un acuerdo de compra de energía a 20 años con Amazon para Beaver Valley y avanza en un proyecto nuclear de 960 MW
+Vistra, Amazon y X-energy evaluarán un posible proyecto de 12...
+2026-12-21 16:42:10,928 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:42:22,089 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra Corp. (VST) firma un acuerdo de compra de energía a 2
+2026-12-21 16:42:22,090 [INFO] LLM extracted 1 deals | Vistra Corp. (VST) firma un acuerdo de compra de e
+2026-12-21 16:42:22,092 [INFO] Not a European deal — skipping: Amazon / Vistra Corp. (United States, 1900 MW)
+2026-12-21 16:42:22,092 [INFO] ------- Processing article n. 4: Sonnedix suministrará renovable a Bondalti durante 10 años - El Periódico de la  -------
+2026-12-21 16:42:22,155 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTzAzekxwSlZDUGhfY0lhb0dId3NMMzFGb2JSR25HQ0lHTjNJVkpwSEt4ZkFZVG9VT2RIaXY1ZExkZ3MtWmRDWGZBZkZUZm1jU0gxQlNhY0hpRXVXcWp6MDAxTm9sc2lIQkUzY0U4ajJ0VnV6akZqRDRVVGN4QVZINUN1elR5X2NTMldrLTNiei1pTklTNEFISXBTRHd4VUU5Rm1qUXVlYXMxR1pXQ2VJYWxGWWNjVERVNm5vQWdZb1JTS09adU5CLWhzUDJ0N3R0VnNDNDNBZVgwRXBjdUg3THVCT1ZTb3M?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:42:23,251 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:42:23,252 [INFO] Resolved Google News URL: https://elperiodicodelaenergia.com/sonnedix-suministrara-a-bondalti-1-02-twh-de-energia-solar-con-al
+2026-12-21 16:42:23,252 [INFO] URL: https://elperiodicodelaenergia.com/sonnedix-suministrara-a-bondalti-1-02-twh-de-energia-solar-con-almacenamiento-durante-diez-anos-en-espana-y-portugal/
+2026-12-21 16:42:23,698 [INFO] Text length: 1828 chars | source: full
+2026-12-21 16:42:23,698 [INFO] Text preview: Sonnedix ha firmado con el grupo químico portugués Bondalti un contrato a diez años para abastecer de energía renovable sus instalaciones de Estarreja (Portugal) y Cantabria (España). El acuerdo prevé...
+2026-12-21 16:42:23,698 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:42:37,059 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Sonnedix suministrará renovable a Bondalti durante 10 años -
+2026-12-21 16:42:37,060 [INFO] LLM extracted 1 deals | Sonnedix suministrará renovable a Bondalti durante
+2026-12-21 16:42:37,076 [INFO] DUPLICATE skipped: Bondalti / Sonnedix (Portugal, Spain) — same as ID: 2264
+2026-12-21 16:42:37,076 [INFO] ------- Processing article n. 4: Suben las acciones de X-Energy y Vistra tras el respaldo de Amazon a un proyecto -------
+2026-12-21 16:42:37,147 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxPNVdMMlltTGszSVprcHZoYUdUbGdPOGdIYkZDWloxUF9WMVJFWlM5Q01lOEJ3NmN3QkV3OENESlVlNHJ3WGFJcUhuYllmWWlrdnN0ZktCczVUX01OdWcwOERfN3paZEZtUHlVRUlmUnFHSXJKUC0zQjNhOEhpSFBRYzBwcGZKSFlScWxwZm56NmJyckNvbVUyWVBBZGxjblBqS2RQNWZZVmgwTDRfNDg1OXFUN3hMS1QtNjVMVUEyYnZndm84eUJ3NlBjYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:42:38,249 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:42:38,250 [INFO] Resolved Google News URL: https://invezz.com/es/noticias/2026/12/21/suben-las-acciones-de-x-energy-y-vistra-tras-el-respaldo-d
+2026-12-21 16:42:38,250 [INFO] URL: https://invezz.com/es/noticias/2026/12/21/suben-las-acciones-de-x-energy-y-vistra-tras-el-respaldo-de-amazon-a-un-proyecto-nuclear/
+2026-12-21 16:42:38,540 [INFO] Text length: 7846 chars | source: full
+2026-12-21 16:42:38,541 [INFO] Text preview: - X-Energy y Vistra evaluarÃ¡n un proyecto propuesto de 12 reactores Xe-100 en Beaver Valley.
+- Amazon cofinancia el desarrollo, que busca alcanzar 5 GW de capacidad nuclear en EE. UU. para 2039.
+- Lo...
+2026-12-21 16:42:38,541 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:42:52,103 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Suben las acciones de X-Energy y Vistra tras el respaldo de 
+2026-12-21 16:42:52,103 [INFO] LLM extracted 1 deals | Suben las acciones de X-Energy y Vistra tras el re
+2026-12-21 16:42:52,106 [INFO] Not a signed deal — skipping: Suben las acciones de X-Energy y Vistra tras el respaldo de 
+2026-12-21 16:42:52,106 [INFO] ------- Processing article n. 4: Vistra firma un acuerdo de suministro eléctrico de 20 años con Amazon y evalúa u -------
+2026-12-21 16:42:52,224 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE9LeWNhRzF6VEF5UzdWcTBVU0ZjUTdUSjZ6emkwNC05MkQwZno0Sm4wVmtBTHpoVU84N2t1U2QwaUU3S2Nad1NyQVJ5djVuM1lLRGptQ1Z2TkZHVS1IOVlGazZ3RlY5TjVnMEo4UA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:42:53,380 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:42:53,381 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:193a81f493b93:0/
+2026-12-21 16:42:53,381 [INFO] URL: https://es.tradingview.com/news/tradingview:193a81f493b93:0/
+2026-12-21 16:42:53,573 [INFO] Text length: 1108 chars | source: full
+2026-12-21 16:42:53,573 [INFO] Text preview: Vistra firma un acuerdo de suministro eléctrico de 20 años con Amazon y evalúa un proyecto nuclear de 960 MW
+Vistra firmó un acuerdo de 20 años para suministrar a Amazon 1,872 MW desde Beaver Valley y...
+2026-12-21 16:42:53,573 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:43:07,308 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Vistra firma un acuerdo de suministro eléctrico de 20 años c
+2026-12-21 16:43:07,309 [INFO] LLM extracted 1 deals | Vistra firma un acuerdo de suministro eléctrico de
+2026-12-21 16:43:07,311 [INFO] Not a European deal — skipping: Amazon / Vistra (United States, 1872 MW)
+2026-12-21 16:43:07,311 [INFO] ------- Processing article n. 4: Goldman Sachs amplía su negocio en América Latina con préstamos a gobiernos y em -------
+2026-12-21 16:43:07,390 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgFBVV95cUxPWmNkeWVtdTZDeHdXd2cwa2NNZ0hmZWJoWGhGVFZTQnNLcXl6d1l4d2JBZ21zUXMtOUFnY2stNXdaT3BfTG9tY2k2WjJOazh4N0tuNEVkSThtYUxoSF9KaTZrN2FYQTViQVVzYnJmcm9WS3VFT2pCLVc5SEdrVzNOaWRkOHJRbllzd1BOaGNJQ3d6V2ZDYzRPZE1BRjNVaVE5WkNEcUVDQ19LY0JLYm1yT3NIaHpHRzhteWxRM1pORWI0LXJWRGfSAdoBQVVfeXFMUGVEWDd0dGVYeVk0LUdNWGZlek5oRlNRbFFTemFTT1Z1M0hMMWJNUVQzWFR3SFJ5eWVJTU5kVnlJX0hYeVJPWXVHQ0RnNFpGRURIaDIxXzIwLTNFeF9xU2ttS3p6MjFGSlpTSFYtNXVCMkEyZGg4OXp0cmNuMXduU1lPbGo4QUhSUC1MZUZvbUlLTU1IRUN0TW5hb3MyMDl1WF8tWVFJSlRjd3hLVktoZ01tYzN6eklXaGFxNk1ld3VoaDRMYXUwVFZVcGN2ajVWV0Z1TkRBWXJZTUE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:43:08,483 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:43:08,484 [INFO] Resolved Google News URL: https://www.bloomberglinea.com/negocios/goldman-sachs-amplia-su-negocio-en-america-latina-con-presta
+2026-12-21 16:43:08,484 [INFO] URL: https://www.bloomberglinea.com/negocios/goldman-sachs-amplia-su-negocio-en-america-latina-con-prestamos-a-gobiernos-y-empresas/
+2026-12-21 16:43:08,835 [INFO] Text length: 6009 chars | source: full
+2026-12-21 16:43:08,835 [INFO] Text preview: Bloomberg — Goldman Sachs Group Inc. (GS) cerró el año pasado colaborando en la organización de un swap de rendimiento total que ayudó a Colombia a gestionar su deuda. Comenzó el año 2026 colaborando ...
+2026-12-21 16:43:08,835 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:43:22,125 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Goldman Sachs amplía su negocio en América Latina con présta
+2026-12-21 16:43:22,126 [INFO] LLM extracted 1 deals | Goldman Sachs amplía su negocio en América Latina 
+2026-12-21 16:43:22,129 [INFO] Not a signed deal — skipping: Goldman Sachs amplía su negocio en América Latina con présta
+2026-12-21 16:43:22,129 [INFO] ------- Processing article n. 4: ¿Se ha acabado la corrección del sector tecnológico? - XTB.com -------
+2026-12-21 16:43:22,197 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimAFBVV95cUxPU1F1SW9wc1pYektMY3Q3aGJBZVo2NndqdWJ4VldvM1Y3Yzg1U2ZoQTVfNlN0WTZCN0FGYjBobjNIaDd2WUg3RXhmaDJ0NE51c1Y5a2dPeHNHWnlVc0lPZTBsLUp6WkRBeVRqUE1QakNWem8zVUp2VWxYVEFEWE5TTENudktBMVBjVDNmWnA2MldJdVJLektXMQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:43:23,300 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:43:23,301 [INFO] Resolved Google News URL: https://www.xtb.com/es/analisis-de-mercado/se-ha-acabado-la-correccion-del-sector-tecnologico
+2026-12-21 16:43:23,301 [INFO] URL: https://www.xtb.com/es/analisis-de-mercado/se-ha-acabado-la-correccion-del-sector-tecnologico
+2026-12-21 16:43:27,613 [INFO] Text length: 12345 chars | source: full
+2026-12-21 16:43:27,613 [INFO] Text preview: - Los índices bursátiles de EE. UU. inician la semana con subidas impulsados por el sector tecnológico.
+- Los mercados valoran una probabilidad del 83% de una subida de tipos de 25 puntos básicos por ...
+2026-12-21 16:43:27,613 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:43:36,784 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ¿Se ha acabado la corrección del sector tecnológico? - XTB.c
+2026-12-21 16:43:36,785 [INFO] LLM extracted 1 deals | ¿Se ha acabado la corrección del sector tecnológic
+2026-12-21 16:43:36,787 [INFO] Not a signed deal — skipping: ¿Se ha acabado la corrección del sector tecnológico? - XTB.c
+2026-12-21 16:43:36,787 [INFO] ------- Processing article n. 4: Goldman Sachs intensifica su apuesta por el crédito en América Latina - Bloomber -------
+2026-12-21 16:43:36,858 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tT25teEk5SEprQmpTQjlGbmxSZkRVYW5zTW43dVZ3UWwtMnp2VEJRbWU4c1lEMkxLRkJz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:43:38,283 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:43:38,286 [INFO] Resolved Google News URL: https://t.co/9ruxxbRTSB
+2026-12-21 16:43:38,286 [INFO] URL: https://t.co/9ruxxbRTSB
+2026-12-21 16:43:38,452 [WARNING] discarding data: https://t.co/9ruxxbRTSB
+2026-12-21 16:43:38,452 [INFO] Full text extraction empty: https://t.co/9ruxxbRTSB
+2026-12-21 16:43:38,452 [INFO] Text length: 199 chars | source: fallback
+2026-12-21 16:43:38,452 [INFO] Text preview: Goldman Sachs intensifica su apuesta por el crédito en América Latina - Bloomberg - Howl.link
+
+Goldman Sachs intensifica su apuesta por el crédito en América Latina - Bloomberg &nbsp;&nbsp; Howl.link...
+2026-12-21 16:43:38,452 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:43:51,850 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Goldman Sachs intensifica su apuesta por el crédito en Améri
+2026-12-21 16:43:51,851 [INFO] LLM extracted 1 deals | Goldman Sachs intensifica su apuesta por el crédit
+2026-12-21 16:43:51,853 [INFO] Not a signed deal — skipping: Goldman Sachs intensifica su apuesta por el crédito en Améri
+2026-12-21 16:43:51,853 [INFO] ------- Processing article n. 4: La compañía eléctrica Tuy Phuoc, en coordinación con las autoridades locales, es -------
+2026-12-21 16:43:51,912 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxPaFN4TnhiM2o4bXdiTXljb2tqVldtNHo4NVpPZDZuSHB4dmtmVVp6TWxrWmdYNmp1UG9LNWMwMlVsbWg3RjNuSWNKRjBHYjQyX1BOOXJJOGtkb1MzeWxvTy1yZHNDTWY5MWI2UU5icXpiZGVxaXpsNUk4alRVMF9oanRuUFd2eGNCT3dWSXhjak1pNFJiQ3NWZ0NseTV6X2hqUGdDdGtPa3VHcGxhWEJrYmVRcw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:43:53,007 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:43:53,008 [INFO] Resolved Google News URL: https://www.vietnam.vn/es/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien
+2026-12-21 16:43:53,008 [INFO] URL: https://www.vietnam.vn/es/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien-theo-mau-moi
+2026-12-21 16:43:53,582 [INFO] Text length: 2740 chars | source: full
+2026-12-21 16:43:53,582 [INFO] Text preview: La implementación se lleva a cabo de conformidad con la Ley de Electricidad N° 61/2024/QH15 y el Decreto N° 18/2025/ND-CP, con el objetivo de lograr transparencia en la información y definir clarament...
+2026-12-21 16:43:53,582 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:44:06,874 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La compañía eléctrica Tuy Phuoc, en coordinación con las aut
+2026-12-21 16:44:06,874 [INFO] LLM extracted 1 deals | La compañía eléctrica Tuy Phuoc, en coordinación c
+2026-12-21 16:44:06,876 [INFO] Not a signed deal — skipping: La compañía eléctrica Tuy Phuoc, en coordinación con las aut
+2026-12-21 16:44:06,876 [INFO] ------- Processing article n. 4: Lyten firma un accordo definitivo per l’acquisizione degli asset di Northvolt Dr -------
+2026-12-21 16:44:06,990 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFYxbmIzTENiemFVdHIzV3R2QmJ4bmZhMHBwMlRJT3hJLVhGcktET194Yzl1b1BxS0RFU2JKTTZKS09hUHlhdXdBNGtHb0E4M0xLUlVyTjhCTjVxRFI0T0dWWVVmZ2l2VXB6LVd2clhTTHhQdWtrbW96R2RkVkxkbjNtdjA3VUphcm4zeF9xMmFCbVhaTFJKdHg4WTR3SUNNSU9PYzA0c1gzWjZkZzdjWTJxQTE5ajlMbVJ6c1hQOEl6QmRj?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:44:08,234 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:44:08,235 [INFO] Resolved Google News URL: https://pneusnews.it/2026/12/21/lyten-firma-un-accordo-definitivo-per-lacquisizione-degli-asset-di-n
+2026-12-21 16:44:08,235 [INFO] URL: https://pneusnews.it/2026/12/21/lyten-firma-un-accordo-definitivo-per-lacquisizione-degli-asset-di-northvolt-drei-in-germania/
+2026-12-21 16:44:11,769 [INFO] Text length: 5242 chars | source: full
+2026-12-21 16:44:11,769 [INFO] Text preview: Lyten firma un accordo definitivo per l’acquisizione degli asset di Northvolt Drei in Germania
+Venerdì 18 dicembre 2026, Lyten, Inc. – azienda globale che sviluppa e produce batterie, sistemi di stocc...
+2026-12-21 16:44:11,769 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:44:21,984 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Lyten firma un accordo definitivo per l’acquisizione degli a
+2026-12-21 16:44:21,984 [INFO] LLM extracted 1 deals | Lyten firma un accordo definitivo per l’acquisizio
+2026-12-21 16:44:21,987 [INFO] Not a signed deal — skipping: Lyten firma un accordo definitivo per l’acquisizione degli a
+2026-12-21 16:44:21,987 [INFO] ------- Processing article n. 4: Minerali critici e terre rare: l’Ue vuole liberarsi dalla dipendenza dalla Cina, -------
+2026-12-21 16:44:22,044 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihgJBVV95cUxQZms4SmJ4N0llOTd3QXpXNXREVXNaNTJ6d1BkM1BVQTdlM0czWElxUDhaV3dyczdVbGdhdnVaSVFzaGVUanY0YUJMS0laeXVqeTBUQmVRSUV1WDhrdkpwQi1nNUV5SVk0Y2NPNHlzcmhSeTRlYWJmTHZra1E0cmVYUkd4THRPNXlNZ2FMNjFrSUNBenFVSV9LeWRfZzR0WC15TWVTSE9RT2Fzbi1vRWxLcWdGT0lNUnFkQWx6UnZNQXgxeXpKY2hHcEtpcEFKZ3BYZm5vUFJONFh4N3NTVVRTcTJ4cFJWSk1aYWN2eERfSU85VXdITjYyT1ZnV2tBcG44SUFwQ2dR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:44:23,131 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:44:23,132 [INFO] Resolved Google News URL: https://www.greenreport.it/news/green-economy/65569-minerali-critici-e-terre-rare-lue-vuole-liberars
+2026-12-21 16:44:23,132 [INFO] URL: https://www.greenreport.it/news/green-economy/65569-minerali-critici-e-terre-rare-lue-vuole-liberarsi-dalla-dipendenza-dalla-cina-ma-rischia-di-cadere-nella-trappola-americana
+2026-12-21 16:44:25,229 [INFO] Text length: 15688 chars | source: full
+2026-12-21 16:44:25,229 [INFO] Text preview: Minerali critici e terre rare: l’Ue vuole liberarsi dalla dipendenza dalla Cina, ma rischia di cadere nella trappola americana
+Il 4 febbraio 2026 hanno organizzato il summit “2026 Critical Minerals Mi...
+2026-12-21 16:44:25,229 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:44:36,784 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Minerali critici e terre rare: l’Ue vuole liberarsi dalla di
+2026-12-21 16:44:36,785 [INFO] LLM extracted 1 deals | Minerali critici e terre rare: l’Ue vuole liberars
+2026-12-21 16:44:36,789 [INFO] Not a signed deal — skipping: Minerali critici e terre rare: l’Ue vuole liberarsi dalla di
+2026-12-21 16:44:36,789 [INFO] ------- Processing article n. 4: ROX Group amplia la cooperazione internazionale basandosi su progetti concreti.  -------
+2026-12-21 16:44:36,852 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijgFBVV95cUxOWlE0eEVvbDJKc2V2UkxROWNoM0pzek9CeDlEcTBDNWdRV1VMREl3SFFyYVduWnJpblF5bkVFWmRvSnRaQzktdGZLQzNWNVpWVE03dWdiNWJLamdpMENaTEY2enk4djB2VXBPSEdtNGdYdEtybmM2bWxhbUxJMk9LSzVNMnlBOWFsLW43ZjR3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:44:37,962 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:44:37,963 [INFO] Resolved Google News URL: https://www.vietnam.vn/it/rox-group-mo-rong-hop-tac-quoc-te-tu-nen-tang-du-an-thuc-te
+2026-12-21 16:44:37,963 [INFO] URL: https://www.vietnam.vn/it/rox-group-mo-rong-hop-tac-quoc-te-tu-nen-tang-du-an-thuc-te
+2026-12-21 16:44:38,108 [INFO] Text length: 5943 chars | source: full
+2026-12-21 16:44:38,108 [INFO] Text preview: ROX Group amplia la cooperazione internazionale basandosi su progetti concreti.
+Dai progetti di sviluppo energetico e urbano in Kirghizistan ai nuovi accordi di cooperazione in Tagikistan e Azerbaigia...
+2026-12-21 16:44:38,108 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:44:51,975 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ROX Group amplia la cooperazione internazionale basandosi su
+2026-12-21 16:44:51,975 [INFO] LLM extracted 1 deals | ROX Group amplia la cooperazione internazionale ba
+2026-12-21 16:44:51,977 [INFO] Not a signed deal — skipping: ROX Group amplia la cooperazione internazionale basandosi su
+2026-12-21 16:44:51,977 [INFO] ------- Processing article n. 4: TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Bankiem Polska Kasa Opiek -------
+2026-12-21 16:44:52,048 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWGZmVnNWTHpPSzd3MkhVWGo3ZzVYdDhHampyRVJUMHBBQ2V3UV90VWdFajdkb0JSSndkdWljd0xLRUtQMURkSHB5RmlIRUh2Q0hsX3V4cVBvUFl4dTZKVnJ2a2RtS093RDFIQjZ0a0hMYWxLMi10Tlg3ak5nbzBuWlRsZnV6bkw1VVduYWZSWVVlTkpYQWh0VVJHMlNIdVhPWmdxWjFPbTltU19KVHFpQW4wSXJabkQzUERheVhETDN6WVZuM1hxQg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:44:53,148 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:44:53,148 [INFO] Resolved Google News URL: https://www.bankier.pl/wiadomosc/TAURON-POLSKA-ENERGIA-S-A-Podpisanie-umowy-kredytu-z-Bankiem-Polska
+2026-12-21 16:44:53,148 [INFO] URL: https://www.bankier.pl/wiadomosc/TAURON-POLSKA-ENERGIA-S-A-Podpisanie-umowy-kredytu-z-Bankiem-Polska-Kasa-Opieki-S-A-9243054.html
+2026-12-21 16:44:53,306 [WARNING] discarding data: https://www.bankier.pl/wiadomosc/TAURON-POLSKA-ENERGIA-S-A-Podpisanie-umowy-kredytu-z-Bankiem-Polska-Kasa-Opieki-S-A-9243054.html
+2026-12-21 16:44:53,308 [INFO] Full text extraction empty: https://www.bankier.pl/wiadomosc/TAURON-POLSKA-ENERGIA-S-A-Podpisanie-umowy-kred
+2026-12-21 16:44:53,308 [INFO] Text length: 211 chars | source: fallback
+2026-12-21 16:44:53,308 [INFO] Text preview: TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Bankiem Polska Kasa Opieki S.A. - Bankier.pl
+
+TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Bankiem Polska Kasa Opieki S.A. &nbsp;&nbsp;...
+2026-12-21 16:44:53,308 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:45:06,826 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Banki
+2026-12-21 16:45:06,826 [INFO] LLM extracted 1 deals | TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredy
+2026-12-21 16:45:06,828 [INFO] Not a signed deal — skipping: TAURON POLSKA ENERGIA S.A.: Podpisanie umowy kredytu z Banki
+2026-12-21 16:45:06,828 [INFO] ------- Processing article n. 4: Sonnedix acorda fornecer energia renovável à Bondalti por 10 anos - ECO -------
+2026-12-21 16:45:06,892 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxPcUdHUmd2bkZHaWphZGhFNlFjUXgzc04xRVlXdGUzeTB6aUdpZVlfbjEyU3d5VEp2elczNF91SjRzNGM5YjdBbGRmbFdVMW51ek5kOVFQMklaZUVqcjBXRkxVaVpybWJMVERPQU5aUkltbmtCUEVVbzlaRmdfS3gwT2dZZjlnMjQ4WXdiWl9jdW5SdXlVaXBKa2lET0d1UQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:45:07,984 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:45:07,985 [INFO] Resolved Google News URL: https://eco.sapo.pt/2026/12/21/sonnedix-acorda-fornecer-energia-renovavel-a-bondalti-por-10-anos/
+2026-12-21 16:45:07,985 [INFO] URL: https://eco.sapo.pt/2026/12/21/sonnedix-acorda-fornecer-energia-renovavel-a-bondalti-por-10-anos/
+2026-12-21 16:45:08,293 [INFO] Text length: 2276 chars | source: full
+2026-12-21 16:45:08,293 [INFO] Text preview: A empresa de energias renováveis Sonnedix assinou um contrato a dez anos para fornecer eletricidade renovável às instalações da Bondalti localizadas na cidade portuguesa de Estarreja e na Cantábria, e...
+2026-12-21 16:45:08,293 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:45:22,178 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Sonnedix acorda fornecer energia renovável à Bondalti por 10
+2026-12-21 16:45:22,178 [INFO] LLM extracted 1 deals | Sonnedix acorda fornecer energia renovável à Bonda
+2026-12-21 16:45:22,194 [INFO] DUPLICATE skipped: Bondalti / Sonnedix (Portugal, Spain) — same as ID: 2264
+2026-12-21 16:45:22,194 [INFO] ------- Processing article n. 4: Bondalti fecha contrato de dez anos para até 25% da eletricidade das fábricas de -------
+2026-12-21 16:45:22,258 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMkw1bkt6N1l5OUJQWUY1dnN6U1BIT1ZFQUZrbVNhZ2RRYjdKOHRUbjJiaW03VGxaNEFIUHEzN2lVMHN4NEd5c19XNU1aWjh3Q2JtZXllaWZfSF9XU1hVTFBabE0yQWJoeDE1UEY3R243aXJqcjltSU1jdnV3dm43WG5CVS1BME5xVUtEeF91OHhqZ1R3aXBpWHZJT1NZeERHYmFVcm90NXhfdDZleFpTOTJhdHJsUkd0cF9BX1VyUHBVdDJvcjFBTmpfamJTT3BKRlJv?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:45:23,387 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:45:23,388 [INFO] Resolved Google News URL: https://executivedigest.sapo.pt/bondalti-fecha-contrato-de-dez-anos-para-ate-25-da-eletricidade-das-
+2026-12-21 16:45:23,388 [INFO] URL: https://executivedigest.sapo.pt/bondalti-fecha-contrato-de-dez-anos-para-ate-25-da-eletricidade-das-fabricas-de-estarreja-e-da-cantabria/
+2026-12-21 16:45:24,085 [INFO] Text length: 4794 chars | source: full
+2026-12-21 16:45:24,086 [INFO] Text preview: A Bondalti assinou com a Sonnedix um contrato a dez anos para o fornecimento de eletricidade renovável às suas instalações em Estarreja, em Portugal, e na Cantábria, em Espanha. O acordo prevê um volu...
+2026-12-21 16:45:24,086 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:45:36,993 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Bondalti fecha contrato de dez anos para até 25% da eletrici
+2026-12-21 16:45:36,994 [INFO] LLM extracted 1 deals | Bondalti fecha contrato de dez anos para até 25% d
+2026-12-21 16:45:37,009 [INFO] DUPLICATE skipped: Bondalti / Sonnedix (Portugal, Spain) — same as ID: 2264
+2026-12-21 16:45:37,009 [INFO] ------- Processing article n. 4: A Tuy Phuoc Power Company, em coordenação com as autoridades locais, está implem -------
+2026-12-21 16:45:37,073 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2trcUF1ekM1RnU4YVNkNjN2djNNdnFMVUc4Ukp6cFM2dlF5ckxXWkZIakZDSUI0WW9kVWpqMmwyREFNcm13ZW1BTWhWVE9EbEptaUdyNy1pYUl6SG5rT091N2VqY2YtU05CTTBlSGlTS2c1aTBTdVVtOWVxS21aS0dwLWhyMWhSaFp4RnNLT3hwYmljV1NmOHBKZWlQNTdOTFY1bV9yY2VQTjVrLU9UX3d3bw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-21 16:45:38,195 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-21 16:45:38,195 [INFO] Resolved Google News URL: https://www.vietnam.vn/pt/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien
+2026-12-21 16:45:38,195 [INFO] URL: https://www.vietnam.vn/pt/dien-luc-tuy-phuoc-phoi-hop-dia-phuong-trien-khai-ky-hop-dong-mua-ban-dien-theo-mau-moi
+2026-12-21 16:45:39,194 [INFO] Text length: 2678 chars | source: full
+2026-12-21 16:45:39,194 [INFO] Text preview: A implementação é realizada em conformidade com a Lei de Eletricidade nº 61/2024/QH15 e o Decreto nº 18/2025/ND-CP, visando à transparência da informação e à definição clara dos direitos e responsabil...
+2026-12-21 16:45:39,194 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-21 16:45:52,044 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: A Tuy Phuoc Power Company, em coordenação com as autoridades
+2026-12-21 16:45:52,044 [INFO] LLM extracted 1 deals | A Tuy Phuoc Power Company, em coordenação com as a
+2026-12-21 16:45:52,047 [INFO] Not a signed deal — skipping: A Tuy Phuoc Power Company, em coordenação com as autoridades
+2026-12-21 16:45:52,047 [INFO] Run complete. New deals: 4, Updates: 0
+2026-12-21 16:45:52,064 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1617 deals)
+2026-12-21 16:46:06,827 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-21 16:46:06,827 [INFO] Email log summary generated by groq-120b
+2026-12-21 16:46:07,688 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
