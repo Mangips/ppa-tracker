@@ -1,0 +1,402 @@
+2026-12-29 15:33:55,527 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-29 15:33:55,537 [INFO] Loaded 1837 existing deals for dedup matching
+2026-12-29 15:33:55,537 [INFO] Searching from 2026-12-29 to present with 3 loockback days
+2026-12-29 15:33:55,625 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-29 15:33:56,780 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-29 15:33:57,868 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-29 15:33:59,250 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-29&hl=en&gl=US&ceid=US:en: 17 results
+2026-12-29 15:34:01,553 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-29&hl=en&gl=US&ceid=US:en: 0 results
+2026-12-29 15:34:03,834 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-29&hl=de&gl=DE&ceid=DE:de: 1 results
+2026-12-29 15:34:06,107 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-29&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-29 15:34:08,362 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-29&hl=fr&gl=FR&ceid=FR:fr: 2 results
+2026-12-29 15:34:10,623 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-29&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-29 15:34:12,861 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-29&hl=es&gl=ES&ceid=ES:es: 1 results
+2026-12-29 15:34:15,157 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-29&hl=es&gl=ES&ceid=ES:es: 3 results
+2026-12-29 15:34:17,392 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-29&hl=it&gl=IT&ceid=IT:it: 5 results
+2026-12-29 15:34:19,633 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-29&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-29 15:34:21,858 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-29&hl=pl&gl=PL&ceid=PL:pl: 1 results
+2026-12-29 15:34:24,064 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-29&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-29 15:34:26,307 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-29&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-29 15:34:28,662 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-29&hl=pt&gl=PT&ceid=PT:pt: 2 results
+2026-12-29 15:34:30,982 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-29&hl=pt&gl=PT&ceid=PT:pt: 0 results
+2026-12-29 15:34:32,983 [INFO] Total raw articles collected: 32
+2026-12-29 15:34:34,015 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-29 15:34:35,623 [INFO] Extra RSS [elperiodicodelaenergia.com]: 2 results
+2026-12-29 15:34:36,633 [INFO] Unique unseen articles: 30
+2026-12-29 15:34:36,633 [INFO] ------- Processing article n. 0: Zelestra and BKW sign financial tolling agreement for Thunder battery storage pr -------
+2026-12-29 15:34:36,731 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVjhYbTN5SkE1WFBYclhuLVZueTlkZVFKYkJnZUd4TE1ING5SOHBVSmFtN2NGdlpvM01kMTNuU1RwV1JWQm04Rl9VSHNTVHd2OHFQVHdXZmI0T2F1dEJsXzN5ZGlBTEtGSVB5b1czVmo3NnliU3JrSDRIUmp2ejNsS29FaHNFV2YxaXRJT0RFY1dtZ1lxTExLb3M2aDN5b0RsZU1NODBPVlRhcWs1SkU4SDRQU2hwakdUU0w1XzR6RlNYWkhuU3Z3cEZOdlY5Ykh5TW80dXpQNEFmR1hFQm9TRnBJTFI?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:34:37,837 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:34:37,838 [INFO] Resolved Google News URL: https://www.energyglobal.com/energy-storage/29122026/zelestra-and-bkw-sign-financial-tolling-agreeme
+2026-12-29 15:34:37,838 [INFO] URL: https://www.energyglobal.com/energy-storage/29122026/zelestra-and-bkw-sign-financial-tolling-agreement-for-thunder-battery-storage-project-in-germany/
+2026-12-29 15:34:38,566 [INFO] Text length: 2286 chars | source: full
+2026-12-29 15:34:38,566 [INFO] Text preview: BKW and Zelestra have signed a long-term financial tolling agreement for Thunder, a standalone battery energy storage system (BESS) in Mecklenburg-Vorpommern, Germany. The seven-year agreement is stru...
+2026-12-29 15:34:38,566 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:34:39,283 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra and BKW sign financial tolling agreement for Thunde
+2026-12-29 15:34:39,284 [INFO] LLM extracted 1 deals | Zelestra and BKW sign financial tolling agreement 
+2026-12-29 15:34:39,287 [INFO] Not a signed deal — skipping: Zelestra and BKW sign financial tolling agreement for Thunde
+2026-12-29 15:34:39,287 [INFO] ------- Processing article n. 0: Egypt Accelerates Renewable Energy Projects - Egypt Oil & Gas -------
+2026-12-29 15:34:39,358 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMif0FVX3lxTE41SHZVTzZvOFhyQzI3UDhqY3JkUjVWRm5Yczk2ODdMX2VXMC0zLTA5TVRualJYN3hOUTFZOEVWYTdWMGY0TXdYeHM0NUJObXpYLUgyaDN1Qm5JQk9LSU9uQmtKdTl3YkhYbUROSWYtTC1Cc2tDUS01S1JkRko4QUE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:34:40,473 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:34:40,474 [INFO] Resolved Google News URL: https://egyptoil-gas.com/news/egypt-accelerates-renewable-energy-projects/
+2026-12-29 15:34:40,474 [INFO] URL: https://egyptoil-gas.com/news/egypt-accelerates-renewable-energy-projects/
+2026-12-29 15:34:41,592 [INFO] Text length: 1836 chars | source: full
+2026-12-29 15:34:41,592 [INFO] Text preview: Egypt is aiming to increase the share of clean energy in its national energy mix to 45% by 2028, as the government accelerates renewable energy projects and advances plans for an electricity interconn...
+2026-12-29 15:34:41,592 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:34:54,091 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Egypt Accelerates Renewable Energy Projects - Egypt Oil & Ga
+2026-12-29 15:34:54,091 [INFO] LLM extracted 1 deals | Egypt Accelerates Renewable Energy Projects - Egyp
+2026-12-29 15:34:54,093 [INFO] Not a signed deal — skipping: Egypt Accelerates Renewable Energy Projects - Egypt Oil & Ga
+2026-12-29 15:34:54,093 [INFO] ------- Processing article n. 0: European Power Prices Turn Negative Amid Strong Winds - Forbes Middle East -------
+2026-12-29 15:34:54,152 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiugFBVV95cUxPenRlTWdqR3hyR0d2aHlfaV9ldTl5LXFjM2d2R3g5NEkzTVd3aGFueHlmZG5iQkktb2ZNSkc0eTVHSmlmc3NaTEhFVVJMU0Q2TlB1QnhZbllFb0ZMM1dDTkpTVFhsd05rb3lBVUtfTm8zWDVGaG94WGtYMnh5QmNFQnR6SVFhTnl3ZG5PLUkyTXdEX3pvdHlXV0Vtdjk5QjExWHIwcENnQzNleGRBbURNcXNQQ2I4Z21LQmc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:34:55,262 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:34:55,263 [INFO] Resolved Google News URL: https://www.forbesmiddleeast.com/industry/energy/european-power-prices-turn-negative-as-wind-meets-w
+2026-12-29 15:34:55,263 [INFO] URL: https://www.forbesmiddleeast.com/industry/energy/european-power-prices-turn-negative-as-wind-meets-weak-holiday-demand
+2026-12-29 15:34:55,682 [WARNING] discarding data: https://www.forbesmiddleeast.com/industry/energy/european-power-prices-turn-negative-as-wind-meets-weak-holiday-demand
+2026-12-29 15:34:55,682 [INFO] Full text extraction empty: https://www.forbesmiddleeast.com/industry/energy/european-power-prices-turn-nega
+2026-12-29 15:34:55,683 [INFO] Text length: 161 chars | source: fallback
+2026-12-29 15:34:55,683 [INFO] Text preview: European Power Prices Turn Negative Amid Strong Winds - Forbes Middle East
+
+European Power Prices Turn Negative Amid Strong Winds &nbsp;&nbsp; Forbes Middle East...
+2026-12-29 15:34:55,683 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:35:08,881 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: European Power Prices Turn Negative Amid Strong Winds - Forb
+2026-12-29 15:35:08,881 [INFO] LLM extracted 1 deals | European Power Prices Turn Negative Amid Strong Wi
+2026-12-29 15:35:08,884 [INFO] Not a signed deal — skipping: European Power Prices Turn Negative Amid Strong Winds - Forb
+2026-12-29 15:35:08,884 [INFO] ------- Processing article n. 0: Zelestra targets northern Italy with 1 GW battery strategy - ESS News -------
+2026-12-29 15:35:08,947 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxPbVRHZ2JxWHVkWnBIWWJoLUx6R3ZyejVEbG9IRzFCbDF1c20yU3d5YnN2cVpYM19mM0IyWVlNZElpd21Ea3dTZEVvTUFuMThSdXFobm9lcUVGcVQ1YWNMMmRwS0NSejZEUGpxaERWOXdrY3VlRGtNM19MSU81QW95U2NTbnU5U0VkZzJXcEhJSFR3UnkwX01YX2lCYw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:35:10,056 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:35:10,057 [INFO] Resolved Google News URL: https://www.ess-news.com/2026/12/29/zelestra-targets-northern-italy-with-1-gw-battery-strategy/
+2026-12-29 15:35:10,057 [INFO] URL: https://www.ess-news.com/2026/12/29/zelestra-targets-northern-italy-with-1-gw-battery-strategy/
+2026-12-29 15:35:10,473 [INFO] Text length: 3818 chars | source: full
+2026-12-29 15:35:10,473 [INFO] Text preview: Zelestra has secured 15-year contracts for more than 1 GW/4 GWh of battery energy storage system (BESS) capacity across five projects, under Italy’s capacity market (CM28). pv magazine Italia recently...
+2026-12-29 15:35:10,473 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:35:24,132 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra targets northern Italy with 1 GW battery strategy -
+2026-12-29 15:35:24,132 [INFO] LLM extracted 1 deals | Zelestra targets northern Italy with 1 GW battery 
+2026-12-29 15:35:24,135 [INFO] Not a signed deal — skipping: Zelestra targets northern Italy with 1 GW battery strategy -
+2026-12-29 15:35:24,135 [INFO] ------- Processing article n. 0: Madbouly reviews renewable energy, Egypt-Greece power linkage projects - Egypt I -------
+2026-12-29 15:35:24,215 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmNiM29VLTE2R2tYWkF6WGlMSTg1Q3d6VlY3c05CXzBCamRfNlFtem1MVHRoMnU0LUJncWlnR2YxWXoxci1YeWFuS3dELWpUU3dibUNtQ1d0NjBub2lpd0dqQ0NvMEx3d0pFM01yNWMtMjlTT21jeDRhMi1sS0k5dUREb3doSFBHaXVKOWlvV2duRkc0NnlOaFNLX004ZS1JS0ZMUzZR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:35:25,323 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:35:25,324 [INFO] Resolved Google News URL: https://www.egyptindependent.com/madbouly-reviews-renewable-energy-egypt-greece-power-linkage-projec
+2026-12-29 15:35:25,324 [INFO] URL: https://www.egyptindependent.com/madbouly-reviews-renewable-energy-egypt-greece-power-linkage-projects/
+2026-12-29 15:35:25,452 [INFO] Text length: 1550 chars | source: full
+2026-12-29 15:35:25,452 [INFO] Text preview: CAIRO, Dec 29 (MENA) – Prime Minister Mostafa Madbouly on Tuesday reviewed progress on Egypt’s renewable energy projects and the planned electricity interconnection with Greece during a meeting with E...
+2026-12-29 15:35:25,452 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:35:39,027 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Madbouly reviews renewable energy, Egypt-Greece power linkag
+2026-12-29 15:35:39,028 [INFO] LLM extracted 1 deals | Madbouly reviews renewable energy, Egypt-Greece po
+2026-12-29 15:35:39,030 [INFO] Not a signed deal — skipping: Madbouly reviews renewable energy, Egypt-Greece power linkag
+2026-12-29 15:35:39,030 [INFO] ------- Processing article n. 0: NEPL-Oando JV Signs $210m Annual Power Deals For Direct Supply Of 430MW To Four  -------
+2026-12-29 15:35:39,097 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRWM4eHR6UTRnUldhSzFkQWV0TjVlemJBLXZGUmNrV09oMjRUNVM0Q1R6ejBmM0h5d09TTGRoOEhXLTNTYXVNYmVhcGFFV296c1RnUGxIMkkwbDJYdXNpYlZjaUJtX2tFUHFsV2VHNVk5U1JtT2pLb0hwYUo4WFY3T0lhanhLUFNBbU9OUlYxWlJDSU5zaEpZVThNcXdfRm0yNlVEMDRSV0dlNXM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:35:40,210 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:35:40,211 [INFO] Resolved Google News URL: https://www.arise.tv/nepl-oando-jv-signs-210m-annual-power-deals-for-direct-supply-of-430mw-to-four-
+2026-12-29 15:35:40,211 [INFO] URL: https://www.arise.tv/nepl-oando-jv-signs-210m-annual-power-deals-for-direct-supply-of-430mw-to-four-buyers/
+2026-12-29 15:35:40,298 [INFO] Text length: 5052 chars | source: full
+2026-12-29 15:35:40,298 [INFO] Text preview: Oando Energy Resources (OER), the upstream subsidiary of Oando Plc, and its Joint Venture (JV) partner, Nigerian National Petroleum Company Exploration and Production Limited (NEPL), have signed power...
+2026-12-29 15:35:40,298 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:35:54,628 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NEPL-Oando JV Signs $210m Annual Power Deals For Direct Supp
+2026-12-29 15:35:54,629 [INFO] LLM extracted 4 deals | NEPL-Oando JV Signs $210m Annual Power Deals For D
+2026-12-29 15:35:54,631 [INFO] Not a European deal — skipping: Onction Services Limited / Oando Energy Resources (OER) and Nigerian National Petroleum Company Exploration and Production Limited (NEPL) (Nigeria, 250 MW)
+2026-12-29 15:35:54,632 [INFO] Not a European deal — skipping: Electric Utilities Limited (EUL) / Oando Energy Resources (OER) and Nigerian National Petroleum Company Exploration and Production Limited (NEPL) (Nigeria, 100 MW)
+2026-12-29 15:35:54,632 [INFO] Not a European deal — skipping: Trade Watts Energy Solutions (TWES) / Oando Energy Resources (OER) and Nigerian National Petroleum Company Exploration and Production Limited (NEPL) (Nigeria, 80 MW)
+2026-12-29 15:35:54,632 [INFO] Not a European deal — skipping: Utildock Limited / Oando Energy Resources (OER) and Nigerian National Petroleum Company Exploration and Production Limited (NEPL) (Nigeria, 80 MW)
+2026-12-29 15:35:54,632 [INFO] ------- Processing article n. 0: Azerbaijan approves clean energy partnership agreement with Bulgaria, Georgia an -------
+2026-12-29 15:35:54,691 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVU4eDlZS2ZhZDJheEN0bnptLUVxSUNjMjZKQkNFeDZxS3VJclBZR0ltTWcyZGxSMzVyRkVHcldIbUxjd2JpZHE5ZEZZaVg0OWNVY2pldmhKRldQdnI0Z0w2NU9YczV0dTg0bEF6MDF4YWVhRFFTY0hvR19oS2JjRUZETXp3NGsweV9VWmRyM1k1X1pSeTVwdzFzYXEySjRTbTFweE5CR3R0ZWdrZWxqWFhuLUlWS00?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:35:55,782 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:35:55,782 [INFO] Resolved Google News URL: https://www.intellinews.com/azerbaijan-approves-clean-energy-partnership-agreement-with-bulgaria-geo
+2026-12-29 15:35:55,782 [INFO] URL: https://www.intellinews.com/azerbaijan-approves-clean-energy-partnership-agreement-with-bulgaria-georgia-and-turkey/
+2026-12-29 15:35:55,993 [INFO] Text length: 311 chars | source: full
+2026-12-29 15:35:55,993 [INFO] Text preview: Azerbaijani President Ilham Aliyev has approved a strategic partnership agreement on clean energy cooperation between Azerbaijan, Bulgaria, Georgia and Turkey, signed in Antalya on November 10.
+This i...
+2026-12-29 15:35:55,993 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:36:09,426 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Azerbaijan approves clean energy partnership agreement with 
+2026-12-29 15:36:09,427 [INFO] LLM extracted 1 deals | Azerbaijan approves clean energy partnership agree
+2026-12-29 15:36:09,429 [INFO] Not a signed deal — skipping: Azerbaijan approves clean energy partnership agreement with 
+2026-12-29 15:36:09,429 [INFO] ------- Processing article n. 0: Overview of green projects in Azerbaijan in 2026 - Trend News Agency -------
+2026-12-29 15:36:09,512 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zWkVoVnRtX0dpeWZOZVFvMzBsZEMwa0dIOWtfR0cxMVFmYW9XeG1OZG5NTktuUV95cXRpUm9YY1E4ajJUU0lPa0lCSmh0VkN4dlBwSllmRQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:36:10,637 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:36:10,638 [INFO] Resolved Google News URL: https://www.trend.az/azerbaijan/4262679.html
+2026-12-29 15:36:10,638 [INFO] URL: https://www.trend.az/azerbaijan/4262679.html
+2026-12-29 15:36:11,146 [INFO] Text length: 895 chars | source: full
+2026-12-29 15:36:11,146 [INFO] Text preview: PremiumOverview of green projects in Azerbaijan in 2026
+Trend Premium · Subscriber‑only
+Unlock this report — and 25+ daily briefings
+Exclusive interviews, market data, bank rankings, IFI projects and ...
+2026-12-29 15:36:11,146 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:36:24,037 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Overview of green projects in Azerbaijan in 2026 - Trend New
+2026-12-29 15:36:24,037 [INFO] LLM extracted 1 deals | Overview of green projects in Azerbaijan in 2026 -
+2026-12-29 15:36:24,039 [INFO] Not a signed deal — skipping: Overview of green projects in Azerbaijan in 2026 - Trend New
+2026-12-29 15:36:24,040 [INFO] ------- Processing article n. 0: China is winning over Latin America through a series of clauses and contracts -  -------
+2026-12-29 15:36:24,105 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckZkdWJfRnV3T3NFYS12a2N4azFPQ2JBNHoxcWdWaV85M2dlV2ZNQjVyeHU3Nl8yR2RQV1ktYmZYbndrT0JTWVpzNjdGbW96RG5HNFVBVVl0Z3pJM3lUU0Vad21vcWRvT3lYSnNmMW9wUVRQNldNZ05hWTJmajV6cEdqRTVFRWMxR2ZSb0pFZGxHb3R4TDVOZTVaRzNSRjRtVDl5bDhPX2I?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:36:25,199 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:36:25,199 [INFO] Resolved Google News URL: https://en.ilsole24ore.com/art/china-is-winning-over-latin-america-through-clauses-and-contracts-AJV
+2026-12-29 15:36:25,199 [INFO] URL: https://en.ilsole24ore.com/art/china-is-winning-over-latin-america-through-clauses-and-contracts-AJVxOnzC
+2026-12-29 15:36:26,373 [INFO] Text length: 2210 chars | source: full
+2026-12-29 15:36:26,373 [INFO] Text preview: China is winning over Latin America through a series of clauses and contracts
+From Peruvian ports to Argentine lithium, Beijing is consolidating its influence through contracts, purchase rights and su...
+2026-12-29 15:36:26,373 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:36:38,888 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: China is winning over Latin America through a series of clau
+2026-12-29 15:36:38,888 [INFO] LLM extracted 1 deals | China is winning over Latin America through a seri
+2026-12-29 15:36:38,891 [INFO] Not a signed deal — skipping: China is winning over Latin America through a series of clau
+2026-12-29 15:36:38,891 [INFO] ------- Processing article n. 0: Slovakia’s ZSSK plans battery trains for diesel lines - Railway Supply -------
+2026-12-29 15:36:38,957 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5emFKSlR0ZlVEUm4wRmtiVHp4VE53N1BqNXBYdDFzenZCcld6cHpXSDlYbDNWWFp0NTg4YmpzcWZZdFNxTldwaDJJdUtaUTliWU9lWW1ZOVZpQXFUMlBPZ2pJcEdlb0U?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:36:40,055 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:36:40,056 [INFO] Resolved Google News URL: https://www.railway.supply/zssk-slovakia-battery-trains/
+2026-12-29 15:36:40,056 [INFO] URL: https://www.railway.supply/zssk-slovakia-battery-trains/
+2026-12-29 15:36:40,556 [INFO] Text length: 2544 chars | source: full
+2026-12-29 15:36:40,556 [INFO] Text preview: Slovakia’s ZSSK plans battery trains for diesel lines
+SLOVAKIA: Passenger operator ZSSK expects delivery of the first of its 16 battery trains at the end of 2028. They are meant mainly for regional li...
+2026-12-29 15:36:40,556 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:36:54,119 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Slovakia’s ZSSK plans battery trains for diesel lines - Rail
+2026-12-29 15:36:54,119 [INFO] LLM extracted 1 deals | Slovakia’s ZSSK plans battery trains for diesel li
+2026-12-29 15:36:54,121 [INFO] Not a signed deal — skipping: Slovakia’s ZSSK plans battery trains for diesel lines - Rail
+2026-12-29 15:36:54,121 [INFO] ------- Processing article n. 0: Italian Firms With Just €26,000 in Combined Capital Behind Albania’s €150 Millio -------
+2026-12-29 15:36:54,181 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVZ4Qkcwb0g1RkI4WngzS3FHeDRrQzVUc0JlUzhDWkJhMjAyejZDeUNVamdjOTRSWVp5RG5IU3NuRmJpQ2FVLUxVOWExRy1DZmNPVXpidTN4NFlfOUJyR0piTUhFb0dkUk5Yd1hTOWFvSVRydHZLellGeE5QVXdhVXZtS1pGVl9YZ05vekxmejZXQXQzU2dyTEctMzJBNzhoWjZpbGlSVjg0cHd0RHFnSWhrdDEyb3ZpYjF6UzUwUk8yRmgz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:36:55,291 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:36:55,291 [INFO] Resolved Google News URL: https://www.tiranatimes.com/italian-firms-with-just-e26000-in-combined-capital-behind-albanias-e150-
+2026-12-29 15:36:55,292 [INFO] URL: https://www.tiranatimes.com/italian-firms-with-just-e26000-in-combined-capital-behind-albanias-e150-million-wind-farm-project/
+2026-12-29 15:36:56,844 [INFO] Text length: 2744 chars | source: full
+2026-12-29 15:36:56,844 [INFO] Text preview: TIRANA, Albania – The Albanian government has approved a major wind energy project worth an estimated €150 million in southeastern Albania, raising questions about the financial capacity of the Italia...
+2026-12-29 15:36:56,844 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:37:09,115 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Italian Firms With Just €26,000 in Combined Capital Behind A
+2026-12-29 15:37:09,115 [INFO] LLM extracted 1 deals | Italian Firms With Just €26,000 in Combined Capita
+2026-12-29 15:37:09,117 [INFO] Not a signed deal — skipping: Italian Firms With Just €26,000 in Combined Capital Behind A
+2026-12-29 15:37:09,118 [INFO] ------- Processing article n. 0: Energy move in the Eastern Mediterranean: ExxonMobil transfers its stake in Cret -------
+2026-12-29 15:37:09,180 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUg4UW5EM2xHdEk4Ym52VDh2azk1WWJHUVBIbzc1R1d3MEFtb052ZnlIV09OampIQlJqam04OHptS0NXMjJsaU5JV1VPLVcxdmtMWGhZV3Jwb0VESHZFQ3FybV9JOWY5bk16MzJfUVdpR2FSNTJmV25ZS3paenU1aW9oN0JiQmJjWHlLbjFpbXZuTmlUNkN2QVNuRF96LVpzaGpsd3FYUjRBRHVQTnFLR0o2aw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:37:10,263 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:37:10,264 [INFO] Resolved Google News URL: https://bugunkibris.com/en/dogu-akdenizde-enerji-hamlesi-exxonmobil-giritteki-hissesini-yunan-sirket
+2026-12-29 15:37:10,264 [INFO] URL: https://bugunkibris.com/en/dogu-akdenizde-enerji-hamlesi-exxonmobil-giritteki-hissesini-yunan-sirkete-devrediyor/
+2026-12-29 15:37:10,873 [INFO] Text length: 1080 chars | source: full
+2026-12-29 15:37:10,873 [INFO] Text preview: A new shift in partnerships is taking place in energy investments in the Eastern Mediterranean.
+HELLENiQ Energy announced in an official statement on December 24 that it had reached an agreement with ...
+2026-12-29 15:37:10,873 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:37:24,003 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energy move in the Eastern Mediterranean: ExxonMobil transfe
+2026-12-29 15:37:24,003 [INFO] LLM extracted 1 deals | Energy move in the Eastern Mediterranean: ExxonMob
+2026-12-29 15:37:24,006 [INFO] Not a signed deal — skipping: Energy move in the Eastern Mediterranean: ExxonMobil transfe
+2026-12-29 15:37:24,006 [INFO] ------- Processing article n. 0: Cosmax ranks in the 'top 1%' in global ESG evaluation for the second consecutive -------
+2026-12-29 15:37:24,067 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQkhtcXdRNXZ1TzV2RFh0bmVSd2hPVEFDVXdoeERLeHNmOHpxMkNHejZ3cHMxQlNlcEk1SkJCMGQ3Z2dTTEwxMkduTTZiU2ZEc1BUWHNoMVZjVHp2akxva2x3TnRkRS1sNnFFTQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:37:25,185 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:37:25,186 [INFO] Resolved Google News URL: https://www.newsworks.co.kr/en/articleView.html?idxno=908520
+2026-12-29 15:37:25,186 [INFO] URL: https://www.newsworks.co.kr/en/articleView.html?idxno=908520
+2026-12-29 15:37:26,899 [INFO] Text length: 3430 chars | source: full
+2026-12-29 15:37:26,899 [INFO] Text preview: [Newsworks = Reporter Kim Sang-woo] Cosmax, a cosmetics ODM (Original Design Manufacturing) company, has ranked in the top 1% in global sustainability evaluations for two consecutive years. In line wi...
+2026-12-29 15:37:26,899 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:37:39,148 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Cosmax ranks in the 'top 1%' in global ESG evaluation for th
+2026-12-29 15:37:39,149 [INFO] LLM extracted 1 deals | Cosmax ranks in the 'top 1%' in global ESG evaluat
+2026-12-29 15:37:39,151 [INFO] Not a European deal — skipping: Cosmax / None (South Korea, None MW)
+2026-12-29 15:37:39,151 [INFO] ------- Processing article n. 0: Energy Fuels Eyes Double Magnet Capacity in Germany - JournalArta -------
+2026-12-29 15:37:39,218 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVEzcUdpR1lvbG5UdkY5SGNKTEFFNnZnZ2w4YWRWZjZsM01EbHk3Zm5oREF6MF9RZUduQkNiLWN0ODJXVk96NHIwNFh6QVZ5dDAzY3U3V1hfazBzTzR6M25VaHhCU2Qtb1EyRGFBcy1MYkdoMktYekJPM3ptWS12WmxXWm9iVWJmbGxJZU1VVQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:37:40,326 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:37:40,327 [INFO] Resolved Google News URL: https://journalarta.com/en/2026/12/29/energy-fuels-rare-earth-magnet-capacity-germany/
+2026-12-29 15:37:40,327 [INFO] URL: https://journalarta.com/en/2026/12/29/energy-fuels-rare-earth-magnet-capacity-germany/
+2026-12-29 15:37:40,487 [INFO] Text length: 4749 chars | source: full
+2026-12-29 15:37:40,487 [INFO] Text preview: Energy Fuels Signs Pact That Could Double Magnet Capacity in Germany
+Energy Fuels has signed a memorandum of understanding with the German and Dutch governments and European industrial partners. The n...
+2026-12-29 15:37:40,487 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:37:54,161 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energy Fuels Eyes Double Magnet Capacity in Germany - Journa
+2026-12-29 15:37:54,161 [INFO] LLM extracted 1 deals | Energy Fuels Eyes Double Magnet Capacity in German
+2026-12-29 15:37:54,163 [INFO] Not a signed deal — skipping: Energy Fuels Eyes Double Magnet Capacity in Germany - Journa
+2026-12-29 15:37:54,164 [INFO] ------- Processing article n. 0: Industrial electricity tariffs projected to fall to 6.7 cents per unit by 2039 - -------
+2026-12-29 15:37:54,241 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmVLZjVPMnpNRVkxSjFaMDdzcEZJdVpNRm54N3lZOGpTUTdXZWYtYkF3Wlp0ajZPVnpCdnhyeXJKZndsb0NDNHZsaWwzTEVteWJQTjRndHd6eW9xVlZlZWtKQXpvbzRTUmVKRWJlMHhoSE04TG05WG1xbGE3OTdVa3lPMkJpd2dqQlU3X3ROQk5EOURxX2F1ZldNVVFZM3BQUk80?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:37:55,344 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:37:55,345 [INFO] Resolved Google News URL: https://thecurrent.pk/industrial-electricity-tariffs-projected-to-fall-to-6-7-cents-per-unit-by-2039
+2026-12-29 15:37:55,345 [INFO] URL: https://thecurrent.pk/industrial-electricity-tariffs-projected-to-fall-to-6-7-cents-per-unit-by-2039/
+2026-12-29 15:37:56,280 [INFO] Text length: 2102 chars | source: full
+2026-12-29 15:37:56,280 [INFO] Text preview: Industrial electricity tariffs in Pakistan are projected to decline to 8.7 US cents (PKR 24.07) per unit by 2032 and further to 6.7 US cents (PKR 18.53) by 2039, when power purchase agreements with mo...
+2026-12-29 15:37:56,280 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:38:08,911 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Industrial electricity tariffs projected to fall to 6.7 cent
+2026-12-29 15:38:08,912 [INFO] LLM extracted 1 deals | Industrial electricity tariffs projected to fall t
+2026-12-29 15:38:08,914 [INFO] Not a signed deal — skipping: Industrial electricity tariffs projected to fall to 6.7 cent
+2026-12-29 15:38:08,914 [INFO] ------- Processing article n. 0: Twists And Turns With Focus On Trade Feature In Indian Diplomacy In 2026 - Daily -------
+2026-12-29 15:38:08,985 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi8wJBVV95cUxQeVg0anJONTBEelVBVmY4SlNFY096YnJrNVVQWGkwT3JoUjFYX09TR2JSZVdkWnI1ekNKRTU2Z2VLYzlDOWs0XzljQ0djVFk4LUttMEZKSm9KU3cyUFVNVDRlNEFlOGh6VktoTkRSYXp3Z1RJaWlFUHQ1elB1QUtHVWV5ckR0NGc3WDlURGdzdmhOS3F0Q0JGOV8ta2J6OVFHX3hWRVZnZV9xWE9pcGNJYkRjODBWdTVGMk1ud3VGZ05VcUlFYkVsX0ZkTHdmNmphU0RaT1hkTWhZZ2FZY29OWDlFN05iSVpSZzV2MUxlamwwSlM1ZTE4TkRkYWx1WmxQSjlWSGFqUVZzM2d5UnZrNEZORWVVZFhQMTlJNDFZZE5Jck5jM21KOWlrVEt4UEpBSnF1NlFXNkNkMEYtcEJhWUVmU1huVFR4Y094MFJERjJBVFJVYm9lQjhNeGZzSnFiMHNNM3piNDk2YzhkTmRrZEJuQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:38:10,081 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:38:10,082 [INFO] Resolved Google News URL: https://m.dailyhunt.in/news/india/english/india+press+agency-epaper-indpres/twists+and+turns+with+fo
+2026-12-29 15:38:10,082 [INFO] URL: https://m.dailyhunt.in/news/india/english/india+press+agency-epaper-indpres/twists+and+turns+with+focus+on+trade+feature+in+indian+diplomacy+in+2026-newsid-n738076294?listname=topicsList&topic=for%20you&index=1&topicIndex=0&mode=pwa&launch=true&action=click
+2026-12-29 15:38:11,786 [INFO] Text length: 10299 chars | source: full
+2026-12-29 15:38:11,786 [INFO] Text preview: India's 2026 foreign policy swung from defensive shock to hard-won leverage. Buffeted early on by US tariffs, strained ties with Bangladesh and West Asia's energy crisis, New Delhi closed the year wit...
+2026-12-29 15:38:11,786 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:38:24,026 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Twists And Turns With Focus On Trade Feature In Indian Diplo
+2026-12-29 15:38:24,027 [INFO] LLM extracted 1 deals | Twists And Turns With Focus On Trade Feature In In
+2026-12-29 15:38:24,029 [INFO] Not a signed deal — skipping: Twists And Turns With Focus On Trade Feature In Indian Diplo
+2026-12-29 15:38:24,029 [INFO] ------- Processing article n. 0: Marcos und Netzbetreiber beraten über Halbierung der Stromkosten bis 2036 - Klaj -------
+2026-12-29 15:38:24,089 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbkM5ZHhxaDdiWmxGUDVEWGl4NEJmb09ONWlaMDNLVjlEWG1RSEdRU2FHWkpjSFlMMTdTOGFLTFQ0VGFET2czQ2RkZjJ5VkJodzk4RDI0aldjMTR1aGtWU252Qzl3V2VvejUzWFBZQk44WUJ1dlIxSGZieUs5RFpiYlpuM291UUtIemhyTlpmb0ppRWIxblNxQzh4aEo5cTZKY2lNTzhYRUo?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:38:25,169 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:38:25,170 [INFO] Resolved Google News URL: https://klajoo.com/2026/12/29/marcos-und-netzbetreiber-beraten-ueber-halbierung-der-stromkosten-bis-
+2026-12-29 15:38:25,170 [INFO] URL: https://klajoo.com/2026/12/29/marcos-und-netzbetreiber-beraten-ueber-halbierung-der-stromkosten-bis-2036/
+2026-12-29 15:38:27,047 [INFO] Text length: 1543 chars | source: full
+2026-12-29 15:38:27,047 [INFO] Text preview: MANILA – Präsident Ferdinand Marcos Jr. hat mit Vertretern der National Grid Corporation of the Philippines (NGCP) über die Stabilisierung der Stromversorgung und eine langfristige Senkung der Stromko...
+2026-12-29 15:38:27,047 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:38:38,980 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Marcos und Netzbetreiber beraten über Halbierung der Stromko
+2026-12-29 15:38:38,981 [INFO] LLM extracted 1 deals | Marcos und Netzbetreiber beraten über Halbierung d
+2026-12-29 15:38:38,985 [INFO] Not a signed deal — skipping: Marcos und Netzbetreiber beraten über Halbierung der Stromko
+2026-12-29 15:38:38,985 [INFO] ------- Processing article n. 0: StrongPoint signe un contrat de déploiement majeur avec Sprinter en Espagne et a -------
+2026-12-29 15:38:39,056 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitgJBVV95cUxPUmhfLWYwRm1xanZTcmdRZWdTcXk1RXRUb1AtX3M1QVdIdVRLNk5Cd0t2R0x2TGJFdmYzcDdiSXMxVm1oVFJsb2FfX3ZUNElQMFlYUlVLUEZmQmtTa3p3LVZ5TmJMdXpDcHIxMWdSSHl5aV9GRzhxVGxxS09hWUR5eE1FTGRwcjl0SHlTOXRZMHg5V2dRZG5mN0ZabldqRHd6MmVHelhRNjduM1NIeEZ5QTVWaXQybElMTWhvd21iTFE5aHp2QllGUnlHcU9BUEZQbVVkRzNXU3NYV0x5SlI1bC1HYkNGWlB2czdjc2dWX29URWNDNU1mcDZiZVhNRi1hUDI3aklFcjFXNjdXTjJEd2JpTEdwVUVnTkZfNVVDeEdYUW5TUzRhQ0tpcTVCZXhCRXF3MGx3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:38:40,165 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:38:40,165 [INFO] Resolved Google News URL: https://www.boursedirect.fr/en/news/category/actualites-financieres/strongpoint-signe-un-contrat-de-
+2026-12-29 15:38:40,165 [INFO] URL: https://www.boursedirect.fr/en/news/category/actualites-financieres/strongpoint-signe-un-contrat-de-deploiement-majeur-avec-sprinter-en-espagne-et-au-portugal-zone-bourse-0fe25dcaa2ca45c4fab7bddbfbdfaeb1ebaea93a
+2026-12-29 15:38:52,208 [INFO] Full text fetch failed (HTTPSConnectionPool(host='www.boursedirect.fr', port=443): Max retries exceeded with url: /en/news/category/actualites-financieres/strongpoint-signe-un-contrat-de-deploiement-majeur-avec-sprinter-en-espagne-et-au-portugal-zone-bourse-0fe25dcaa2ca45c4fab7bddbfbdfaeb1ebaea93a (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boursedirect.fr', port=443) at 0x7ff50edd8150>, 'Connection to www.boursedirect.fr timed out. (connect timeout=12)'))): https://www.boursedirect.fr/en/news/category/actualites-financieres/strongpoint-
+2026-12-29 15:38:52,208 [INFO] Text length: 225 chars | source: fallback
+2026-12-29 15:38:52,208 [INFO] Text preview: StrongPoint signe un contrat de déploiement majeur avec Sprinter en Espagne et au Portugal - Bourse Direct
+
+StrongPoint signe un contrat de déploiement majeur avec Sprinter en Espagne et au Portugal &...
+2026-12-29 15:38:52,209 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:38:54,094 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: StrongPoint signe un contrat de déploiement majeur avec Spri
+2026-12-29 15:38:54,095 [INFO] LLM extracted 1 deals | StrongPoint signe un contrat de déploiement majeur
+2026-12-29 15:38:54,097 [INFO] Not a signed deal — skipping: StrongPoint signe un contrat de déploiement majeur avec Spri
+2026-12-29 15:38:54,097 [INFO] ------- Processing article n. 0: National Grid veut investir plus de 2 milliards de dollars dans le gaz à New Yor -------
+2026-12-29 15:38:54,193 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWWo1R2pFZk9LZjBRUHhYMlMzc1dobGIyQVpnRXNIRHhhOE5VX09lQ1VSRy1BTER3V21DTzYzRnE1UzNkd0p4dmxiU0dZaGdNMGxGMzZDQmxFbkFtQkpYQUlhNkQ1aDVoZ1RkOTF2Vm1iZ0E3SFpkUFRJOXF5TXMxYlNjblNTX1lRS29yLWpCQURzaUZTXzF5WlZQdU02NUg5dGZFWGl4b2lSUml5WUNmVS1KUFRqb1JRcXlKMmY5Q2RQb2gzRUcxNzJTUGxkajYxYW1Id1FmaUtnT1d4YkhCN3lyc2NrSXBaUFZBUWtzd1p2SjVDcE9tVGY5QTU1bWR5TExLLWVzdzEzbkM4bjh5WFBXa2pwWmlfMEZjMFc4bHdXVjl3YVlxU0t3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:38:55,288 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:38:55,289 [INFO] Resolved Google News URL: https://www.boursedirect.fr/en/news/category/actualites-financieres/national-grid-veut-investir-plus
+2026-12-29 15:38:55,289 [INFO] URL: https://www.boursedirect.fr/en/news/category/actualites-financieres/national-grid-veut-investir-plus-de-2-milliards-de-dollars-dans-le-gaz-a-new-york-zone-bourse-16843cda7b91243e02528d56db2bafacfebd1922
+2026-12-29 15:39:07,316 [INFO] Full text fetch failed (HTTPSConnectionPool(host='www.boursedirect.fr', port=443): Max retries exceeded with url: /en/news/category/actualites-financieres/national-grid-veut-investir-plus-de-2-milliards-de-dollars-dans-le-gaz-a-new-york-zone-bourse-16843cda7b91243e02528d56db2bafacfebd1922 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.boursedirect.fr', port=443) at 0x7ff50f2d3690>, 'Connection to www.boursedirect.fr timed out. (connect timeout=12)'))): https://www.boursedirect.fr/en/news/category/actualites-financieres/national-gri
+2026-12-29 15:39:07,316 [INFO] Text length: 207 chars | source: fallback
+2026-12-29 15:39:07,316 [INFO] Text preview: National Grid veut investir plus de 2 milliards de dollars dans le gaz à New York - Bourse Direct
+
+National Grid veut investir plus de 2 milliards de dollars dans le gaz à New York &nbsp;&nbsp; Bourse...
+2026-12-29 15:39:07,316 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:39:09,023 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: National Grid veut investir plus de 2 milliards de dollars d
+2026-12-29 15:39:09,024 [INFO] LLM extracted 1 deals | National Grid veut investir plus de 2 milliards de
+2026-12-29 15:39:09,026 [INFO] Not a signed deal — skipping: National Grid veut investir plus de 2 milliards de dollars d
+2026-12-29 15:39:09,026 [INFO] ------- Processing article n. 0: Doosan Enerbility cierra a 56.000 wones... un aumento del 5,07% - 재경일보 -------
+2026-12-29 15:39:09,089 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMGo4YXJzQ1Z2bHdmZ2FzSmRQR3l2bWtlcnV2azFFcmw4Vkdvek9mVUdJQTJQT2g1U1kxNVNiWC1COURqc1NIQjI0ODZmby1XSjdxNTN4MjFvTjZOcHFoRXJR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:39:10,192 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:39:10,211 [INFO] Resolved Google News URL: https://news.jkn.co.kr/editions/spanish/post/1208673
+2026-12-29 15:39:10,212 [INFO] URL: https://news.jkn.co.kr/editions/spanish/post/1208673
+2026-12-29 15:39:10,660 [INFO] Text length: 1322 chars | source: full
+2026-12-29 15:39:10,661 [INFO] Text preview: Tras iniciar al nivel del precio de apertura, el valor subió cerca de su máximo para terminar la jornada en 56.000 wones, ligeramente por debajo del pico alcanzado. Esto representa un incremento de 2....
+2026-12-29 15:39:10,661 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:39:24,058 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Doosan Enerbility cierra a 56.000 wones... un aumento del 5,
+2026-12-29 15:39:24,058 [INFO] LLM extracted 1 deals | Doosan Enerbility cierra a 56.000 wones... un aume
+2026-12-29 15:39:24,061 [INFO] Not a signed deal — skipping: Doosan Enerbility cierra a 56.000 wones... un aumento del 5,
+2026-12-29 15:39:24,061 [INFO] ------- Processing article n. 0: Air Europa e Iberdrola permiten acumular hasta 16.000 millas al contratar un nue -------
+2026-12-29 15:39:24,147 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi9wFBVV95cUxOajh3U20zck9DeEdCNXF6My1rcC0wLWNZUFFWcTc3clVnY0hVTWdzekdabklZVmJwamdYTExkaktLVnZ1Ti1ENHVOcExjMF95ai0wd3JWbGxtMXh1ZTR3R1cwc1dEbU5ucUJ3QlRuQmljT2ROQkhrb2VtdWFIbG9qN2tOY1FmNzd6akNtbkZmRlFrc0Q5RXRsZHlrUUU1eUhBOHFuTk9PLTVPR2FlMHZsYlNwQk1uNzVDUGNES1htRHNGMUFSS2xFbDlJdVk1WnpOTi00NXR0VnlkWEJiQmxrNklTbVJvVW11bFFSTlFlZTJ5T0JIN2o00gH8AUFVX3lxTE1lMVpYRWg1dnRTV0FpMElIZklzUF94Zk10dzBjeHE1QVVwNmJzdDB1ZUp5cl9KeGozaWpxWXZOSDI1dFIzZTRDVmJYM1B0OW1wZTU2bUltYy1PREJ0dTU0bVduNWhVMmpfMUtRX21LZkFaWnVGSy1KR2VVRkV4VTFLMElLM1JhTnQ0Vnl4dUU2eUpaS0d3dmRSSmdTVVR6a1BDR05Wb3N5NHRLX3VZTHJhcWtSaEtMLUNIVFV4Q2FBOS1wbC1FcGtqcXJEemNjWEY3bmVKM3Z5VERxOUZncnZpUnhjMjhveUpwTjAtajhtRi1NUU5TRHVlWk1HYg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:39:25,265 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:39:25,266 [INFO] Resolved Google News URL: https://www.elespanol.com/invertia/empresas/energia/20261229/air-europa-iberdrola-permiten-acumular-
+2026-12-29 15:39:25,266 [INFO] URL: https://www.elespanol.com/invertia/empresas/energia/20261229/air-europa-iberdrola-permiten-acumular-millas-contratar-nuevo-suministro-electrico/1003744510132_0.html
+2026-12-29 15:39:25,719 [INFO] Text length: 2983 chars | source: full
+2026-12-29 15:39:25,719 [INFO] Text preview: Los clientes del programa Air Europa Suma pueden acumular hasta 16.000 millas al contratar un nuevo suministro eléctrico con Iberdrola. Estas millas pueden canjearse por vuelos desde España y Portugal...
+2026-12-29 15:39:25,719 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:39:38,944 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Air Europa e Iberdrola permiten acumular hasta 16.000 millas
+2026-12-29 15:39:38,945 [INFO] LLM extracted 1 deals | Air Europa e Iberdrola permiten acumular hasta 16.
+2026-12-29 15:39:38,947 [INFO] Not a signed deal — skipping: Air Europa e Iberdrola permiten acumular hasta 16.000 millas
+2026-12-29 15:39:38,947 [INFO] ------- Processing article n. 0: La menor demanda en Navidad y la caída del gas TTF bajan los precios de los merc -------
+2026-12-29 15:39:39,093 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUt6Y2twcDY3WV9ocGluM2VfWjdTSl9TcFVOSW9hY0ZHN28xZlhaVnZJUTcwLTFVVXg2NUFzdm5NeHF5LS1XUUwyMWluZHR3RXpjSkVELTJSRElFcXRtcDdwZm9RdTFHd25ESkMxUGxUaVFROEN6MS04eFd6dXY1TTVReVZhOFVYczFOOGNDNmwxak1JMjdqVC1vTmV6R3pHNVUzMWVsSVctbjFWQmZlQ2ZGZ3puTVYtSUJKV3k2YWVoUTRTSFJKSEtKU3ptUktVV3MxNFRJTQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:39:40,258 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:39:40,258 [INFO] Resolved Google News URL: https://elperiodicodelaenergia.com/la-menor-demanda-en-navidad-y-la-caida-del-gas-ttf-bajan-los-prec
+2026-12-29 15:39:40,258 [INFO] URL: https://elperiodicodelaenergia.com/la-menor-demanda-en-navidad-y-la-caida-del-gas-ttf-bajan-los-precios-de-los-mercados-electricos-europeos/
+2026-12-29 15:39:40,787 [INFO] Text length: 9828 chars | source: full
+2026-12-29 15:39:40,787 [INFO] Text preview: AleaSoft Energy Forecasting, 28 de diciembre de 2026. En la semana del 21 de diciembre, la menor demanda durante la Navidad y la caída del gas TTF redujeron los precios de los mercados eléctricos euro...
+2026-12-29 15:39:40,787 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:39:54,002 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La menor demanda en Navidad y la caída del gas TTF bajan los
+2026-12-29 15:39:54,002 [INFO] LLM extracted 1 deals | La menor demanda en Navidad y la caída del gas TTF
+2026-12-29 15:39:54,005 [INFO] Not a signed deal — skipping: La menor demanda en Navidad y la caída del gas TTF bajan los
+2026-12-29 15:39:54,005 [INFO] ------- Processing article n. 0: La rivoluzione energetica passa anche dai supermercati, Bennet punta sul fotovol -------
+2026-12-29 15:39:54,064 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZnJHY3MxcF8zbzBVbkRmT3FSclJmM2JEU1ZqLUV6blBnaG5lTzVGX1ZwMlBJYS1sZmh6bFN1RjJtbm1oNWRQemc3NjNobVAzckpGX3VOVFNDTHhoWE93SXF0OHgyN29EZzZDSmw4bEM4MG43WGFMU2R5cHQwY2hTazY5VEdNQ01sLUQ4Q3lWa2hEVDF4VUpQaDRvY2NpLUtBQm5uaEQ1NEwybW9rTldFYUNsOWlqd3JnTWllQnhoS0xIaVhLdG9IbHhiU19VTnlnY25GQmxmbHdNNlVRbnJTRnAyLVN0cDNXZXFiZjlHMnc2cWZITlFwTm10MkxWREk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:39:55,153 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:39:55,154 [INFO] Resolved Google News URL: https://www.giornalelavoce.it/news/attualita/770682/la-rivoluzione-energetica-passa-anche-dai-superm
+2026-12-29 15:39:55,154 [INFO] URL: https://www.giornalelavoce.it/news/attualita/770682/la-rivoluzione-energetica-passa-anche-dai-supermercati-bennet-punta-sul-fotovoltaico-con-un-accordo-da-dieci-anni.html
+2026-12-29 15:39:55,735 [INFO] Text length: 8088 chars | source: full
+2026-12-29 15:39:55,735 [INFO] Text preview: Cerca
+Attualità
+29 Dicembre 2026 - 11:43
+La rivoluzione energetica passa anche dai supermercati, Bennet punta sul fotovoltaico con un accordo da dieci anni
+La transizione energetica entra nei supermer...
+2026-12-29 15:39:55,735 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:40:09,684 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La rivoluzione energetica passa anche dai supermercati, Benn
+2026-12-29 15:40:09,685 [INFO] LLM extracted 2 deals | La rivoluzione energetica passa anche dai supermer
+2026-12-29 15:40:09,701 [INFO] NEW: Bennet / A2A (Italy, None MW)
+2026-12-29 15:40:14,717 [INFO] DUPLICATE skipped: Bennet / A2A (Italy) — same as ID: 2285
+2026-12-29 15:40:14,717 [INFO] ------- Processing article n. 1: Geopolitica, energia e crescita: le implicazioni per la competitività italiana e -------
+2026-12-29 15:40:14,780 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijgJBVV95cUxPT2x3aWRkbk1LMDQ2YzR0bWwzWmgyVFRsSWZuaHdIVnpJVl9qYUV4NXhwSG56azJ3cFVvbExpM3pCREtmYmJ1el9OaHA0RkdiTkFHYk9xMTdZT2lPVjR1Ny10N1lKeU4xcC1UQ1lSbFg4eDhvdmpkaE9jVFNjYjViT3FEZ3dhS2VFTDJqUFlhNXdEWnRqUUlqUE1LeXc4NUQ3cUo0aUpvczZicUgzal9NcWJWWTVIQkZxdXg5ZjNfSXEtRzkxbmxvaUVqYThBOEFqTDZ5V0p0R2xyZUF1X2JDX3I0MkoydzRacUMycnM0czhQd2dSWUppUHh0N0gtS1ZvaVdUSUluUFNiWGE5ZUE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:40:15,889 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:40:15,889 [INFO] Resolved Google News URL: https://rienergia.staffettaonline.com/articolo/36096/Geopolitica,+energia+e+crescita:+le+implicazion
+2026-12-29 15:40:15,890 [INFO] URL: https://rienergia.staffettaonline.com/articolo/36096/Geopolitica,+energia+e+crescita:+le+implicazioni+per+la+competitivit%C3%A0+italiana+ed+europea/Andrea+Dossena+e+Federico+Ferrari
+2026-12-29 15:40:17,067 [INFO] Text length: 12285 chars | source: full
+2026-12-29 15:40:17,067 [INFO] Text preview: Per la seconda volta in quattro anni l’Europa si è trovata ad affrontare uno shock energetico di portata inedita. Nel 2022 la crisi era nata dall’interruzione dei flussi di gas russo; nel 2026 il conf...
+2026-12-29 15:40:17,067 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:40:24,018 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Geopolitica, energia e crescita: le implicazioni per la comp
+2026-12-29 15:40:24,019 [INFO] LLM extracted 1 deals | Geopolitica, energia e crescita: le implicazioni p
+2026-12-29 15:40:24,021 [INFO] Not a signed deal — skipping: Geopolitica, energia e crescita: le implicazioni per la comp
+2026-12-29 15:40:24,021 [INFO] ------- Processing article n. 1: A2A, siglati due accordi decennali con Bennet per la fornitura di 34,2 GWh annui -------
+2026-12-29 15:40:24,088 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilAJBVV95cUxPd2VNbWhQSjBKc0VMME53XzZQRTd0bWdMbExYdFUzcDNWMWpQZDFhMG9tQzNISWRsZDMyQ0NHMHFERUp6WS0zeHFtd2dWdTNuLVBIZ1JFZ0lYVVZuMTYxWkhkSzYxOHVOOWNoRncxT0tfdk9za09JUmtfYXJRY2M1Z2RMRDl1dER0NG5ZYnJyX25qN1VpZGQ0X1VkV19iLW9RdEZZZnJSY3BsZklqZnFZWTNXMzZCekx3cUdzSzN0NVdxcE9vN3htbnVMSm95dGZSZjdyd3lROVlwNHJKUjhOQlcyZklJYWRES3llV3kteW5kNnEwbmZlMXQ2Y2c0SElIS2ZhMWJvNmZtMURkMFRCeEs0eEM?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:40:25,211 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:40:25,212 [INFO] Resolved Google News URL: https://www.ilgiornaleditalia.it/news/mondo-imprese/847502/a2a-siglati-due-accordi-decennali-con-ben
+2026-12-29 15:40:25,212 [INFO] URL: https://www.ilgiornaleditalia.it/news/mondo-imprese/847502/a2a-siglati-due-accordi-decennali-con-bennet-per-la-fornitura-di-34-2-gwh-annui-di-energia-elettrica-da-fonte-fotovoltaica.html
+2026-12-29 15:40:25,654 [INFO] Text length: 2861 chars | source: full
+2026-12-29 15:40:25,654 [INFO] Text preview: 29 Dicembre 2026
+Renato Mazzoncini, AD di A2A
+A2A, attraverso la controllata A2A Energia, ha sottoscritto due Power Purchase Agreement (PPA) della durata di dieci anni con Bennet e Gallerie Commercial...
+2026-12-29 15:40:25,654 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:40:39,390 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: A2A, siglati due accordi decennali con Bennet per la fornitu
+2026-12-29 15:40:39,390 [INFO] LLM extracted 2 deals | A2A, siglati due accordi decennali con Bennet per 
+2026-12-29 15:40:39,408 [INFO] DUPLICATE skipped: Bennet, Gallerie Commerciali Bennet / A2A Energia (A2A group) (Italy) — same as ID: 2285
+2026-12-29 15:40:39,421 [INFO] DUPLICATE skipped: Bennet, Gallerie Commerciali Bennet / A2A Energia (A2A group) (Italy) — same as ID: 2285
+2026-12-29 15:40:39,421 [INFO] ------- Processing article n. 1: SunStep, il fotovoltaico Plenitude arriva in abbonamento - Elettronauti -------
+2026-12-29 15:40:39,519 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikwFBVV95cUxOT3phSVotZGhSTnowbUpFN3VYNEhKMmtUaEtVZWkzSWtpR29ndGR2a3UwbFJvZTVmTnVBOXFWQUNIck1oRUZmT2lvS0pUaVVjeFRsbnI5TjhkZ184SWJ3OHR1d0s2ZWpnTEo1NjJqb0k2aHBTclJ6dml0c1lLYzg1MFZxaW9BY2FNSWZaMmFwRXMzbUU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:40:40,620 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:40:40,621 [INFO] Resolved Google News URL: https://elettronauti.it/articolo/sunstep-il-fotovoltaico-plenitude-arriva-in-abbonamento/
+2026-12-29 15:40:40,621 [INFO] URL: https://elettronauti.it/articolo/sunstep-il-fotovoltaico-plenitude-arriva-in-abbonamento/
+2026-12-29 15:40:40,794 [INFO] Full text skipped (status 429): https://elettronauti.it/articolo/sunstep-il-fotovoltaico-plenitude-arriva-in-abb
+2026-12-29 15:40:40,794 [INFO] Text length: 155 chars | source: fallback
+2026-12-29 15:40:40,794 [INFO] Text preview: SunStep, il fotovoltaico Plenitude arriva in abbonamento - Elettronauti
+
+SunStep, il fotovoltaico Plenitude arriva in abbonamento &nbsp;&nbsp; Elettronauti...
+2026-12-29 15:40:40,795 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:40:54,218 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: SunStep, il fotovoltaico Plenitude arriva in abbonamento - E
+2026-12-29 15:40:54,218 [INFO] LLM extracted 1 deals | SunStep, il fotovoltaico Plenitude arriva in abbon
+2026-12-29 15:40:54,220 [INFO] Not a signed deal — skipping: SunStep, il fotovoltaico Plenitude arriva in abbonamento - E
+2026-12-29 15:40:54,220 [INFO] ------- Processing article n. 1: Fertilizzanti low-carbon: Hy24 abbandona il progetto Villeta di ATOME in Paragua -------
+2026-12-29 15:40:54,296 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgFBVV95cUxNckhXclg5a3ZsUUVZWnU1cmR0NDBubE5DOEk0bUJEelduTTBkVkl3d21TOGVtNGE5RTUta0EwdFk4MTRFbW5tWERMR0M5OU9CZ3owMDFWTWhBWEN6WFR1M0RfY1MzSHFwRG0tWGRGYzZKYWlUMzN3UkkySThfSEM1Znc2ZEhTeWZLb2pJMGdaUlVxWkhvLUVDNGlDTTRaZGxMZWY1UldJamxCUdIBsgFBVV95cUxNOWM4RXcyOEdTOV8zVkpXekthV2poREVjTDhYNzQyaXU2OHV6dlJEZ0FHT3lkQTNaTHhsejVkS2lRTFV1RnlFRFM4NkVORGY1aGhGWVlUYXh3QWdYbWpZZUk3U0RQdDVFeW1UV2tDcmNDYVRXMmw2eVZqT3dJZGlNZjA5c0lKclVpSEd5eG8zdTBGVDFESEMxak9RbWVNMjl5a3BrUjNwcU5ySURiSWZ6OWR3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:40:55,375 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:40:55,376 [INFO] Resolved Google News URL: https://www.hydronews.it/fertilizzanti-low-carbon-hy24-abbandona-il-progetto-villeta-di-atome-in-par
+2026-12-29 15:40:55,376 [INFO] URL: https://www.hydronews.it/fertilizzanti-low-carbon-hy24-abbandona-il-progetto-villeta-di-atome-in-paraguay/
+2026-12-29 15:40:56,011 [INFO] Text length: 2137 chars | source: full
+2026-12-29 15:40:56,012 [INFO] Text preview: Fertilizzanti low-carbon: Hy24 abbandona il progetto Villeta di ATOME in Paraguay
+Dicembre 29, 2026
+Hy24 ha deciso di abbandonare il progetto Villeta, in Paraguay, a cui partecipava come investitore t...
+2026-12-29 15:40:56,012 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:41:09,085 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Fertilizzanti low-carbon: Hy24 abbandona il progetto Villeta
+2026-12-29 15:41:09,085 [INFO] LLM extracted 1 deals | Fertilizzanti low-carbon: Hy24 abbandona il proget
+2026-12-29 15:41:09,087 [INFO] Not a signed deal — skipping: Fertilizzanti low-carbon: Hy24 abbandona il progetto Villeta
+2026-12-29 15:41:09,088 [INFO] ------- Processing article n. 1: Myszków: burmistrz podpisał umowę na 1,5 mln zł na instalacje OZE w obiektach pu -------
+2026-12-29 15:41:09,417 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEY2Y3V6RzY4YWZEOHZULVl5SzR6MExzNmlZTWl5OFlhaWh5WDVLSjVWc2RuOWtfWUVLTVJpcmZ4T0g5dzRZTkdoNzN6S0U4WlZveEh5VHVHaG5TUVdSM2xiRU1ZSk1fSGMwelF6d0w2THZuNU5ZUVFCNl9uNkwtNVk0SXl0emVUOTlSSk90VFl4X1hTWEtSVkZoWWtRdHdBeXZYNmpjSVV5eUFFS0Vn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-29 15:41:09,418 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEY2Y3V6RzY4YWZEOHZULVl5SzR6MExzNmlZTWl5OFlhaWh
+2026-12-29 15:41:09,418 [INFO] URL: https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEY2Y3V6RzY4YWZEOHZULVl5SzR6MExzNmlZTWl5OFlhaWh5WDVLSjVWc2RuOWtfWUVLTVJpcmZ4T0g5dzRZTkdoNzN6S0U4WlZveEh5VHVHaG5TUVdSM2xiRU1ZSk1fSGMwelF6d0w2THZuNU5ZUVFCNl9uNkwtNVk0SXl0emVUOTlSSk90VFl4X1hTWEtSVkZoWWtRdHdBeXZYNmpjSVV5eUFFS0Vn?oc=5
+2026-12-29 15:41:09,632 [WARNING] discarding data: https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEY2Y3V6RzY4YWZEOHZULVl5SzR6MExzNmlZTWl5OFlhaWh5WDVLSjVWc2RuOWtfWUVLTVJpcmZ4T0g5dzRZTkdoNzN6S0U4WlZveEh5VHVHaG5TUVdSM2xiRU1ZSk1fSGMwelF6d0w2THZuNU5ZUVFCNl9uNkwtNVk0SXl0emVUOTlSSk90VFl4X1hTWEtSVkZoWWtRdHdBeXZYNmpjSVV5eUFFS0Vn?oc=5
+2026-12-29 15:41:09,632 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEY2Y3V6RzY4YWZEOHZULVl5SzR
+2026-12-29 15:41:09,632 [INFO] Text length: 219 chars | source: fallback
+2026-12-29 15:41:09,632 [INFO] Text preview: Myszków: burmistrz podpisał umowę na 1,5 mln zł na instalacje OZE w obiektach publicznych - Tylko Śląsk
+
+Myszków: burmistrz podpisał umowę na 1,5 mln zł na instalacje OZE w obiektach publicznych &nbsp...
+2026-12-29 15:41:09,632 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:41:24,069 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Myszków: burmistrz podpisał umowę na 1,5 mln zł na instalacj
+2026-12-29 15:41:24,070 [INFO] LLM extracted 1 deals | Myszków: burmistrz podpisał umowę na 1,5 mln zł na
+2026-12-29 15:41:24,072 [INFO] Not a signed deal — skipping: Myszków: burmistrz podpisał umowę na 1,5 mln zł na instalacj
+2026-12-29 15:41:24,072 [INFO] ------- Processing article n. 1: Gabigol fica perto de seguir no Santos com meta que obriga compra - Diário da Ma -------
+2026-12-29 15:41:24,129 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMie0FVX3lxTE1zZDRzdkFzQ19KbTBEWnpFR1haRXlicThxVkpSa243UnVwcUVhOW5rOFExT0V1cG1LMDZVOUh5OU5sNHFIaHlITjF6ZzdSbjg2SFl0ZE5FNTBxaTBpVTdqQmV2MFBNcEhJZG5ORnNwa3VyTWJPajJjUVhBVQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:41:25,207 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:41:25,208 [INFO] Resolved Google News URL: https://www.dm.com.br/esportes/gabigol-santos-cruzeiro-emprestimo-2027/
+2026-12-29 15:41:25,208 [INFO] URL: https://www.dm.com.br/esportes/gabigol-santos-cruzeiro-emprestimo-2027/
+2026-12-29 15:41:25,475 [INFO] Text length: 2258 chars | source: full
+2026-12-29 15:41:25,475 [INFO] Text preview: Gabigol fica perto de seguir no Santos com meta que obriga compra
+DM Online
+Publicado em 29 de dezembro de 2026 às 05:40 | Atualizado há 11 horasGabigol está muito perto de continuar no Santos em 2027...
+2026-12-29 15:41:25,475 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:41:39,030 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Gabigol fica perto de seguir no Santos com meta que obriga c
+2026-12-29 15:41:39,030 [INFO] LLM extracted 1 deals | Gabigol fica perto de seguir no Santos com meta qu
+2026-12-29 15:41:39,033 [INFO] Not a signed deal — skipping: Gabigol fica perto de seguir no Santos com meta que obriga c
+2026-12-29 15:41:39,033 [INFO] ------- Processing article n. 1: Últimas notícias | Empréstimo para financiar projeto de sustentabilidade é aquir -------
+2026-12-29 15:41:39,105 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkx3cUxWd0U4QTNHVkVXbEtndHdTLWdPaUZlazhpZm9ZZmZZQ1otVjFGZGI3VzRXQ2R4aE9ueHJuSVFoMzZ1MkY5dXEyYjZiVEZoRnUtalVXQkhPUWhtZ3JyQ0V2V0owS2VkMnNndkRhdzgyNmVxVkhOTUlvR3JFY2RrRDdSbGw5a0lmTDJCalR5MW1WamdKM3FRYTZIUWd0VzVKeXJoekZ6RVE1b05KZUJHLUJBcURWYzBVUmJhSTh1dw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-29 15:41:40,253 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-29 15:41:40,254 [INFO] Resolved Google News URL: https://bandnewsfmcuritiba.com/emprestimo-para-financiar-projeto-de-sustentabilidade-e-aquirido-pela
+2026-12-29 15:41:40,254 [INFO] URL: https://bandnewsfmcuritiba.com/emprestimo-para-financiar-projeto-de-sustentabilidade-e-aquirido-pela-prefeitura-de-curitiba/
+2026-12-29 15:41:40,391 [INFO] Full text skipped (status 403): https://bandnewsfmcuritiba.com/emprestimo-para-financiar-projeto-de-sustentabili
+2026-12-29 15:41:40,391 [INFO] Text length: 283 chars | source: fallback
+2026-12-29 15:41:40,391 [INFO] Text preview: Últimas notícias | Empréstimo para financiar projeto de sustentabilidade é aquirido pela Prefeitura de Curitiba - Band News FM Curitiba
+
+Últimas notícias | Empréstimo para financiar projeto de sustent...
+2026-12-29 15:41:40,391 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-29 15:41:54,016 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Últimas notícias | Empréstimo para financiar projeto de sust
+2026-12-29 15:41:54,016 [INFO] LLM extracted 1 deals | Últimas notícias | Empréstimo para financiar proje
+2026-12-29 15:41:54,019 [INFO] Not a signed deal — skipping: Últimas notícias | Empréstimo para financiar projeto de sust
+2026-12-29 15:41:54,019 [INFO] Run complete. New deals: 1, Updates: 0
+2026-12-29 15:41:54,037 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1626 deals)
+2026-12-29 15:42:09,044 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-29 15:42:09,045 [INFO] Email log summary generated by groq-120b
+2026-12-29 15:42:10,324 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
