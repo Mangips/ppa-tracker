@@ -1,0 +1,592 @@
+2026-12-30 14:50:45,255 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-30 14:50:45,265 [INFO] Loaded 1838 existing deals for dedup matching
+2026-12-30 14:50:45,265 [INFO] Searching from 2026-12-30 to present with 3 loockback days
+2026-12-30 14:50:45,427 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-30 14:50:46,571 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-30 14:50:47,765 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-30 14:50:49,105 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-30&hl=en&gl=US&ceid=US:en: 17 results
+2026-12-30 14:50:51,375 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-30&hl=en&gl=US&ceid=US:en: 1 results
+2026-12-30 14:50:53,583 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-30&hl=de&gl=DE&ceid=DE:de: 2 results
+2026-12-30 14:50:55,794 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-30&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-30 14:50:58,057 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-30&hl=fr&gl=FR&ceid=FR:fr: 7 results
+2026-12-30 14:51:00,266 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-30&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2026-12-30 14:51:02,472 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-30&hl=es&gl=ES&ceid=ES:es: 9 results
+2026-12-30 14:51:04,684 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-30&hl=es&gl=ES&ceid=ES:es: 6 results
+2026-12-30 14:51:06,884 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-30&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-30 14:51:09,092 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-30&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-30 14:51:11,302 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-30&hl=pl&gl=PL&ceid=PL:pl: 0 results
+2026-12-30 14:51:13,473 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-30&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-30 14:51:15,659 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-30&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-30 14:51:17,938 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-30&hl=pt&gl=PT&ceid=PT:pt: 3 results
+2026-12-30 14:51:20,190 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=PPA%20energia%20renov%C3%A1vel%20Portugal%20after%3A2026-12-30&hl=pt&gl=PT&ceid=PT:pt: 0 results
+2026-12-30 14:51:22,191 [INFO] Total raw articles collected: 45
+2026-12-30 14:51:22,400 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-30 14:51:24,375 [INFO] Extra RSS [elperiodicodelaenergia.com]: 5 results
+2026-12-30 14:51:25,385 [INFO] Unique unseen articles: 43
+2026-12-30 14:51:25,385 [INFO] ------- Processing article n. 0: Solar Power After Sunset: India Tenders 6,000 MW of Assured Capacity - Renewable -------
+2026-12-30 14:51:25,486 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnBWRkkwQUNaRTVVVUhqQUxscTI4R0pXTzdCa0lDRFNpWHhQeUxDU3JYZzYza1BxaGZwZlRzUzVvN3FUaWxvRWN4QncwRlZfRGtLVWlFT0lqU1p0Rnk0TzhZTi1hV3hEZXgxQU5DMER0bTFNVkk2cnJpNXpPd1dBSzY2cElndnJZN1llWFd4aWNhejZKN21LY2tPSXUyLUZYemIwazh1UjBsZGVsejhReDdMTGlkdDlFVWVZYmI4Mm1pWkFEZE5IS2xvRFY?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:51:26,574 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:51:26,575 [INFO] Resolved Google News URL: https://www.renewable-energy-industry.com/news/world/article-7842-solar-power-after-sunset-india-ten
+2026-12-30 14:51:26,575 [INFO] URL: https://www.renewable-energy-industry.com/news/world/article-7842-solar-power-after-sunset-india-tenders-6000-mw-of-assured-capacity
+2026-12-30 14:51:27,574 [INFO] Text length: 4931 chars | source: full
+2026-12-30 14:51:27,574 [INFO] Text preview: Solar Power After Sunset: India Tenders 6,000 MW of Assured Capacity
+New Delhi/Münster – The global expansion of solar and wind farms with battery storage is gathering momentum. In India, the state-ow...
+2026-12-30 14:51:27,574 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:51:28,145 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Power After Sunset: India Tenders 6,000 MW of Assured 
+2026-12-30 14:51:28,146 [INFO] LLM extracted 1 deals | Solar Power After Sunset: India Tenders 6,000 MW o
+2026-12-30 14:51:28,149 [INFO] Not a signed deal — skipping: Solar Power After Sunset: India Tenders 6,000 MW of Assured 
+2026-12-30 14:51:28,150 [INFO] ------- Processing article n. 0: NRG Plans Texas Gas Power Plant Under 15-Year Agreement With AI Firm - Nasdaq -------
+2026-12-30 14:51:28,206 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxNTE9Ba3RJbG1wREJ2NlpnMlk5NUQ5dmZPLVVKNmVIMExYS3IwekRjZ2xGb2lZRS1rM016clFrQm5icndIa3FhWVNETlY5QmRHX2pVV0lYcXVFNmM5YzNtX0ZmckY2dkFOTXlTa2VsVC1yVnVNSFdZaHk1dWU2eXpZNVpxcDQ4Q0ZIeWM2Wl9sMlhkMWo1NDFrQ2JnMA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:51:29,277 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:51:29,278 [INFO] Resolved Google News URL: https://www.nasdaq.com/articles/nrg-plans-texas-gas-power-plant-under-15-year-agreement-ai-firm
+2026-12-30 14:51:29,278 [INFO] URL: https://www.nasdaq.com/articles/nrg-plans-texas-gas-power-plant-under-15-year-agreement-ai-firm
+2026-12-30 14:51:41,341 [INFO] Full text fetch failed (HTTPSConnectionPool(host='www.nasdaq.com', port=443): Read timed out. (read timeout=12)): https://www.nasdaq.com/articles/nrg-plans-texas-gas-power-plant-under-15-year-ag
+2026-12-30 14:51:41,341 [INFO] Text length: 167 chars | source: fallback
+2026-12-30 14:51:41,341 [INFO] Text preview: NRG Plans Texas Gas Power Plant Under 15-Year Agreement With AI Firm - Nasdaq
+
+NRG Plans Texas Gas Power Plant Under 15-Year Agreement With AI Firm &nbsp;&nbsp; Nasdaq...
+2026-12-30 14:51:41,341 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:51:43,131 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Plans Texas Gas Power Plant Under 15-Year Agreement With
+2026-12-30 14:51:43,131 [INFO] LLM extracted 1 deals | NRG Plans Texas Gas Power Plant Under 15-Year Agre
+2026-12-30 14:51:43,132 [INFO] Not a signed deal — skipping: NRG Plans Texas Gas Power Plant Under 15-Year Agreement With
+2026-12-30 14:51:43,132 [INFO] ------- Processing article n. 0: ReNew Completes $560 Million Solar Sale in India - ESG News -------
+2026-12-30 14:51:43,186 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMidEFVX3lxTE1mYU03S2JFS1MzNkxaM0R6ZHNtLUF0T0FrVkNoQjFGMzFGMzBRY0F6M1ZVYW5DNzhwcENpd1FLLVJPa2lCX283cHN3UWhtSU85Y3Fjd2wxYVVWZ00tam1xSGc2RkVFUndtc0NwNWpMcG1TT0Zn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:51:44,263 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:51:44,263 [INFO] Resolved Google News URL: https://esgnews.com/renew-completes-560-million-solar-sale-purvah/
+2026-12-30 14:51:44,263 [INFO] URL: https://esgnews.com/renew-completes-560-million-solar-sale-purvah/
+2026-12-30 14:51:44,486 [INFO] Text length: 3773 chars | source: full
+2026-12-30 14:51:44,486 [INFO] Text preview: ReNew Completes $560 Million Solar Sale in India
+Highlights
+- Deal value: ReNew’s sale of 1,055 MW of solar projects is valued at $560 million (₹52.4 billion).
+- Cash so far: ReNew has received $182 m...
+2026-12-30 14:51:44,486 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:51:58,402 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ReNew Completes $560 Million Solar Sale in India - ESG News
+2026-12-30 14:51:58,402 [INFO] LLM extracted 1 deals | ReNew Completes $560 Million Solar Sale in India -
+2026-12-30 14:51:58,404 [INFO] Not a signed deal — skipping: ReNew Completes $560 Million Solar Sale in India - ESG News
+2026-12-30 14:51:58,404 [INFO] ------- Processing article n. 0: Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV ma -------
+2026-12-30 14:51:58,465 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHZRN084Yi1HQ3FZaFhSdW13aHBlY24ydGRUU2dBZ2RZaHR2eUdqTnoxdWFFaU0yRXU3RGlTM3RoWWVMYWp6endwcW9ZZ0p4NHl3Wm1HUlVQOFI3cXhTTWxDLThIXzNLUDlzWUtrRmRXUjM1OXNJQU5lRERnWEt2QmVmQ3ZEVXZadWwwVXhVblhEaUlaNmJLRGdkY2ZlWXFPV0tGZE5YYktWQmVhQ0l6a3pCRy1fcVh4NUY5a3g2SVNMSG1sRzlsRTR5NWdDbUlqM0tV?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:51:59,538 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:51:59,539 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with
+2026-12-30 14:51:59,539 [INFO] URL: https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/
+2026-12-30 14:51:59,880 [INFO] Text length: 17599 chars | source: full
+2026-12-30 14:51:59,880 [INFO] Text preview: Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets
+Africa’s solar market entered a new phase of expansion in 2026, with rapid growth in distributed photovoltaic syst...
+2026-12-30 14:51:59,880 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:52:13,412 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Yearbook 2026: Off-grid demand drives growth in Sub-Sa
+2026-12-30 14:52:13,412 [INFO] LLM extracted 1 deals | Solar Yearbook 2026: Off-grid demand drives growth
+2026-12-30 14:52:13,414 [INFO] Not a European deal — skipping: None / Masdar (Angola, 150 MW)
+2026-12-30 14:52:13,414 [INFO] ------- Processing article n. 0: Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com -------
+2026-12-30 14:52:13,472 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:52:14,538 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:52:14,538 [INFO] Resolved Google News URL: https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates
+2026-12-30 14:52:14,539 [INFO] URL: https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates
+2026-12-30 14:52:14,661 [INFO] Full text skipped (status 403): https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-li
+2026-12-30 14:52:14,661 [INFO] Text length: 169 chars | source: fallback
+2026-12-30 14:52:14,661 [INFO] Text preview: Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap - Bloomberg.com
+
+Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap &nbsp;&nbsp; Bloomberg.com...
+2026-12-30 14:52:14,661 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:52:27,977 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wr
+2026-12-30 14:52:27,978 [INFO] LLM extracted 1 deals | Stocks Drift Toward Year-End as Fed Minutes Loom: 
+2026-12-30 14:52:27,979 [INFO] Not a signed deal — skipping: Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wr
+2026-12-30 14:52:27,980 [INFO] ------- Processing article n. 0: Zelestra, Axpo ink hybrid deals for 291 MW of solar, BESS in Spain - Renewables  -------
+2026-12-30 14:52:28,032 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkhuTkVnT0ZuSmJJNUFKazk2MUgtWktIeXgteXZEb3ptaFpTbGJZQlFwT1gzTVNYWHhJTi12eHE4YkNtLXRjbXBXbHZuTlhJUk9QdldMaUk0d0w1Y3pFQTNNN2E4RjJHNmh2T3lNM3BMQnZ1akdfTnFKdVNLZjNzdkVoT2hMaW1ZT05hcnZob281ZC16dGNOdldFQ3BpbnBxTUlBcnJXZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:52:29,113 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:52:29,114 [INFO] Resolved Google News URL: https://renewablesnow.com/news/zelestra-axpo-ink-hybrid-deals-for-291-mw-of-solar-bess-in-spain-1307
+2026-12-30 14:52:29,114 [INFO] URL: https://renewablesnow.com/news/zelestra-axpo-ink-hybrid-deals-for-291-mw-of-solar-bess-in-spain-1307595/
+2026-12-30 14:52:29,208 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/zelestra-axpo-ink-hybrid-deals-for-291-mw-of-sola
+2026-12-30 14:52:29,208 [INFO] Text length: 179 chars | source: fallback
+2026-12-30 14:52:29,208 [INFO] Text preview: Zelestra, Axpo ink hybrid deals for 291 MW of solar, BESS in Spain - Renewables Now
+
+Zelestra, Axpo ink hybrid deals for 291 MW of solar, BESS in Spain &nbsp;&nbsp; Renewables Now...
+2026-12-30 14:52:29,208 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:52:43,132 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra, Axpo ink hybrid deals for 291 MW of solar, BESS in
+2026-12-30 14:52:43,133 [INFO] LLM extracted 1 deals | Zelestra, Axpo ink hybrid deals for 291 MW of sola
+2026-12-30 14:52:43,150 [INFO] NEW: Axpo / Zelestra (Spain, 291 MW)
+2026-12-30 14:52:48,151 [INFO] ------- Processing article n. 1: Zelestra and Axpo strike Spanish hybrid deals - reNEWS -------
+2026-12-30 14:52:48,205 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjJNODNfNEs0MEo1bGxzcTV1X2Ffa0hjN25uaXJQMUhzd3lXYzJ6U3JsWHAzYWYxRzUtLXR2NXo4ZVpPYUNFM2R0OF9lUDRlZFRLTHAwa3VMQ3lmX25IZFZrMFRHZDVsaUkxQmtBZktwVC1HYU5kZm9NTEtucWFhYWNwaDNHQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:52:49,311 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:52:49,312 [INFO] Resolved Google News URL: https://www.renews.biz/other-news/zelestra-and-axpo-strike-spanish-hybrid-deals
+2026-12-30 14:52:49,312 [INFO] URL: https://www.renews.biz/other-news/zelestra-and-axpo-strike-spanish-hybrid-deals
+2026-12-30 14:52:51,862 [INFO] Text length: 1934 chars | source: full
+2026-12-30 14:52:51,862 [INFO] Text preview: Zelestra and Axpo have signed three hybrid solar-plus-storage agreements in Spain covering 291MW of solar and approximately 1000MWh of battery storage.
+Zelestra said the agreements will combine solar ...
+2026-12-30 14:52:51,863 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:52:58,831 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra and Axpo strike Spanish hybrid deals - reNEWS
+2026-12-30 14:52:58,832 [INFO] LLM extracted 3 deals | Zelestra and Axpo strike Spanish hybrid deals - re
+2026-12-30 14:52:58,848 [INFO] NEW: Axpo / Zelestra (Spain, None MW)
+2026-12-30 14:53:03,865 [INFO] NEW: Axpo / Zelestra (Spain, 139 MW)
+2026-12-30 14:53:08,883 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-30 14:53:13,885 [INFO] ------- Processing article n. 4: Metlen Agrees to Sell 155 MW of German Battery Projects to Nofar - Energynews.pr -------
+2026-12-30 14:53:13,988 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikAFBVV95cUxPbEQ2R0NjQjJwclh5eFlzajRNN21GMU9CdnVrWVZFMzFGQVpUa0NmZnpGSTk1V0ZwaW5sdU1FekUzVHJXc2l6alRqX29hZ0VyeFhEb0JYT3NHZWx6WTdFUWg5WG50LXpxdWxTRHhtTEtGOFlXVG1qejY4NlZpaF9USUlYWGp2WlRFUldZZWQyWTY?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:53:15,083 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:53:15,084 [INFO] Resolved Google News URL: https://energynews.pro/metlen-agrees-to-sell-155-mw-of-german-battery-projects-to-nofar
+2026-12-30 14:53:15,084 [INFO] URL: https://energynews.pro/metlen-agrees-to-sell-155-mw-of-german-battery-projects-to-nofar
+2026-12-30 14:53:15,423 [WARNING] discarding data: https://energynews.pro/metlen-agrees-to-sell-155-mw-of-german-battery-projects-to-nofar
+2026-12-30 14:53:15,423 [INFO] Full text extraction empty: https://energynews.pro/metlen-agrees-to-sell-155-mw-of-german-battery-projects-t
+2026-12-30 14:53:15,423 [INFO] Text length: 175 chars | source: fallback
+2026-12-30 14:53:15,423 [INFO] Text preview: Metlen Agrees to Sell 155 MW of German Battery Projects to Nofar - Energynews.pro
+
+Metlen Agrees to Sell 155 MW of German Battery Projects to Nofar &nbsp;&nbsp; Energynews.pro...
+2026-12-30 14:53:15,423 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:53:15,844 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Metlen Agrees to Sell 155 MW of German Battery Projects to N
+2026-12-30 14:53:15,845 [INFO] LLM extracted 1 deals | Metlen Agrees to Sell 155 MW of German Battery Pro
+2026-12-30 14:53:15,846 [INFO] Not a signed deal — skipping: Metlen Agrees to Sell 155 MW of German Battery Projects to N
+2026-12-30 14:53:15,846 [INFO] ------- Processing article n. 4: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale b -------
+2026-12-30 14:53:15,909 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizAFBVV95cUxPUnhxUEZod1d4OFFKbUpyZXRoNnB3UWtWYkxUVmtjSWcxekQ5QTg3a194Zmptb0ppYmhwM015bExqX2JGMzIyLTh6N3Rfb29FVzE0RXQ5QVF1eGhJS191aHYyalFkUTRTaVlZaVB4R3NhRHdUaUs3eFpNY2xWeXZBdDdFVm9BSy0zd3BhYjd5RzA2eXczYzdGSVlDWVJGaXpEdXFzYzZRbEFGLVM0MTZ4RS15N29MbXp1RFdPMS1hWXlMZkpsUDk3NVdFcFc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:53:16,978 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:53:16,979 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era
+2026-12-30 14:53:16,979 [INFO] URL: https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/
+2026-12-30 14:53:17,260 [INFO] Text length: 14862 chars | source: full
+2026-12-30 14:53:17,260 [INFO] Text preview: Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage
+The Middle East and North Africa (MENA) continued its transformation into a major solar energy market in ...
+2026-12-30 14:53:17,260 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:53:31,503 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Yearbook 2026: MENA’s solar megaprojects usher in the 
+2026-12-30 14:53:31,504 [INFO] LLM extracted 2 deals | Solar Yearbook 2026: MENA’s solar megaprojects ush
+2026-12-30 14:53:31,505 [INFO] Not a European deal — skipping: None / Scatec (Egypt, 1100 MW)
+2026-12-30 14:53:31,505 [INFO] Not a European deal — skipping: Egypt Aluminium / Scatec (Egypt, None MW)
+2026-12-30 14:53:31,505 [INFO] ------- Processing article n. 4: Global Battery Storage News Snippets: Dominican Republic’s First Large-Scale BES -------
+2026-12-30 14:53:31,557 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMijwFBVV95cUxPUENBV01sUkJtLVFHd1RDc2dHakNwcUlNMlZib1pXVFBhSnVnUjRKX3JuVTJjWjBIMVE2czJDQ2JyLW93aElIRWlrTmRGUExEejJjWGpMMVR0aXpmVjc2cVVEc3ZIdkt1RDRtX2xTWUVEYTJ5N01kQ3h3RmMtQ2Z2eGJ5RG1ZeEhPZEVfeHE2aw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:53:32,630 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:53:32,631 [INFO] Resolved Google News URL: https://taiyangnews.info/storage/global-battery-storage-news-snippets-december-30-2026
+2026-12-30 14:53:32,631 [INFO] URL: https://taiyangnews.info/storage/global-battery-storage-news-snippets-december-30-2026
+2026-12-30 14:53:32,834 [INFO] Text length: 5127 chars | source: full
+2026-12-30 14:53:32,834 [INFO] Text preview: The Dominican Republic has integrated 138.1 MW/552.4 MWh of battery energy storage capacity into its National Interconnected Electric System (SENI). The Minister of Energy and Mines Joel Santos called...
+2026-12-30 14:53:32,834 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:53:46,045 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Global Battery Storage News Snippets: Dominican Republic’s F
+2026-12-30 14:53:46,045 [INFO] LLM extracted 1 deals | Global Battery Storage News Snippets: Dominican Re
+2026-12-30 14:53:46,047 [INFO] Not a signed deal — skipping: Global Battery Storage News Snippets: Dominican Republic’s F
+2026-12-30 14:53:46,047 [INFO] ------- Processing article n. 4: Marula Mining signs Kenyan manganese sales contract with Chinese buyer - Intelli -------
+2026-12-30 14:53:46,108 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGEzY0hMaDJVNjd3d2JsTjRVTDRaekNtXzNlTkJRVlluQjVkMUwyR1hBMV83MHZ0bUN1S3o5MWwtcHZLZGlLOFlkVy04cWRxX2hNeHVSZE9Vd09fd1F5eko5YlVRTldlVzI0Yy1rUERnVnFoRUZXLWFkclg0ZUpXSkJKYVAyOHdhZ0N2bmEtSjJQNVRmY3pkeUlFRlozNDBf?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:53:47,207 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:53:47,208 [INFO] Resolved Google News URL: https://www.intellinews.com/marula-mining-signs-kenyan-manganese-sales-contract-with-chinese-buyer/
+2026-12-30 14:53:47,208 [INFO] URL: https://www.intellinews.com/marula-mining-signs-kenyan-manganese-sales-contract-with-chinese-buyer/
+2026-12-30 14:53:48,082 [INFO] Text length: 406 chars | source: full
+2026-12-30 14:53:48,082 [INFO] Text preview: Africa-focused Marula Mining (AQSE:MARU; A2X:MAR) has signed what it described as the first sales contract for material from its Kilifi Manganese Processing Operations in Kenya, targeting an initial s...
+2026-12-30 14:53:48,082 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:54:00,937 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Marula Mining signs Kenyan manganese sales contract with Chi
+2026-12-30 14:54:00,937 [INFO] LLM extracted 1 deals | Marula Mining signs Kenyan manganese sales contrac
+2026-12-30 14:54:00,939 [INFO] Not a signed deal — skipping: Marula Mining signs Kenyan manganese sales contract with Chi
+2026-12-30 14:54:00,939 [INFO] ------- Processing article n. 4: Bargaining power will shape India’s gains from EU FTA | Hindustan Times - Hindus -------
+2026-12-30 14:54:00,997 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLWs3bFVtdmlPc2Jub2Iwbm9MTElMOW9YSUp2XzF3ekIteU1vTUlaajkzT2RNRnZndmxXNmd5Z1lsNl9BNVdtRGlLaUVzM19UaV9uWUo1bnhMS05iN0hmYjhjZGtQSWFaal92TW12VDdvY3o3VHlzbVFXY25fWmkxS0JIT01kV0QtSHFNYXJscDM2TkRUTVJaV3p1amlxVnlvYWMtN09aSmpiWjVtNmZ5RThZYkRfM1UwdzZDanA0RTdkd01xVVM3OWJKendpaVBqNzd3edIB2gFBVV95cUxOV2xXem1jSDRKQWIzZzFuQnVxUXJ6OFlDQTlBN1NWOWZFNHl1RWNDbW5IYUdaWnI3SUlMTTdUYXowTHYzQUpZaVQxZU9tZHpfMnRXTm5VVU5fUm1ocDQwZ3N3T19fVkFCYVVPOEtYVnlXVDlqSWs4S25mOVpsc3B2TVlzc0k4Q3lGd2g2TERKdTJXQ2EydVNpcVVFdXF4LXVTeUtwaHZLQm1LZUdCbUpkaEVLWTc3MFJXN3YyazBMWDdwbTA2a3d3YmRLSHRNeHd1bWwtTFdLdjRudw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:54:02,067 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:54:02,068 [INFO] Resolved Google News URL: https://www.hindustantimes.com/ht-insight/international-affairs/bargaining-power-will-shape-india-s-
+2026-12-30 14:54:02,068 [INFO] URL: https://www.hindustantimes.com/ht-insight/international-affairs/bargaining-power-will-shape-india-s-gains-from-eu-fta-101798630184338.html
+2026-12-30 14:54:02,705 [INFO] Text length: 7080 chars | source: full
+2026-12-30 14:54:02,705 [INFO] Text preview: Bargaining power will shape India’s gains from EU FTA
+The India-EU FTA opens a major opportunity for labour-intensive exporters, yet the benefits depend on how much value Indian businesses capture.
+Wh...
+2026-12-30 14:54:02,705 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:54:15,795 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Bargaining power will shape India’s gains from EU FTA | Hind
+2026-12-30 14:54:15,795 [INFO] LLM extracted 1 deals | Bargaining power will shape India’s gains from EU 
+2026-12-30 14:54:15,797 [INFO] Not a signed deal — skipping: Bargaining power will shape India’s gains from EU FTA | Hind
+2026-12-30 14:54:15,797 [INFO] ------- Processing article n. 4: Zelestra and Axpo agree on three hybrid projects in Spain with 291 MW of solar a -------
+2026-12-30 14:54:15,854 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSWNUR0tRT0U1WmU4S2Z0U3htMUx2OFozYmtNTUlUeDVoZW11a29LTXh0X2hHYXN3OGNWZzRjdTJoSThTWjU3emdDZGdXdWRPMTZfN3hxX2RkTWl2ekRKenRlVW9YM3Jkd0JKQ3VfSVhwWkVSdHI1Vy1Od0dULWhmTmFPanI1LUVzMW1pVmpkdFV6dlVvR0VGU1FSOElQUkVUaVBmcF9mRE5keG00bVEtNTJfZDJGd2hoTnM5WVliRUJ3X0xpWEpEY9IBzgFBVV95cUxQZEVRUm50QkxIT051SFk0WklweEI0M1RRUUtuVnhsaVhaNTlkaGdxYjdPelVKQ05oQjN1UU15cU02NW4xQzVwTXVSckJkSE5UVHh3WFBFdkhsWmdseWM4VkhoczNFeFB3ZVJBWU05Uy11UnJkNjNHOElwdGxqTGJlSEh1WjNOZEFfWWNrX3BkUnJTZXZQODVvQ25McWthYnVfTkhma045akh0WUVHNHg2ME83ZVU0X1NfS1p3MnQtNzVpckF4RElLdHJtQnpWdw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:54:16,951 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:54:16,952 [INFO] Resolved Google News URL: https://www.democrata.es/en/economy/zelestra-and-axpo-agree-on-three-hybrid-projects-in-spain-with-2
+2026-12-30 14:54:16,952 [INFO] URL: https://www.democrata.es/en/economy/zelestra-and-axpo-agree-on-three-hybrid-projects-in-spain-with-291-mw-of-solar-and-batteries/
+2026-12-30 14:54:17,028 [INFO] Full text skipped (status 403): https://www.democrata.es/en/economy/zelestra-and-axpo-agree-on-three-hybrid-proj
+2026-12-30 14:54:17,028 [INFO] Text length: 221 chars | source: fallback
+2026-12-30 14:54:17,028 [INFO] Text preview: Zelestra and Axpo agree on three hybrid projects in Spain with 291 MW of solar and batteries - Demócrata
+
+Zelestra and Axpo agree on three hybrid projects in Spain with 291 MW of solar and batteries &...
+2026-12-30 14:54:17,028 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:54:30,877 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra and Axpo agree on three hybrid projects in Spain wi
+2026-12-30 14:54:30,878 [INFO] LLM extracted 1 deals | Zelestra and Axpo agree on three hybrid projects i
+2026-12-30 14:54:30,895 [INFO] DUPLICATE skipped: Axpo / Zelestra (Spain) — same as ID: 2286
+2026-12-30 14:54:30,895 [INFO] ------- Processing article n. 4: Ahlsell To Acquire SLP Sweden To Expand Power Grid Switchgear And Line Materials -------
+2026-12-30 14:54:30,951 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlhqaWdfWU4tRXZzVUUzenpZdmJiOUd6QWlXSDQ5VnFmZE50S3FZSEwxTEY2aE9pYjB6TUU1QXktWTJLd0RVYmwwUGx0eGVWSzlwcmFtc09LZ2VBZ2hlWlR1RDA3QXlpR19oekZ1VkhLVVVrQ0lwU1FjdkZnOVNKYTlWVGZiVGtFQ09vREZreGdocXp6ekU1a0JJQV8tLXItWEUyOWJRZVg1Zw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:54:32,032 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:54:32,033 [INFO] Resolved Google News URL: https://pulse2.com/ahlsell-to-acquire-slp-sweden-to-expand-power-grid-switchgear-and-line-materials-
+2026-12-30 14:54:32,033 [INFO] URL: https://pulse2.com/ahlsell-to-acquire-slp-sweden-to-expand-power-grid-switchgear-and-line-materials-range/
+2026-12-30 14:54:32,369 [INFO] Text length: 3060 chars | source: full
+2026-12-30 14:54:32,369 [INFO] Text preview: Ahlsell, through Ahlsell Sverige, has signed an agreement to acquire all shares in SLP Sweden, a specialist in switchgear and line materials for the power grid. SLP Sweden has net sales of about SEK 3...
+2026-12-30 14:54:32,369 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:54:45,837 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Ahlsell To Acquire SLP Sweden To Expand Power Grid Switchgea
+2026-12-30 14:54:45,837 [INFO] LLM extracted 1 deals | Ahlsell To Acquire SLP Sweden To Expand Power Grid
+2026-12-30 14:54:45,839 [INFO] Not a signed deal — skipping: Ahlsell To Acquire SLP Sweden To Expand Power Grid Switchgea
+2026-12-30 14:54:45,839 [INFO] ------- Processing article n. 4: ENGIE says it is preferred bidder for 300 MW in India - Energynews.pro -------
+2026-12-30 14:54:45,897 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiggFBVV95cUxOZnhpUVZsTWJUR0Fhd0VGR2N0MUxVUTMydGNOM1p4MHRVMlR0Q05TVExvSERMeUk0ekpZX09fVDhIaEI1aGFnclp0MkpZcE9McmVvZlJhU0FkLVZiYkFnc1FBMTZPcndVWVFaZFVoV3E1LTRia2g2X3FEOXA3a2lzVTFn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:54:47,005 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:54:47,005 [INFO] Resolved Google News URL: https://energynews.pro/engie-says-it-is-preferred-bidder-for-300-mw-in-india
+2026-12-30 14:54:47,005 [INFO] URL: https://energynews.pro/engie-says-it-is-preferred-bidder-for-300-mw-in-india
+2026-12-30 14:54:47,195 [WARNING] discarding data: https://energynews.pro/engie-says-it-is-preferred-bidder-for-300-mw-in-india
+2026-12-30 14:54:47,195 [INFO] Full text extraction empty: https://energynews.pro/engie-says-it-is-preferred-bidder-for-300-mw-in-india
+2026-12-30 14:54:47,196 [INFO] Text length: 153 chars | source: fallback
+2026-12-30 14:54:47,196 [INFO] Text preview: ENGIE says it is preferred bidder for 300 MW in India - Energynews.pro
+
+ENGIE says it is preferred bidder for 300 MW in India &nbsp;&nbsp; Energynews.pro...
+2026-12-30 14:54:47,196 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:55:01,066 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ENGIE says it is preferred bidder for 300 MW in India - Ener
+2026-12-30 14:55:01,066 [INFO] LLM extracted 1 deals | ENGIE says it is preferred bidder for 300 MW in In
+2026-12-30 14:55:01,068 [INFO] Not a signed deal — skipping: ENGIE says it is preferred bidder for 300 MW in India - Ener
+2026-12-30 14:55:01,068 [INFO] ------- Processing article n. 4: Turkey resumes LNG re-exports to Europe - EXPRO Consulting -------
+2026-12-30 14:55:01,121 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRXdmRThFa0tTbkZrZkttWnUxUnUzV0pVdHV2Nzd5VzdGWS1EcW5MLVR4NW1acjBqY2JVZGlNcEc1M0E3ZTltMTV3YjNCWFFLak45Wk1NdzJoVV9iZ1A0Q0RiOVRoemFqMzhTN2xxa083V25XOGliaXdlWQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:55:02,225 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:55:02,226 [INFO] Resolved Google News URL: https://expro.com.ua/en/tidings/turkey-resumes-lng-re-exports-to-europe
+2026-12-30 14:55:02,226 [INFO] URL: https://expro.com.ua/en/tidings/turkey-resumes-lng-re-exports-to-europe
+2026-12-30 14:55:03,059 [INFO] Text length: 1994 chars | source: full
+2026-12-30 14:55:03,059 [INFO] Text preview: Turkey resumes LNG re-exports to Europe
+Turkey has resumed LNG re-exports to Europe for the first time since 2023, Energy Intelligence reports. Spain received about 192 mcm of natural gas as LNG from ...
+2026-12-30 14:55:03,059 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:55:15,839 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Turkey resumes LNG re-exports to Europe - EXPRO Consulting
+2026-12-30 14:55:15,839 [INFO] LLM extracted 1 deals | Turkey resumes LNG re-exports to Europe - EXPRO Co
+2026-12-30 14:55:15,841 [INFO] Not a signed deal — skipping: Turkey resumes LNG re-exports to Europe - EXPRO Consulting
+2026-12-30 14:55:15,841 [INFO] ------- Processing article n. 4: Azerbaijani natural gas supplies to Germany to reach peak volume in 2027 - Ambas -------
+2026-12-30 14:55:15,893 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxNbUV0dkdnbTZUVE9YS0xUR2NKbG55c1o1SzBCSllXb3lPamJ3LV96aDh3TGpIODZsa2ZEVTk2OUNzb3hiYk9oNkk3R2lhWWNOeV9ITzhEaUhubHl0WHVSVmZhQy1xQ1REaFJ1UlYxa0VObkZqeEhqTHk4UkIzdDFmYWtKYU03dk1iRXlEZGZTZnVFZHlVWlBjYURub2RZMGRIUVpzcjJWYzdPUTR3VjE4dA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:55:16,975 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:55:16,976 [INFO] Resolved Google News URL: https://report.az/en/energy/azerbaijani-natural-gas-supplies-to-germany-to-reach-peak-volume-in-2027
+2026-12-30 14:55:16,976 [INFO] URL: https://report.az/en/energy/azerbaijani-natural-gas-supplies-to-germany-to-reach-peak-volume-in-2027-ambassador
+2026-12-30 14:55:17,025 [INFO] Full text skipped (status 403): https://report.az/en/energy/azerbaijani-natural-gas-supplies-to-germany-to-reach
+2026-12-30 14:55:17,025 [INFO] Text length: 207 chars | source: fallback
+2026-12-30 14:55:17,026 [INFO] Text preview: Azerbaijani natural gas supplies to Germany to reach peak volume in 2027 - Ambassador - Report.az
+
+Azerbaijani natural gas supplies to Germany to reach peak volume in 2027 - Ambassador &nbsp;&nbsp; Re...
+2026-12-30 14:55:17,026 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:55:30,836 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Azerbaijani natural gas supplies to Germany to reach peak vo
+2026-12-30 14:55:30,837 [INFO] LLM extracted 1 deals | Azerbaijani natural gas supplies to Germany to rea
+2026-12-30 14:55:30,838 [INFO] Not a signed deal — skipping: Azerbaijani natural gas supplies to Germany to reach peak vo
+2026-12-30 14:55:30,838 [INFO] ------- Processing article n. 4: How India can become a global energy manufacturing hub - Manufacturing Today Ind -------
+2026-12-30 14:55:30,894 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMif0FVX3lxTFBuS3lUcm81b18wUElFVnZxajhmTG4zcjBPc2xaRG5QNXZkb1JZaTRXS2VXbkN6Z0l0NXVjakZrTWdYUGJFUTdZT2x4SUVCZmpCSGVBYk1CUUNyYmdnRmsyMExySTVXZl9hS3NkZWs4NGF4NlZqdXBQZW5ydmc0M0E?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:55:31,999 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:55:31,999 [INFO] Resolved Google News URL: https://www.manufacturingtodayindia.com/how-india-can-become-global-energy
+2026-12-30 14:55:31,999 [INFO] URL: https://www.manufacturingtodayindia.com/how-india-can-become-global-energy
+2026-12-30 14:55:32,086 [INFO] Full text skipped (status 403): https://www.manufacturingtodayindia.com/how-india-can-become-global-energy
+2026-12-30 14:55:32,087 [INFO] Text length: 177 chars | source: fallback
+2026-12-30 14:55:32,087 [INFO] Text preview: How India can become a global energy manufacturing hub - Manufacturing Today India
+
+How India can become a global energy manufacturing hub &nbsp;&nbsp; Manufacturing Today India...
+2026-12-30 14:55:32,087 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:55:45,912 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: How India can become a global energy manufacturing hub - Man
+2026-12-30 14:55:45,912 [INFO] LLM extracted 1 deals | How India can become a global energy manufacturing
+2026-12-30 14:55:45,914 [INFO] Not a signed deal — skipping: How India can become a global energy manufacturing hub - Man
+2026-12-30 14:55:45,914 [INFO] ------- Processing article n. 4: NRG Energy unterzeichnet langfristigen Stromvertrag zur Versorgung einer KI-Rech -------
+2026-12-30 14:55:45,996 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVHcyYy1aUm5pSEl4Qmd4RDNCXzd0R3ZqNUNralRSbVE3ZFhfdU5xX21FT0pXazJ0VkpjYVlxbVFyUjNjNkpnSGZqTVEyaFRZSzVpY1ZCQ2pUU1c5VmFCOGpuTWczUWFQYTNhMEl0ZjdzUGN1bjFYX2tNU18yV2JPTllYaV9KNUJYS3FISlpTZkx5emFsaUU2alhPdFh2YXphN0lCSTN5VjhneGFLSTR5X3ZMcTdEblJXX2EyY1c4eUV6ZHFydVQ1TGZBak1UYk05c1pVQUhmcmEtWG5DMGhaMFNsLWFXcXM5VGFseV9fbTVMRzZkLWpJZ2Rn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:55:47,092 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:55:47,093 [INFO] Resolved Google News URL: https://de.marketscreener.com/boerse-nachrichten/nrg-energy-unterzeichnet-langfristigen-stromvertrag
+2026-12-30 14:55:47,093 [INFO] URL: https://de.marketscreener.com/boerse-nachrichten/nrg-energy-unterzeichnet-langfristigen-stromvertrag-zur-versorgung-einer-ki-rechenzentrumslast-von-1-ce7959d8d188f224
+2026-12-30 14:55:47,211 [INFO] Full text skipped (status 403): https://de.marketscreener.com/boerse-nachrichten/nrg-energy-unterzeichnet-langfr
+2026-12-30 14:55:47,212 [INFO] Text length: 277 chars | source: fallback
+2026-12-30 14:55:47,212 [INFO] Text preview: NRG Energy unterzeichnet langfristigen Stromvertrag zur Versorgung einer KI-Rechenzentrumslast von 1 GW - MarketScreener Deutschland
+
+NRG Energy unterzeichnet langfristigen Stromvertrag zur Versorgung...
+2026-12-30 14:55:47,212 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:56:01,338 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy unterzeichnet langfristigen Stromvertrag zur Vers
+2026-12-30 14:56:01,339 [INFO] LLM extracted 1 deals | NRG Energy unterzeichnet langfristigen Stromvertra
+2026-12-30 14:56:01,340 [INFO] NEW: None / NRG Energy (Germany, 1000 MW)
+2026-12-30 14:56:06,342 [INFO] ------- Processing article n. 5: ENGIE meldet Status als bevorzugter Bieter für 300 MW in Indien - Energynews.pro -------
+2026-12-30 14:56:06,399 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjdtZWRKd2VRQmlwS3ZXbWNYQkJ2V1I5NWFjRGN0bUREX0ozREJmNXhoNUxhSjQ4N3hFTWMxMzhXVEpIQXZiMEFvb1ZJMENrTW90aXgxS2gwekhxd2JZd1hXcTNLX1FDRHBOeDJoQ29IOEVGd2FIZFVyRzE1SVF5YWgxU2dMNjlKUHY5QTdvNmo2cGg3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:56:07,467 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:56:07,468 [INFO] Resolved Google News URL: https://energynews.pro/de/engie-meldet-status-als-bevorzugter-bieter-fuer-300-mw-in-indien
+2026-12-30 14:56:07,468 [INFO] URL: https://energynews.pro/de/engie-meldet-status-als-bevorzugter-bieter-fuer-300-mw-in-indien
+2026-12-30 14:56:07,659 [WARNING] discarding data: https://energynews.pro/de/engie-meldet-status-als-bevorzugter-bieter-fuer-300-mw-in-indien
+2026-12-30 14:56:07,659 [INFO] Full text extraction empty: https://energynews.pro/de/engie-meldet-status-als-bevorzugter-bieter-fuer-300-mw
+2026-12-30 14:56:07,659 [INFO] Text length: 173 chars | source: fallback
+2026-12-30 14:56:07,659 [INFO] Text preview: ENGIE meldet Status als bevorzugter Bieter für 300 MW in Indien - Energynews.pro
+
+ENGIE meldet Status als bevorzugter Bieter für 300 MW in Indien &nbsp;&nbsp; Energynews.pro...
+2026-12-30 14:56:07,659 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:56:16,024 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ENGIE meldet Status als bevorzugter Bieter für 300 MW in Ind
+2026-12-30 14:56:16,024 [INFO] LLM extracted 1 deals | ENGIE meldet Status als bevorzugter Bieter für 300
+2026-12-30 14:56:16,026 [INFO] Not a signed deal — skipping: ENGIE meldet Status als bevorzugter Bieter für 300 MW in Ind
+2026-12-30 14:56:16,026 [INFO] ------- Processing article n. 5: NRG Energy signe un contrat d’achat d’électricité à long terme pour alimenter un -------
+2026-12-30 14:56:16,085 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTFdHQmNiR0t0QS1DeE9veFJPajVJVC1fbURIN1BHT1NvZXhVNXJQMlNzNndTal9BRktsUDk1X3dhNDVaU25yYW9QY2c4SVBPLUJRZklUYVlXOVp6dHVWaVRIbGotZDYtc3ZEUTRmYjhnN2ZTTmFXU3ZRbUNHTTlxZURXM2pMN3ZTZmJBbUZxM0J5a2IzNFhoNFN1WVJ5SDFXMzV0OE96czFpSUhtakFlQUlGUXdWUGs4dWc2b1dCWnRXZGN6WExkbVJmSmFNU3VTdkdmUkVVR2JjOE5CY2YyZEF0aVN0RWdob2E0YlBiUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:56:17,179 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:56:17,179 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/nrg-energy-signe-un-contrat-da-achat-da-electricite-a-lon
+2026-12-30 14:56:17,179 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/nrg-energy-signe-un-contrat-da-achat-da-electricite-a-long-terme-pour-alimenter-une-charge-de-cent-ce7959d8d188f224
+2026-12-30 14:56:17,314 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/nrg-energy-signe-un-contrat-da-achat-
+2026-12-30 14:56:17,314 [INFO] Text length: 353 chars | source: fallback
+2026-12-30 14:56:17,314 [INFO] Text preview: NRG Energy signe un contrat d’achat d’électricité à long terme pour alimenter une charge de centre de données d’intelligence artificielle (IA) de 1 GW - Zonebourse Suisse
+
+NRG Energy signe un contrat ...
+2026-12-30 14:56:17,314 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:56:31,026 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy signe un contrat d’achat d’électricité à long ter
+2026-12-30 14:56:31,026 [INFO] LLM extracted 1 deals | NRG Energy signe un contrat d’achat d’électricité 
+2026-12-30 14:56:31,028 [INFO] NEW: NRG Energy / None (Switzerland, 1000 MW)
+2026-12-30 14:56:36,029 [INFO] ------- Processing article n. 6: NRG signe un contrat d’achat d’électricité avec un hyperscaleur et prévoit une c -------
+2026-12-30 14:56:36,087 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi8AFBVV95cUxNajY5MWpIUG9MZk9lR1BpZ2lPWmR2cENmWUhsZDZHSWt2ZGZaMEtQZ0FscVkzYnd4WEF5VmgtVzBKMkFRSkpMcFZTNFNybFd5d1ZMNnlkQTZ0Uk1XWXppUnI2QXd5WnRjdWZLdEtRRlFhbFRURVIzOVh6VV9Cd1dIaGJSelNCUE4tdHRlMXo1Z0plZUcyaHRRcUdicGNXWlpmRUZtWXZVVDVWLWFmeWh6Z1BtQnVDRk1YTGNKYVB3UkJZM29rR3VCdGRQN0syamNpZDhKSGxva0g4dFRQQkRXMDRpRU5GVVdVb0JvdWhIV3E?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:56:37,164 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:56:37,165 [INFO] Resolved Google News URL: https://www.zonebourse.com/actualite-bourse/nrg-signe-un-contrat-da-achat-da-electricite-avec-un-hyp
+2026-12-30 14:56:37,165 [INFO] URL: https://www.zonebourse.com/actualite-bourse/nrg-signe-un-contrat-da-achat-da-electricite-avec-un-hyperscaleur-et-prevoit-une-centrale-a-gaz-de-ce7959d8de80ff25
+2026-12-30 14:56:37,272 [INFO] Full text skipped (status 403): https://www.zonebourse.com/actualite-bourse/nrg-signe-un-contrat-da-achat-da-ele
+2026-12-30 14:56:37,272 [INFO] Text length: 263 chars | source: fallback
+2026-12-30 14:56:37,272 [INFO] Text preview: NRG signe un contrat d’achat d’électricité avec un hyperscaleur et prévoit une centrale à gaz de 1,2 GW au Texas - Zonebourse
+
+NRG signe un contrat d’achat d’électricité avec un hyperscaleur et prévoi...
+2026-12-30 14:56:37,272 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:56:46,078 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG signe un contrat d’achat d’électricité avec un hyperscal
+2026-12-30 14:56:46,078 [INFO] LLM extracted 1 deals | NRG signe un contrat d’achat d’électricité avec un
+2026-12-30 14:56:46,080 [INFO] Not a European deal — skipping: hyperscaleur / NRG (United States, 1200 MW)
+2026-12-30 14:56:46,080 [INFO] ------- Processing article n. 6: NRG Energy en hausse grâce à un contrat d'approvisionnement en électricité de 3, -------
+2026-12-30 14:56:46,135 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbVRESE1iZVNNSlRiS2RlNWdTMG0wTGRYa1o0MTFTa0J6R3pjOEQySXluVldreDdoOVpQd1V2ZldsMlVXRklmMWw0akRHQThCWnk5aWYzSU1uc0ROQm15MFpEN3Z3NmRObHNsZXZIMEs3OE9wOHVuSjJXQ0tTOUhGZl9ITGFwNy1zOGFlT2RwVnlubUFXRUlqU1M0WEdsaFBWTVBDcDNaQm1oOTBCZ2h4ZkpCSFlVYXFSbUIzM0dYYnBUMEZiMzlfR3lEdHU0dTRudGtqWUc0S0YtTlVSTEd4dnVjYUtxWjI0eXFDUjIwTlhvcHNBdUxOOTB2TThMUWVnVldfOGZNS3dScml0N2d4b2xNVTBDTldiWWlabWJhaWtiUEhSU0xBY2ptZk82XzAyY1ppTzZlUEfSAb4CQVVfeXFMUE5XODltMW5CN1FETGJOZm94VlJCQVVPX3dMUjBtb3dNZHNtSnlmVU5uWUNWVDRZYjJzWEJlUGVCSG5RY1VucXBtcUExaEcxZlk4Ry1wbnB0cHpBUEFaWmZlcUh4VXdGWFM0eENSSnhRUWVTSDBhUXN6eDlTTVF1NlEyTXhFZl9iazZtcUNNUnJqcVUzZkxIWFhjOWtGZHY3RXkyTHFDZnVxTmRHVWo0aTNLU0RfMXVBa2s5enVHWkY2T0ZPalo0V3RpaG45aDBXVm1pS055Z2UyMnZjQzNIcVJRZFZWMnBBY3Jlam0wbmFjR3dqMDJMTndkbzNONE9iVV9oRTFDRzdDNjZPdGhqXzBpY1FQTUhYNFZLXzlLRjJITThiSndBQzFrVHFvdnFfSW04OWpnRDEwZkhDb1Zn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:56:47,219 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:56:47,220 [INFO] Resolved Google News URL: https://www.boursorama.com/bourse/actualites/nrg-energy-en-hausse-grace-a-un-contrat-d-approvisionne
+2026-12-30 14:56:47,220 [INFO] URL: https://www.boursorama.com/bourse/actualites/nrg-energy-en-hausse-grace-a-un-contrat-d-approvisionnement-en-electricite-de-3-2-milliards-de-dollars-pour-des-centres-de-donnees-d-ia-a955acf0d304632041b75a5f3d8d554d
+2026-12-30 14:56:48,275 [INFO] Text length: 1551 chars | source: full
+2026-12-30 14:56:48,275 [INFO] Text preview: ** L'action du producteur d'électricité NRG Energy NRG.N a progressé de 4% à 111,9 avant Bourse
+** La société signe un contrat d’achat d’électricité d’une durée de 15 ans visant à fournir environ 1 GW...
+2026-12-30 14:56:48,275 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:57:01,051 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy en hausse grâce à un contrat d'approvisionnement 
+2026-12-30 14:57:01,051 [INFO] LLM extracted 1 deals | NRG Energy en hausse grâce à un contrat d'approvis
+2026-12-30 14:57:01,052 [INFO] Not a European deal — skipping: cloud and AI giant (unnamed) / NRG Energy (United States, 1000 MW)
+2026-12-30 14:57:01,052 [INFO] ------- Processing article n. 6: ENGIE annonce être pressenti pour fournir à l'Inde 300 MW avec batteries - Energ -------
+2026-12-30 14:57:01,112 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxPUUlVbC10WnRfbzBMNU5wdDBNelBJQkN5WURUSGJmTzZTRGlLdmJEYkxvOVJaalgxa0prNkh4Q1BQU0RrcDcycXhnQUM0Z3hQSEJKcV81RndRanVYZkRJejZEYnBKZ2FGNF9tekx4VTlzN1F3ZWRNNk9sZVRsd0RRUjNzVEkxRFVkUUd5SzZzaVpDWjV6ODhzQ0FKWTN1Zw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:57:02,199 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:57:02,199 [INFO] Resolved Google News URL: https://energynews.pro/fr/engie-annonce-etre-pressenti-pour-fournir-a-linde-300-mw-avec-batteries
+2026-12-30 14:57:02,200 [INFO] URL: https://energynews.pro/fr/engie-annonce-etre-pressenti-pour-fournir-a-linde-300-mw-avec-batteries
+2026-12-30 14:57:02,378 [WARNING] discarding data: https://energynews.pro/fr/engie-annonce-etre-pressenti-pour-fournir-a-linde-300-mw-avec-batteries
+2026-12-30 14:57:02,378 [INFO] Full text extraction empty: https://energynews.pro/fr/engie-annonce-etre-pressenti-pour-fournir-a-linde-300-
+2026-12-30 14:57:02,379 [INFO] Text length: 191 chars | source: fallback
+2026-12-30 14:57:02,379 [INFO] Text preview: ENGIE annonce être pressenti pour fournir à l'Inde 300 MW avec batteries - Energynews.pro
+
+ENGIE annonce être pressenti pour fournir à l'Inde 300 MW avec batteries &nbsp;&nbsp; Energynews.pro...
+2026-12-30 14:57:02,379 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:57:15,914 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ENGIE annonce être pressenti pour fournir à l'Inde 300 MW av
+2026-12-30 14:57:15,914 [INFO] LLM extracted 1 deals | ENGIE annonce être pressenti pour fournir à l'Inde
+2026-12-30 14:57:15,915 [INFO] Not a signed deal — skipping: ENGIE annonce être pressenti pour fournir à l'Inde 300 MW av
+2026-12-30 14:57:15,916 [INFO] ------- Processing article n. 6: NRG va investir 3,2 milliards de dollars dans une centrale à gaz au Texas dans l -------
+2026-12-30 14:57:15,974 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisgJBVV95cUxQN29HY0xfY0dRUXdLRjNYdThxUENjTVpuSFJsMURHcTMzMEFaUmNfSzRMemZGT2FwOE41X0RZV0owSzZuUmVyMEp0Tk1RdzRNckoyaDZ5MHFudDBzWFVWUHFCNGVVNmpFYmQ1WDRnTnRlQ0VmLXpKc0ZwaGtwRlI1bmNkelItZG42bTZobXBxR19xeERmQnliUGxrLUpKLWJwNDM4VUNjQU14MWhtOE9OdkNJNEU3R1B5ejAweHpyTlVpVEd0VW1lNWJ4a0czR1hMMmgtZVo1S2RzdnNHcVg3RC13ZEd5SFN4Q3FCUncxdW8zdHNBU203MVZZM2xOd081NFBETndvNTFxU05QZklLeGw1MzB6M0dvYlRjX0FHN0ZjU2x3bHN2em1UQm5lelpUeWfSAbcCQVVfeXFMUG5MVTM1OVlFeVg4TlUtTjR5NUtMZlZ3US1TT1VOVFpEWDZNaUhVVG5ZMUNfa1lIVkpKd2ZYdXZGajhfNU95bzFBUG9CejlnWnpjQ2ZXeHNobEJna0E0WjlqRU5aRGpjbERGYzQ2czNTdzUycEw0OFByMWYwNFJPUGRlY0kxenlJbUs1Z25hZ3ZFaE9Bbks1V05DcUxoRnZ6ZDFaT083RzFLQ3o1YWN2dEZsa09kb1BKVkVZWC14TFFCS1N3Ul9UbXNCd0ExUUZaUF85U1MzNEJrOWx6MmxSUVkyMUoyNHd6bFlhVldsM1dxMFFmd3FNU2tGVlJMS3hHNWYwT19OZzBYVFZDV2x0bmoyV3lfSUFEb0UwZUFMU1k4MHpDQ1JjNWx0RkVlM25IZEt6ck1aMUk?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:57:17,075 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:57:17,076 [INFO] Resolved Google News URL: https://www.boursorama.com/bourse/actualites/nrg-va-investir-3-2-milliards-de-dollars-dans-une-centr
+2026-12-30 14:57:17,076 [INFO] URL: https://www.boursorama.com/bourse/actualites/nrg-va-investir-3-2-milliards-de-dollars-dans-une-centrale-a-gaz-au-texas-dans-le-cadre-d-un-accord-pour-un-centre-de-donnees-d-ia-d1c61cd8d63dbb47741f0c162ee9a7c5
+2026-12-30 14:57:18,339 [INFO] Text length: 2829 chars | source: full
+2026-12-30 14:57:18,339 [INFO] Text preview: NRG Energy NRG.N a signé mercredi un contrat de 15 ans portant sur la fourniture d’environ 1 GW d’électricité à un géant du cloud et de l’IA au Texas, soutenant ainsi un projet de production d’électri...
+2026-12-30 14:57:18,339 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:57:31,040 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG va investir 3,2 milliards de dollars dans une centrale à
+2026-12-30 14:57:31,041 [INFO] LLM extracted 1 deals | NRG va investir 3,2 milliards de dollars dans une 
+2026-12-30 14:57:31,042 [INFO] Not a European deal — skipping: unspecified hyperscaler (cloud and AI giant) / NRG Energy (United States, 1000 MW)
+2026-12-30 14:57:31,042 [INFO] ------- Processing article n. 6: Un ménage surendetté pourra désormais obtenir en urgence l'accord pour un microc -------
+2026-12-30 14:57:31,105 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMioAFBVV95cUxQcktXb2VBUnBacWxMSTg1OUwzZ2JCNVFjQUhEM2lna2ZRVHZXbXNacHlhOTdWMTloVlE2SXhyYU5NR1Jta3dHT1ZyWjE2Q3RGblVzcHM5Q0puX1lhQmJYbmpQZVNPVm9FVmk4OURQRFhCMnBMTDExVWV2bV9RNEluTWJvamlOdHNYWm1XbTZWRmxfN1ZWcnRMUlhoQ056bXFh?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:57:32,188 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:57:32,189 [INFO] Resolved Google News URL: https://www.jechange.fr/credit/news/surendettement-accord-urgence-microcredit-vente-bien-commission
+2026-12-30 14:57:32,189 [INFO] URL: https://www.jechange.fr/credit/news/surendettement-accord-urgence-microcredit-vente-bien-commission
+2026-12-30 14:57:32,473 [INFO] Text length: 5115 chars | source: full
+2026-12-30 14:57:32,474 [INFO] Text preview: Une seule personne peut répondre au nom de la commission
+La commission de surendettement examine les demandes en séance, à plusieurs. Un décret du 26 décembre l'autorise à déléguer les demandes urgent...
+2026-12-30 14:57:32,474 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:57:45,952 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Un ménage surendetté pourra désormais obtenir en urgence l'a
+2026-12-30 14:57:45,952 [INFO] LLM extracted 1 deals | Un ménage surendetté pourra désormais obtenir en u
+2026-12-30 14:57:45,954 [INFO] Not a signed deal — skipping: Un ménage surendetté pourra désormais obtenir en urgence l'a
+2026-12-30 14:57:45,954 [INFO] ------- Processing article n. 6: NRG va investir 3,2 milliards de dollars dans une centrale à gaz au Texas dans l -------
+2026-12-30 14:57:46,006 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgJBVV95cUxQbWhRQ0d2RTdhalQ3YWpKUkY2MWtmSmlOWmp6Sl8yd2JKNk81b3hENVkwNWV3bE5zVU16aDZ4UGNnRTdpZEZhMkg5MFN3WHRaNHl3VElPWEt3SkF1bGFzNFFsTTBvcHRlZWRVRzlWdXl2aDBCejdMNXlNQ0NJdW9jMTFfaGVJOWZDM21SbGE4dEZ1OUI3OEJjcThiSjRiWGdMTU1fUjhnQlVfd0pJeVgyVWRKOGY4dUdsd2MzdTRPSGJ4cGZIUlRPeGVCLS01amw1bkJsU2pFQmh1X1lmNHpqRnFkSk0zb2R6dzBmNWtKeDlZcW5qV3R3MElOMkVsZTNLZ1htR2ZvZHZwS2V5R2tYSXBCaU5PbzZyNjhQZGpMOUVvSWxLcEdOMDdlOWRaNGdBWmJWX3NsT2tUS0x3b3pZNHJaRHFpZ9IBywJBVV95cUxNVks5OVQtcG9zNFBuNTV2Yjl0N1hFYXZ6Q3d6VlR4eHdOTUpjTlFXOEVJSVFhUWNVem1IaW1XNzFKU3NXTGVxZDdfbHFNYXBpd3ZKZHZzT2E5dXVtakl4c19RVnZyay1Wd2d4dVNBRWRjcWJMM0R5MnZjQWFSM1F2QVd5VERwQlRVOFg0LThIM3FuY2FIOEJRLU5JQURha2o3Q2ZwcTdRbFRSeVFFWnUzY1J6X19Gc2VLTTFJYXgzWFNuMTBjZ0tTS0JJM1dtSVJaOFVydEZGRklfMlZCbHZMQkZ4djl2VE1fOW9QWWVZX2w1YWJrSThudVN2aFdNX3N5dHRqOS1HRFVjNVhkUEdrbGVQX3VhcXlqWU02Q2NJSDNUSDhDYnpldHZoUVNsNGVrRnBWcHpRMkloeERVN0Q0WEhvcmpjVFVXY3Fr?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:57:47,085 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:57:47,086 [INFO] Resolved Google News URL: https://www.boursorama.com/bourse/actualites/nrg-va-investir-3-2-milliards-de-dollars-dans-une-centr
+2026-12-30 14:57:47,086 [INFO] URL: https://www.boursorama.com/bourse/actualites/nrg-va-investir-3-2-milliards-de-dollars-dans-une-centrale-a-gaz-au-texas-dans-le-cadre-d-un-accord-portant-sur-un-centre-de-donnees-dedie-a-l-ia-98b19bde9c33618f9960f9dd499faf10
+2026-12-30 14:57:48,122 [INFO] Text length: 939 chars | source: full
+2026-12-30 14:57:48,122 [INFO] Text preview: NRG Energy NRG.N a annoncé mercredi avoir signé un contrat d'achat d'électricité d'une durée de 15 ans avec un hyperscaler mondial du cloud et de l'IA, portant sur environ 1 GW de nouvelle charge de c...
+2026-12-30 14:57:48,122 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:58:01,237 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG va investir 3,2 milliards de dollars dans une centrale à
+2026-12-30 14:58:01,237 [INFO] LLM extracted 1 deals | NRG va investir 3,2 milliards de dollars dans une 
+2026-12-30 14:58:01,239 [INFO] Not a European deal — skipping: global cloud and AI hyperscaler / NRG Energy (United States, 1000 MW)
+2026-12-30 14:58:01,239 [INFO] ------- Processing article n. 6: NRG Energy firma un acuerdo de compra de energía a 15 años para un proyecto de g -------
+2026-12-30 14:58:01,301 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRGZJaHg4a1FLMWdodVJ3YkNUM04xZHBncEZMQV9nQWE1UWtkVjNCYkVhWHJxTndjOHNHeF8zeG9XeFhpQmJPWXRUUGExeXZYb0NGRjJjakNzYkg4anpEVmU5dldzcy10dUV6cQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:58:02,375 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:58:02,375 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:6e2afb54e63a0:0/
+2026-12-30 14:58:02,376 [INFO] URL: https://es.tradingview.com/news/tradingview:6e2afb54e63a0:0/
+2026-12-30 14:58:02,643 [INFO] Text length: 1306 chars | source: full
+2026-12-30 14:58:02,643 [INFO] Text preview: NRG Energy firma un acuerdo de compra de energía a 15 años para un proyecto de generación de 1.2 GW en Texas
+NRG Energy firmó un acuerdo de compra de energía a largo plazo que respalda un proyecto pre...
+2026-12-30 14:58:02,643 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:58:16,202 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy firma un acuerdo de compra de energía a 15 años p
+2026-12-30 14:58:16,203 [INFO] LLM extracted 1 deals | NRG Energy firma un acuerdo de compra de energía a
+2026-12-30 14:58:16,204 [INFO] Not a European deal — skipping: NRG Energy / None (United States, 1200 MW)
+2026-12-30 14:58:16,204 [INFO] ------- Processing article n. 6: Axpo y Zelestra firman acuerdos de compra de energía solar con almacenamiento en -------
+2026-12-30 14:58:16,266 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3JZcTVYVHM0X0dDWmt2TEtSbGV0MWxyb25icTNqelk4MUpVYUZiX1Rfb0ZqSnBVQm1FVjBOOC1ha0lRRjJwZGFwSUgzMkV1YWM0M2R0Q25lUDlyMS1WdDJfYUVIbGtKS0xsR1N6eDk2WGNGaFVQOWFyV191YVJDaGZmb1lwVkxic0VTa1RzbW43WDFJWmlOX3pUaFA2bVlDVHN6SGJxby1lZkMwNTBSYQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:58:17,335 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:58:17,335 [INFO] Resolved Google News URL: https://www.energynews.es/axpo-y-zelestra-firman-acuerdos-compra-de-energia-solar-con-almacenamiento
+2026-12-30 14:58:17,335 [INFO] URL: https://www.energynews.es/axpo-y-zelestra-firman-acuerdos-compra-de-energia-solar-con-almacenamiento-en-espana/
+2026-12-30 14:58:17,980 [INFO] Text length: 3249 chars | source: full
+2026-12-30 14:58:17,980 [INFO] Text preview: - Axpo y Zelestra firman acuerdos de compra de energía solar que reforzarán la estructura de la comercializadora.
+- Zelestra pondrá en funcionamiento los proyectos en el primer trimestre de 2029
+- Axp...
+2026-12-30 14:58:17,980 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:58:31,903 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Axpo y Zelestra firman acuerdos de compra de energía solar c
+2026-12-30 14:58:31,904 [INFO] LLM extracted 3 deals | Axpo y Zelestra firman acuerdos de compra de energ
+2026-12-30 14:58:31,921 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-30 14:58:36,937 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-30 14:58:41,939 [INFO] Not a European deal — skipping: Axpo / Fortia Energía (Brazil, None MW)
+2026-12-30 14:58:41,939 [INFO] ------- Processing article n. 8: NRG firma un acuerdo para abastecer 1 GW de centros de datos de IA en Texas - Di -------
+2026-12-30 14:58:41,999 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR0tEYlhnVDRxRHRwTmQxejdtWnQxeUZtYVFsa0NpeDVpT2Jwb0xDdkJxLTBVU1BzeUw2Y0VjN0xPNGhfT0xqT2RYUVlIQzByNmFNdml1dHk3eG9sNmE4eW01YlRRSFdDUXQyTTE4VXZXV0JFMjZ0bjJab0RJVjNMSVFPem5BejRvSE85MHhfN3g3d1lFOVhjTVdDdWxyYzhQWWI5WDBmUi1mdk5FVjkwMWFWM3Q4WXlFRzJIb0g0WmNmTVU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:58:43,084 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:58:43,085 [INFO] Resolved Google News URL: https://www.diariobitcoin.com/energia-verticales/nrg-firma-un-acuerdo-para-abastecer-1-gw-de-centros
+2026-12-30 14:58:43,085 [INFO] URL: https://www.diariobitcoin.com/energia-verticales/nrg-firma-un-acuerdo-para-abastecer-1-gw-de-centros-de-datos-de-ia-en-texas/
+2026-12-30 14:58:43,543 [INFO] Text length: 6880 chars | source: full
+2026-12-30 14:58:43,543 [INFO] Text preview: NRG Energy firmó un acuerdo a 15 años para suministrar cerca de 1 GW a un hiperescalador de IA en Texas, pero la energía dependerá de una planta de gas que todavía debe construirse.
+***
+- El suministr...
+2026-12-30 14:58:43,543 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:58:45,996 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG firma un acuerdo para abastecer 1 GW de centros de datos
+2026-12-30 14:58:45,996 [INFO] LLM extracted 1 deals | NRG firma un acuerdo para abastecer 1 GW de centro
+2026-12-30 14:58:45,998 [INFO] Not a European deal — skipping: anonymous global cloud and AI hyperscaler / NRG Energy (United States, 1000 MW)
+2026-12-30 14:58:45,998 [INFO] ------- Processing article n. 8: NRG Energy, Inc. (NRG) prevé un Adjusted EBITDA anual de $500 millones por un pr -------
+2026-12-30 14:58:46,064 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE9Jdzc5dmdyaUtpUU9VdFQybUVGMmROeV84SUxJTy1OY2tyUHZRTlhXc0JBLUJDZmFyQk5oaFFIcU1MN3I3VXNWYzFhZHNpNUtkR21RWlc4TW4tUVFHT2FlZnRMOENFNm9VeDM1Xw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:58:47,149 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:58:47,150 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:5f214bd6f6632:0/
+2026-12-30 14:58:47,150 [INFO] URL: https://es.tradingview.com/news/tradingview:5f214bd6f6632:0/
+2026-12-30 14:58:47,247 [INFO] Text length: 1031 chars | source: full
+2026-12-30 14:58:47,247 [INFO] Text preview: NRG Energy, Inc. (NRG) prevé un Adjusted EBITDA anual de $500 millones por un proyecto en Texas
+NRG firmó un acuerdo de compra de energía a largo plazo con un operador de infraestructura a hiperescala...
+2026-12-30 14:58:47,248 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:59:01,061 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy, Inc. (NRG) prevé un Adjusted EBITDA anual de $50
+2026-12-30 14:59:01,062 [INFO] LLM extracted 1 deals | NRG Energy, Inc. (NRG) prevé un Adjusted EBITDA an
+2026-12-30 14:59:01,064 [INFO] Not a European deal — skipping: hyper-scale cloud and AI infrastructure operator / NRG Energy, Inc. (United States, 1000 MW)
+2026-12-30 14:59:01,064 [INFO] ------- Processing article n. 8: SharonAI recauda $330 millones en una colocación privada a $38.14 por unidad - T -------
+2026-12-30 14:59:01,121 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNmRHTzBmS1R0dTNlWTFCRlI0U2hnb3BUVjE3TVVzVGpaMnZRenpWRU16QWp4V1FQeTRJVUFaR3dKTjVlN2tRQzEyNHpZbkVUR0dBQ3ZZWjBBd19rcnJwODBHelhheGdTSEVmeg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:59:02,194 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:59:02,195 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:cf5047eccfcea:0/
+2026-12-30 14:59:02,195 [INFO] URL: https://es.tradingview.com/news/tradingview:cf5047eccfcea:0/
+2026-12-30 14:59:02,397 [INFO] Text length: 1218 chars | source: full
+2026-12-30 14:59:02,397 [INFO] Text preview: SharonAI recauda $330 millones en una colocación privada a $38.14 por unidad
+SharonAI firmó un acuerdo de compra de valores con inversores institucionales acreditados para una colocación privada que s...
+2026-12-30 14:59:02,397 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:59:15,766 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: SharonAI recauda $330 millones en una colocación privada a $
+2026-12-30 14:59:15,767 [INFO] LLM extracted 1 deals | SharonAI recauda $330 millones en una colocación p
+2026-12-30 14:59:15,768 [INFO] Not a signed deal — skipping: SharonAI recauda $330 millones en una colocación privada a $
+2026-12-30 14:59:15,768 [INFO] ------- Processing article n. 8: Los fondos cotizados en bolsa suben, los futuros de renta variable presentan res -------
+2026-12-30 14:59:15,829 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVd6UjhtZnpaekpFdzAzVWRQODRWbmFnemJhblVXNWNSazVMVkota2t5TU0zVkx6R2swTFZFR2F2Q1lRSlNjNG5wUFdjc1BuRkR6NUlsR1ZXdFpLM3N0VUhWN0ZWSWNxMGIwRGcwaFVUaXNxOTUxRUVGVVZMZ2tab2hSTjUyN1BUbi1hT0hhNkh5TGc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:59:16,932 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:59:16,932 [INFO] Resolved Google News URL: https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-futuros-141545471.html
+2026-12-30 14:59:16,932 [INFO] URL: https://es.finance.yahoo.com/noticias/fondos-cotizados-bolsa-suben-futuros-141545471.html
+2026-12-30 14:59:17,277 [INFO] Text length: 4916 chars | source: full
+2026-12-30 14:59:17,277 [INFO] Text preview: El fondo cotizado SPDR S&P 500 ETF Trust (SPY), que abarca un amplio mercado, subió un 0,1%, y el Invesco QQQ Trust (QQQ), de gran volumen de negociación, avanzó un 0,5% en la actividad previa a la ap...
+2026-12-30 14:59:17,277 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:59:31,037 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Los fondos cotizados en bolsa suben, los futuros de renta va
+2026-12-30 14:59:31,037 [INFO] LLM extracted 1 deals | Los fondos cotizados en bolsa suben, los futuros d
+2026-12-30 14:59:31,040 [INFO] Not a European deal — skipping: Global cloud and AI services provider (unnamed) / NRG Energy (United States, 1000 MW)
+2026-12-30 14:59:31,040 [INFO] ------- Processing article n. 8: Zelestra y Axpo firman tres acuerdos híbridos en España que suman 291 MW de sola -------
+2026-12-30 14:59:31,091 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMigAJBVV95cUxNSERxbGtlTG54RmJPanNWOE5DUTZnWERac21ScmxZMThlOFhlaUpSVDRFRjRXMFVmVUhkQ21ZOFY0TkN0VTFkNEtMcndUcDhMOUtCRWZjU0N4cUhZUG12M2tLSFViaE5DWlRZaExPcFIybmFzNUhxTWlEX3RxaGJrYWRlNlpvb1VPMXZZZ3N2NGJjdnNYdGlpeWxTejR4OF9sVVY5RVdyU3FPYUJtVEtKTXVvcndCREc4Q2wwQWxucGlnbjEyNW5ZeFNBQmNHdTI2LTl2OG1kcVNTNEhmcTJUQklMODZmRFgwek9UbzdpUFVXUXk2NGN5ZW90aW5Nc1df?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:59:32,158 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:59:32,159 [INFO] Resolved Google News URL: https://elperiodicodelaenergia.com/zelestra-y-axpo-firman-tres-acuerdos-hibridos-en-espana-que-suman
+2026-12-30 14:59:32,159 [INFO] URL: https://elperiodicodelaenergia.com/zelestra-y-axpo-firman-tres-acuerdos-hibridos-en-espana-que-suman-291-mw-de-solar-y-aproximadamente-1-gwh-de-almacenamiento-en-baterias/
+2026-12-30 14:59:32,893 [INFO] Text length: 3052 chars | source: full
+2026-12-30 14:59:32,893 [INFO] Text preview: Axpo y Zelestra han firmado tres acuerdos híbridos de energía solar con almacenamiento en España, que suman 291 MW de solar y aproximadamente 1.000 MWh de almacenamiento de energía en baterías (BESS)....
+2026-12-30 14:59:32,893 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 14:59:46,920 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra y Axpo firman tres acuerdos híbridos en España que 
+2026-12-30 14:59:46,921 [INFO] LLM extracted 3 deals | Zelestra y Axpo firman tres acuerdos híbridos en E
+2026-12-30 14:59:46,937 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-30 14:59:51,954 [INFO] NEW: Axpo / Zelestra (Spain, None MW)
+2026-12-30 14:59:56,972 [INFO] DUPLICATE skipped: Axpo / Zelestra (Spain) — same as ID: 2288
+2026-12-30 14:59:56,972 [INFO] ------- Processing article n. 10: CATL asegura el primer pedido de almacenamiento en baterías a escala de gigavati -------
+2026-12-30 14:59:57,032 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxOUWZja05mLUh5OU5WTGF1OGtnWmtYNGE0WmNZT1EwVmY5WTZKWmlmVHJEdVVDSDU4NlYzSDNmZUQtWjNUOS1qZ2RONEZMUW42bmdLckNINUpfeHB1WTI4SGYzaDRBYTdudDl4U2VReVo4MVd6RS1samlyNHFyV3lLSmRQSmFoQVg2ZEFuWGhOYUh6UUNPd0FaaGtiY0F6SF9zMkJmTmFmSmZ2R3V0eVRrcXkyb2NLVWVnX0NYTVZ4WQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 14:59:58,122 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 14:59:58,123 [INFO] Resolved Google News URL: https://latamobility.com/catl-asegura-el-primer-pedido-de-almacenamiento-en-baterias-a-escala-de-gig
+2026-12-30 14:59:58,123 [INFO] URL: https://latamobility.com/catl-asegura-el-primer-pedido-de-almacenamiento-en-baterias-a-escala-de-gigavatio-hora-en-mexico/
+2026-12-30 14:59:58,475 [INFO] Text length: 8424 chars | source: full
+2026-12-30 14:59:58,475 [INFO] Text preview: Contemporary Amperex Technology Co. Limited (CATL), el mayor fabricante de baterías del mundo, firmó un acuerdo con el inversionista danés de infraestructura de energía verde Copenhagen Infrastructure...
+2026-12-30 14:59:58,475 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:00:01,239 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: CATL asegura el primer pedido de almacenamiento en baterías 
+2026-12-30 15:00:01,240 [INFO] LLM extracted 1 deals | CATL asegura el primer pedido de almacenamiento en
+2026-12-30 15:00:01,241 [INFO] Not a European deal — skipping: CFE Calificados / Copenhagen Infrastructure Partners (CIP) (Mexico, 864 MW)
+2026-12-30 15:00:01,241 [INFO] ------- Processing article n. 10: Nicole Neumann y Manu Urcera: el supuesto acuerdo millonario que salió a la luz  -------
+2026-12-30 15:00:01,314 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHNSTTJIVWhVQVFUMGtnWFlIdDhJbXFZTFpQLVB2dC13ZVdZQlgtc2FxREF3WXJBQnVkc1lqaXBvUW1nbU9VRUs4Q0E3eGEtT1J2VHYyME5DWFlVZFl3MHdWTTlicFY0dmVyVWwtS2g2QTZkQy1ROTVwbnFFN2p6dXZhVV9EeDFTekFoajlBZzRqN1gzaDJsMkU0N1BpbFpXUTZHWDE0a1RVV3Z0ZzRZR2VCaXZkYU1vSmtMbGNn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:00:02,433 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:00:02,434 [INFO] Resolved Google News URL: https://www.rionegro.com.ar/redes/nicole-neumann-y-manu-urcera-el-supuesto-acuerdo-millonario-que-sa
+2026-12-30 15:00:02,434 [INFO] URL: https://www.rionegro.com.ar/redes/nicole-neumann-y-manu-urcera-el-supuesto-acuerdo-millonario-que-salio-a-la-luz-4853340/
+2026-12-30 15:00:03,075 [INFO] Full text skipped (status 404): https://www.rionegro.com.ar/redes/nicole-neumann-y-manu-urcera-el-supuesto-acuer
+2026-12-30 15:00:03,075 [INFO] Text length: 209 chars | source: fallback
+2026-12-30 15:00:03,075 [INFO] Text preview: Nicole Neumann y Manu Urcera: el supuesto acuerdo millonario que salió a la luz - Diario Río Negro
+
+Nicole Neumann y Manu Urcera: el supuesto acuerdo millonario que salió a la luz &nbsp;&nbsp; Diario ...
+2026-12-30 15:00:03,075 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:00:15,754 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Nicole Neumann y Manu Urcera: el supuesto acuerdo millonario
+2026-12-30 15:00:15,755 [INFO] LLM extracted 1 deals | Nicole Neumann y Manu Urcera: el supuesto acuerdo 
+2026-12-30 15:00:15,756 [INFO] Not a signed deal — skipping: Nicole Neumann y Manu Urcera: el supuesto acuerdo millonario
+2026-12-30 15:00:15,756 [INFO] ------- Processing article n. 10: Zelestra y Axpo firman en España 291 MW solares y 1 GWh en baterías - energelia. -------
+2026-12-30 15:00:15,815 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxPdlJkRjM3cTJsaDBBTFhXcFp5S1NxLWMtbVBfSDZWM0cyU0pncVNWcVVRLXVROS1LNUNtQzhNU0Z2LU51YXNVaFFPNlNvV21PLTY4d0RKYVNwMUlqTUtaVE1PYWtQNnc2eGl6NGpQUnhHeGFSOWdvODdjNUV3STZkNnhxUGdzRkJFc2pQNC1kN0hvVXN3ejJGZVJ6YjNhTm5OZHB3Zw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:00:16,896 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:00:16,897 [INFO] Resolved Google News URL: https://energelia.com/solar-fotovoltaica/zelestra-y-axpo-firman-acuerdos-hibridos-solar-bateria-espa
+2026-12-30 15:00:16,897 [INFO] URL: https://energelia.com/solar-fotovoltaica/zelestra-y-axpo-firman-acuerdos-hibridos-solar-bateria-espana
+2026-12-30 15:00:17,691 [INFO] Text length: 4092 chars | source: full
+2026-12-30 15:00:17,691 [INFO] Text preview: Zelestra y Axpo firman en España 291 MW solares y 1 GWh en baterías
+Tres acuerdos híbridos para reforzar la flexibilidad del sistema eléctrico
+La compañía de renovables Zelestra, antigua Solarpack y c...
+2026-12-30 15:00:17,691 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:00:31,672 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra y Axpo firman en España 291 MW solares y 1 GWh en b
+2026-12-30 15:00:31,672 [INFO] LLM extracted 3 deals | Zelestra y Axpo firman en España 291 MW solares y 
+2026-12-30 15:00:31,689 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-30 15:00:36,706 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-30 15:00:41,724 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-30 15:00:46,725 [INFO] ------- Processing article n. 13: Zelestra y Axpo firman tres acuerdos híbridos en España por 291 MW solares y 1 G -------
+2026-12-30 15:00:46,779 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdEpvT0pfTU5EU1pqNG9uOXNURUFHSk94X1V6ZERqMTZoVlFFbXZSN2ZNd2RkS2pUc2wxTmc5eWRIRElCTDNnZURNSkRjZk42WUVoNVlscE9uZC10d1lXX0tPSnFHRmNWUVdTQmg3TWM3eExpU0NLRzJLRGlYNGtObmZueVpLQ3RVRjUyNlRNTDF6TE1HREFORTVWLVFZRWJkRjg0Q21ZTjBUT0FuWW9zT1lRTEpjWWxUMWIya3l0ZThzU1dySUJ1b2MtbkNxanhmOF9yMU93?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:00:47,864 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:00:47,865 [INFO] Resolved Google News URL: https://forbes.es/ultima-hora/1098488/zelestra-y-axpo-firman-tres-acuerdos-hibridos-en-espana-por-29
+2026-12-30 15:00:47,865 [INFO] URL: https://forbes.es/ultima-hora/1098488/zelestra-y-axpo-firman-tres-acuerdos-hibridos-en-espana-por-291-mw-solares-y-1-gwh-de-almacenamiento/
+2026-12-30 15:00:48,712 [INFO] Text length: 2405 chars | source: full
+2026-12-30 15:00:48,712 [INFO] Text preview: Mediante esta alianza, que prevé la entrada en operación de los tres proyectos en el primer trimestre de 2029, la firma de renovables controlada por el fondo sueco EQT suministrará a Axpo una solución...
+2026-12-30 15:00:48,712 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:00:49,564 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra y Axpo firman tres acuerdos híbridos en España por 
+2026-12-30 15:00:49,564 [INFO] LLM extracted 2 deals | Zelestra y Axpo firman tres acuerdos híbridos en E
+2026-12-30 15:00:49,582 [INFO] UPDATE: Axpo Iberia / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-30 15:00:54,600 [INFO] DUPLICATE skipped: Axpo Iberia / Zelestra (Spain) — same as ID: 2288
+2026-12-30 15:00:54,600 [INFO] ------- Processing article n. 14: Zelestra y Axpo pactan 291 MW solares y 1.000 MWh en baterías en España - Busine -------
+2026-12-30 15:00:54,658 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmxUOERtcTBHNE5MWVFwQ3pHMF9iUXhYa2xYVGFaUmtzdVo5cDBTV2FLYmtQUUJ6OHRKU09iQW5TNU92TTRQMTNnWl9mTE8zY1duT2NTbkczcGNSSWRyQ1hTQlhYVG1LbUJyVDJnZ0RrQnVXV1V5bGlZdTFteklmT21ZczRYZDgzdmEyZm1PVjFoWW9NZTdrcHZDdF91R1I3LU5SMFExSjY4UmpP?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:00:55,739 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:00:55,740 [INFO] Resolved Google News URL: https://business-people.es/economia/zelestra-y-axpo-pactan-291-mw-solares-y-1-000-mwh-en-baterias-en
+2026-12-30 15:00:55,740 [INFO] URL: https://business-people.es/economia/zelestra-y-axpo-pactan-291-mw-solares-y-1-000-mwh-en-baterias-en-espana/
+2026-12-30 15:00:56,873 [INFO] Text length: 4122 chars | source: full
+2026-12-30 15:00:56,873 [INFO] Text preview: Zelestra y Axpo han firmado tres acuerdos para desarrollar proyectos híbridos en España que sumarán 291 MW de potencia solar y cerca de 1.000 MWh de almacenamiento en baterías. La alianza permitirá co...
+2026-12-30 15:00:56,873 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:01:05,192 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra y Axpo pactan 291 MW solares y 1.000 MWh en batería
+2026-12-30 15:01:05,192 [INFO] LLM extracted 3 deals | Zelestra y Axpo pactan 291 MW solares y 1.000 MWh 
+2026-12-30 15:01:05,210 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-30 15:01:10,226 [INFO] DUPLICATE skipped: Axpo / Zelestra (Spain) — same as ID: 2288
+2026-12-30 15:01:10,242 [INFO] NEW: Axpo / Zelestra (Spain, None MW)
+2026-12-30 15:01:15,244 [INFO] ------- Processing article n. 16: Zelestra y Axpo pactan tres proyectos híbridos en España con 291 MW solares y ba -------
+2026-12-30 15:01:15,312 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNaldsbnNrbWdGYWdWV2tlWjRJenVkaVJVVDltcDFtekRNdzNTUkJvMnNpU2syVnJqeUJKY2JIYlB5RWtIdm81bTAwNUEweDQwUVl3V19tMFlNbzdOMmg2LTVJS010V2U3YnV6SHhOTzlQNl94TzhsS3J1M3FrbGFudXlyN0xuMUFVU2JkR1g5QnV1b191SnlqYXkzeGg1eVdkVkdmQVdjdWRTLXRnQXdRWkJvcU82cDRxYjlzVkFn0gHDAUFVX3lxTFBLYmtteEVOOEM4STdKNHNueVozNkdacXV1dEJ4WGx6QThJRm94YWx6eFpEVXNoLUNzQVRPcndhRG01VUlMajhhR3dXRXk5WnRVVmVab2lOWEJtUFhIcURWT1d1cElJOExweTVGWHZlZzN4SHVab3hGQWlOZk1GWHl0YWdOV09RekhKb3pGVG9DLS1EQWtvSVkzeDJrUzZfM3ZzUHpDUDl3T2s1ODUxUEJ3dHM3VjA1SlQ1RGoxUkQ4WHVNOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:01:16,388 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:01:16,389 [INFO] Resolved Google News URL: https://www.democrata.es/economia/zelestra-y-axpo-pactan-tres-proyectos-hibridos-en-espana-con-291-m
+2026-12-30 15:01:16,389 [INFO] URL: https://www.democrata.es/economia/zelestra-y-axpo-pactan-tres-proyectos-hibridos-en-espana-con-291-mw-solares-y-baterias/
+2026-12-30 15:01:16,478 [INFO] Full text skipped (status 403): https://www.democrata.es/economia/zelestra-y-axpo-pactan-tres-proyectos-hibridos
+2026-12-30 15:01:16,478 [INFO] Text length: 209 chars | source: fallback
+2026-12-30 15:01:16,478 [INFO] Text preview: Zelestra y Axpo pactan tres proyectos híbridos en España con 291 MW solares y baterías - Demócrata
+
+Zelestra y Axpo pactan tres proyectos híbridos en España con 291 MW solares y baterías &nbsp;&nbsp; ...
+2026-12-30 15:01:16,478 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:01:19,244 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra y Axpo pactan tres proyectos híbridos en España con
+2026-12-30 15:01:19,244 [INFO] LLM extracted 1 deals | Zelestra y Axpo pactan tres proyectos híbridos en 
+2026-12-30 15:01:19,262 [INFO] DUPLICATE skipped: Axpo / Zelestra (Spain) — same as ID: 2286
+2026-12-30 15:01:19,262 [INFO] ------- Processing article n. 16: Botija de Gás Solidária mantém apoio de 25 euros até março - Now Canal -------
+2026-12-30 15:01:19,598 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm56QVZYaVFfMnU2ZW9SQy1kLVhkRDBkaFF3WmtRYnJMbkh3VFhMRnh0bUFrN1lYa0RQbmJtUFhrOEx0MTdmZ1R5TGwwbmpuOWJGaVVVRUFrSHdSdTg2cEwyOU13WGJHMUp3M2cwcGlDc3pCYUVyVV9fUjR4d2RxaEx4MlNOM2Mzbkdmd0ZFUW12UWxTVmxiTXg0T3V3MjNo?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-30 15:01:19,598 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm56QVZYaVFfMnU2ZW9SQy1kLVhkRDBkaFF3WmtRYnJMbkh
+2026-12-30 15:01:19,598 [INFO] URL: https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm56QVZYaVFfMnU2ZW9SQy1kLVhkRDBkaFF3WmtRYnJMbkh3VFhMRnh0bUFrN1lYa0RQbmJtUFhrOEx0MTdmZ1R5TGwwbmpuOWJGaVVVRUFrSHdSdTg2cEwyOU13WGJHMUp3M2cwcGlDc3pCYUVyVV9fUjR4d2RxaEx4MlNOM2Mzbkdmd0ZFUW12UWxTVmxiTXg0T3V3MjNo?oc=5
+2026-12-30 15:01:19,868 [INFO] Full text skipped (status 429): https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm56QVZYaVFfMnU2ZW9SQy1kLVh
+2026-12-30 15:01:19,868 [INFO] Text length: 153 chars | source: fallback
+2026-12-30 15:01:19,868 [INFO] Text preview: Botija de Gás Solidária mantém apoio de 25 euros até março - Now Canal
+
+Botija de Gás Solidária mantém apoio de 25 euros até março &nbsp;&nbsp; Now Canal...
+2026-12-30 15:01:19,868 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:01:34,070 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Botija de Gás Solidária mantém apoio de 25 euros até março -
+2026-12-30 15:01:34,071 [INFO] LLM extracted 1 deals | Botija de Gás Solidária mantém apoio de 25 euros a
+2026-12-30 15:01:34,072 [INFO] Not a signed deal — skipping: Botija de Gás Solidária mantém apoio de 25 euros até março -
+2026-12-30 15:01:34,072 [INFO] ------- Processing article n. 16: ENGIE diz ser vencedora preliminar de 300 MW com baterias na Índia - Energynews. -------
+2026-12-30 15:01:34,136 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDZaX1Rla2FwV0phNnA0RUxkS1o4STVkY0Vackk4TjhNZkxKRjlaZzhkSkdncXVObEFkSUVGTUg4ZGpSOUNjV09acjZoWTBUaWlYWnlYYndwZzdBQzFEdXpRS3FrSHBQTWFUS0k5Q3hPbEN2YURnX1lyNGJ1eGFfbDU2OWlFZGlGbE15OFpsR2VfRGRaX09j?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:01:35,218 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:01:35,219 [INFO] Resolved Google News URL: https://energynews.pro/pt/engie-diz-ser-vencedora-preliminar-de-300-mw-com-baterias-na-india
+2026-12-30 15:01:35,219 [INFO] URL: https://energynews.pro/pt/engie-diz-ser-vencedora-preliminar-de-300-mw-com-baterias-na-india
+2026-12-30 15:01:35,543 [WARNING] discarding data: https://energynews.pro/pt/engie-diz-ser-vencedora-preliminar-de-300-mw-com-baterias-na-india
+2026-12-30 15:01:35,543 [INFO] Full text extraction empty: https://energynews.pro/pt/engie-diz-ser-vencedora-preliminar-de-300-mw-com-bater
+2026-12-30 15:01:35,543 [INFO] Text length: 179 chars | source: fallback
+2026-12-30 15:01:35,544 [INFO] Text preview: ENGIE diz ser vencedora preliminar de 300 MW com baterias na Índia - Energynews.pro
+
+ENGIE diz ser vencedora preliminar de 300 MW com baterias na Índia &nbsp;&nbsp; Energynews.pro...
+2026-12-30 15:01:35,544 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:01:49,218 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ENGIE diz ser vencedora preliminar de 300 MW com baterias na
+2026-12-30 15:01:49,219 [INFO] LLM extracted 1 deals | ENGIE diz ser vencedora preliminar de 300 MW com b
+2026-12-30 15:01:49,220 [INFO] Not a signed deal — skipping: ENGIE diz ser vencedora preliminar de 300 MW com baterias na
+2026-12-30 15:01:49,220 [INFO] ------- Processing article n. 16: Argentina testa segunda rota de gasoduto para exportar gás ao Brasil via Bolívia -------
+2026-12-30 15:01:49,289 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLUxIdVFBcjRrSzZRNlViZW52NlZzcVpzNTBscGNReEI5NDBtNnNfSDJ1amFGR245aFlodEdXRHdYVzN3ejRPWnlFdTlTS21hX0dNbVc0V1ZseklXUjJ5eDZva3BLRDlKVTlLY2RaRTZNUVpwMEE0Y3BIMHJqMG1SSUdCQUU1SWVrNW53RGFaS0RXS2tlZHUwTjJCS2ZlZGpteXhlOGhIcU5KcXlWOTctRUpNdjBCVzVKR0lr?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-30 15:01:50,365 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-30 15:01:50,365 [INFO] Resolved Google News URL: https://www.bnamericas.com/pt/noticias/argentina-testa-segunda-rota-de-gasoduto-para-exportar-gas-ao
+2026-12-30 15:01:50,365 [INFO] URL: https://www.bnamericas.com/pt/noticias/argentina-testa-segunda-rota-de-gasoduto-para-exportar-gas-ao-brasil-via-bolivia
+2026-12-30 15:01:50,941 [INFO] Text length: 2490 chars | source: full
+2026-12-30 15:01:50,941 [INFO] Text preview: Argentina testa segunda rota de gasoduto para exportar gás ao Brasil via Bolívia
+A Argentina exportou gás ao Brasil via Bolívia em uma operação piloto por meio do Gasoduto de Integração Juana Azurduy ...
+2026-12-30 15:01:50,941 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-30 15:02:04,026 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Argentina testa segunda rota de gasoduto para exportar gás a
+2026-12-30 15:02:04,026 [INFO] LLM extracted 1 deals | Argentina testa segunda rota de gasoduto para expo
+2026-12-30 15:02:04,028 [INFO] Not a signed deal — skipping: Argentina testa segunda rota de gasoduto para exportar gás a
+2026-12-30 15:02:04,028 [INFO] Run complete. New deals: 7, Updates: 9
+2026-12-30 15:02:04,045 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1631 deals)
+2026-12-30 15:02:19,120 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-30 15:02:19,120 [INFO] Email log summary generated by groq-120b
+2026-12-30 15:02:20,073 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
