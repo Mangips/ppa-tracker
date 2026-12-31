@@ -1,0 +1,531 @@
+2026-12-31 15:00:48,012 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2026-12-31 15:00:48,023 [INFO] Loaded 1845 existing deals for dedup matching
+2026-12-31 15:00:48,023 [INFO] Searching from 2026-12-31 to present with 3 loockback days
+2026-12-31 15:00:48,094 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2026-12-31 15:00:49,162 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2026-12-31 15:00:50,262 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2026-12-31 15:00:51,660 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2026-12-31&hl=en&gl=US&ceid=US:en: 12 results
+2026-12-31 15:00:54,035 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2026-12-31&hl=en&gl=US&ceid=US:en: 3 results
+2026-12-31 15:00:56,336 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2026-12-31&hl=de&gl=DE&ceid=DE:de: 5 results
+2026-12-31 15:00:58,571 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2026-12-31&hl=de&gl=DE&ceid=DE:de: 0 results
+2026-12-31 15:01:00,836 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2026-12-31&hl=fr&gl=FR&ceid=FR:fr: 8 results
+2026-12-31 15:01:03,323 [WARNING] Google News RSS error [fr] 'PPA énergie renouvelable France': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2026-12-31&hl=fr&gl=FR&ceid=FR:fr
+2026-12-31 15:01:05,579 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2026-12-31&hl=es&gl=ES&ceid=ES:es: 6 results
+2026-12-31 15:01:07,827 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2026-12-31&hl=es&gl=ES&ceid=ES:es: 2 results
+2026-12-31 15:01:10,102 [WARNING] Google News RSS error [it] 'accordo di acquisto energia rinnovabile': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2026-12-31&hl=it&gl=IT&ceid=IT:it
+2026-12-31 15:01:12,361 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2026-12-31&hl=it&gl=IT&ceid=IT:it: 0 results
+2026-12-31 15:01:14,669 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2026-12-31&hl=pl&gl=PL&ceid=PL:pl: 0 results
+2026-12-31 15:01:16,918 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2026-12-31&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-31 15:01:19,151 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2026-12-31&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2026-12-31 15:01:21,468 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2026-12-31&hl=pt&gl=PT&ceid=PT:pt: 4 results
+2026-12-31 15:01:23,817 [WARNING] Google News RSS error [pt] 'PPA energia renovável Portugal': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PPA+energia+renov%C3%A1vel+Portugal+after:2026-12-31&hl=pt-PT&gl=PT&ceid=PT:pt-150
+2026-12-31 15:01:25,817 [INFO] Total raw articles collected: 40
+2026-12-31 15:01:26,135 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2026-12-31 15:01:27,743 [INFO] Extra RSS [elperiodicodelaenergia.com]: 6 results
+2026-12-31 15:01:28,753 [INFO] Unique unseen articles: 38
+2026-12-31 15:01:28,753 [INFO] ------- Processing article n. 0: Zelestra, Axpo sign Spanish solar-storage agreements - Energy Monitor -------
+2026-12-31 15:01:28,869 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVjE5emk1TFJkdXZGNGJHcm85RHRSZW5nWm40UEJfek9yekRGczBUYklNWm1NNEZCYTQyU1JuMDI1bl9GczFBSWhqU0hHbWYyeUpxbTRyOG1VWVN1YnJ2ZzhZNmstWFVSclhMVUdSakRCQW5qUDYyRERZUGtzNHd0dDRIR1RXOFZx?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:01:29,958 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:01:29,958 [INFO] Resolved Google News URL: https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/
+2026-12-31 15:01:29,958 [INFO] URL: https://www.energymonitor.ai/news/zelestra-axpo-spanish-solar-storage-agreements/
+2026-12-31 15:01:30,044 [INFO] Text length: 2707 chars | source: full
+2026-12-31 15:01:30,044 [INFO] Text preview: Zelestra and Axpo have finalised three agreements in Spain to provide hybrid solar-plus-storage services, with a total of 291MW of solar power and about 1,000MWh of battery energy storage (BESS).
+The ...
+2026-12-31 15:01:30,044 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:01:31,419 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Zelestra, Axpo sign Spanish solar-storage agreements - Energ
+2026-12-31 15:01:31,419 [INFO] LLM extracted 2 deals | Zelestra, Axpo sign Spanish solar-storage agreemen
+2026-12-31 15:01:31,437 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-31 15:01:36,454 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-31 15:01:41,455 [INFO] ------- Processing article n. 2: NRG Stock Is Having Its Worst Year Since 2015, Even as a Tech Giant Talks About  -------
+2026-12-31 15:01:41,518 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnJWTmJVbUdfNUlZbmJWM3pKYUxieklsQlNoRHlkRGYwcDB4c0R6VTJfNzRTdmdsWkIyQTlOWTV6d0hhTmY4ZGc5YWotYWEwWmlVMDJIeER3RDdqVmh4SWc5QlVpVHllQVQzcXJkQnpwUk56T3RTN0cwNjFvR04zYkpwUXFvMkxwazg4eVA4RHRoaUZiTFRMWHhTNWIwWEhDY3RScnVXUUdQWEV5Vmx2OUpvRl9HNXJDWUQ3a3FPdlI0Qjhlc2JnM19td0dVcVU?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:01:42,624 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:01:42,624 [INFO] Resolved Google News URL: https://247wallst.com/investing/2026/12/31/nrg-stock-is-having-its-worst-year-since-2015-even-as-a-t
+2026-12-31 15:01:42,624 [INFO] URL: https://247wallst.com/investing/2026/12/31/nrg-stock-is-having-its-worst-year-since-2015-even-as-a-tech-giant-talks-about-2-4-gw-more/
+2026-12-31 15:01:42,771 [INFO] Text length: 4243 chars | source: full
+2026-12-31 15:01:42,771 [INFO] Text preview: NRG Stock Is Having Its Worst Year Since 2015, Even as a Tech Giant Talks About 2.4 GW More
+NRG Energy (NYSE:NRG | NRG Price Prediction) signed a long-term power purchase agreement on December 30, 202...
+2026-12-31 15:01:42,772 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:01:46,050 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Stock Is Having Its Worst Year Since 2015, Even as a Tec
+2026-12-31 15:01:46,050 [INFO] LLM extracted 1 deals | NRG Stock Is Having Its Worst Year Since 2015, Eve
+2026-12-31 15:01:46,052 [INFO] Non-electricity energy deal — skipping: NRG Stock Is Having Its Worst Year Since 2015, Even as a Tec
+2026-12-31 15:01:46,052 [INFO] ------- Processing article n. 2: Solar Yearbook 2026: Spain’s solar market hits a turning point - pv magazine Glo -------
+2026-12-31 15:01:46,509 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkw3dXJtT296Q2lLYUpjckdHZ3FnYmVQSC1sNFI3blVKekpXd2dhQWlUOGNqbFFZekgyeWptdFozb1N4SG94a2NVLW5oa0dLU1F2eWswb0xzUWYydnF6VUFaeEJ1MFRvcElsYm5RQlluZ3JiTnpxX1lzcFVfQUdXQ3FzNS1WNzhoakloRlJIRFk1aVc0b1NWQzlYSzQzQWZDamc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-31 15:01:46,509 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkw3dXJtT296Q2lLYUpjckdHZ3FnYmVQSC1sNFI3blVKekp
+2026-12-31 15:01:46,509 [INFO] URL: https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkw3dXJtT296Q2lLYUpjckdHZ3FnYmVQSC1sNFI3blVKekpXd2dhQWlUOGNqbFFZekgyeWptdFozb1N4SG94a2NVLW5oa0dLU1F2eWswb0xzUWYydnF6VUFaeEJ1MFRvcElsYm5RQlluZ3JiTnpxX1lzcFVfQUdXQ3FzNS1WNzhoakloRlJIRFk1aVc0b1NWQzlYSzQzQWZDamc?oc=5
+2026-12-31 15:01:46,779 [WARNING] discarding data: https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkw3dXJtT296Q2lLYUpjckdHZ3FnYmVQSC1sNFI3blVKekpXd2dhQWlUOGNqbFFZekgyeWptdFozb1N4SG94a2NVLW5oa0dLU1F2eWswb0xzUWYydnF6VUFaeEJ1MFRvcElsYm5RQlluZ3JiTnpxX1lzcFVfQUdXQ3FzNS1WNzhoakloRlJIRFk1aVc0b1NWQzlYSzQzQWZDamc?oc=5
+2026-12-31 15:01:46,779 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkw3dXJtT296Q2lLYUpjckdHZ3F
+2026-12-31 15:01:46,779 [INFO] Text length: 179 chars | source: fallback
+2026-12-31 15:01:46,779 [INFO] Text preview: Solar Yearbook 2026: Spain’s solar market hits a turning point - pv magazine Global
+
+Solar Yearbook 2026: Spain’s solar market hits a turning point &nbsp;&nbsp; pv magazine Global...
+2026-12-31 15:01:46,779 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:02:00,657 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Yearbook 2026: Spain’s solar market hits a turning poi
+2026-12-31 15:02:00,658 [INFO] LLM extracted 1 deals | Solar Yearbook 2026: Spain’s solar market hits a t
+2026-12-31 15:02:00,659 [INFO] Not a signed deal — skipping: Solar Yearbook 2026: Spain’s solar market hits a turning poi
+2026-12-31 15:02:00,659 [INFO] ------- Processing article n. 2: Two South Korean Investors Join European Energy's Winton North Solar and Battery -------
+2026-12-31 15:02:00,720 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZy15bTF3dldOVXFSVWZaVTBwSG1DY2lqemsxTEctaVlhaU9odU84a2ZITi0tWmZySUZPNkh0V2xqRl8xa0NvWHJKXzlaQTk2RXdkdG5LNTdMc2E2U01nbVM0S1YyUFdDc0pVR29pM2h6Q0xnS3E5NldxWUJyUWszb3R1MzFlSmtuR3FTeF82SkswSGhJZmlQaUpmWW9vZTBOUVh6SHo1YlA0T29aVXE5YTZ2YUZQb1FBNVQ5UFpBM3FQb3dZdlltaW5zdGNfYl8xZnNF?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:02:01,815 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:02:01,816 [INFO] Resolved Google News URL: https://constructionreviewonline.com/two-south-korean-investors-join-european-energys-winton-north-s
+2026-12-31 15:02:01,816 [INFO] URL: https://constructionreviewonline.com/two-south-korean-investors-join-european-energys-winton-north-solar-and-battery-project-in-victoria/
+2026-12-31 15:02:01,926 [INFO] Text length: 3469 chars | source: full
+2026-12-31 15:02:01,926 [INFO] Text preview: Danish developer European Energy has brought two South Korean co-investors into its Winton North solar and battery project near Glenrowan in northern Victoria, Australia. Korea Overseas Infrastructure...
+2026-12-31 15:02:01,926 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:02:16,210 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Two South Korean Investors Join European Energy's Winton Nor
+2026-12-31 15:02:16,210 [INFO] LLM extracted 3 deals | Two South Korean Investors Join European Energy's 
+2026-12-31 15:02:16,212 [INFO] Not a European deal — skipping: Amazon / European Energy (Australia, 130 MW)
+2026-12-31 15:02:16,212 [INFO] Not a European deal — skipping: Amazon / European Energy (Australia, 100 MW)
+2026-12-31 15:02:16,212 [INFO] Not a European deal — skipping: Apple / European Energy (Australia, 108 MW)
+2026-12-31 15:02:16,212 [INFO] ------- Processing article n. 2: France's 2027 budget was approved on time, a first in two years - Le Monde.fr -------
+2026-12-31 15:02:16,297 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxOeVJ0SWhVRk1ETTBUZ2RjbVZ3QjBIU0F4eUdmWE9KVDlIbWtkS09RRElSU0JYTEZhOGtONmFuZ0Q1YUMwMVdGV1BzYUFZTF8xUEdrZDNLRTRlc290Z3V3NHY5MjRjT19JQjlBYWVsb2w1T01RVUd6b0xKVHY4S3JiWFZCeEY3LWRtMFNCcU13dzYxNFcxTUZBcU1rRlh4Y1RKNWRNWl93WDB1MUFkVGVhNU1GSy12OW1MaEJpSHB5U1Vkc1R5cDc5U2tjaw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:02:17,392 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:02:17,393 [INFO] Resolved Google News URL: https://www.lemonde.fr/en/politics/article/2026/12/31/france-s-2027-budget-was-approved-on-time-a-fi
+2026-12-31 15:02:17,393 [INFO] URL: https://www.lemonde.fr/en/politics/article/2026/12/31/france-s-2027-budget-was-approved-on-time-a-first-in-two-years_6816831_5.html
+2026-12-31 15:02:17,502 [INFO] Full text skipped (status 402): https://www.lemonde.fr/en/politics/article/2026/12/31/france-s-2027-budget-was-a
+2026-12-31 15:02:17,502 [INFO] Text length: 167 chars | source: fallback
+2026-12-31 15:02:17,502 [INFO] Text preview: France's 2027 budget was approved on time, a first in two years - Le Monde.fr
+
+France's 2027 budget was approved on time, a first in two years &nbsp;&nbsp; Le Monde.fr...
+2026-12-31 15:02:17,502 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:02:30,618 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: France's 2027 budget was approved on time, a first in two ye
+2026-12-31 15:02:30,619 [INFO] LLM extracted 1 deals | France's 2027 budget was approved on time, a first
+2026-12-31 15:02:30,623 [INFO] Not a signed deal — skipping: France's 2027 budget was approved on time, a first in two ye
+2026-12-31 15:02:30,623 [INFO] ------- Processing article n. 2: Solar Panels: Which Power Purchase Agreements Will End in 2027? - Idéal Investis -------
+2026-12-31 15:02:30,687 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVFtZjJjNzhwc29XWmpWdmNhbGFscTlGMGwxX0hEOUtjRzNtOG1sTzl0cjc5NE1CUldlT1NwQk1mMWZqVkRoZUhTYlhFNU5tendPbldjSnAyQXU1ZlZkOXhTaUo5dTRQTmQxeUNNbmk4VjVDUldRZzhEUF9BOUJpWTJ1NVFpMGdpT3NDaGlwVE5pa2dEZnBJOW45cWhvTEhWNTliamszd2pmeWpYb09FN2RRUDlodlZjT2tqRTVR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:02:31,780 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:02:31,780 [INFO] Resolved Google News URL: https://www.ideal-investisseur.fr/en/investments/solar-panels-which-power-purchase-agreements-will-e
+2026-12-31 15:02:31,780 [INFO] URL: https://www.ideal-investisseur.fr/en/investments/solar-panels-which-power-purchase-agreements-will-end-in-2027-34372.html
+2026-12-31 15:02:32,435 [INFO] Text length: 3808 chars | source: full
+2026-12-31 15:02:32,436 [INFO] Text preview: The guaranteed tariff for certain solar installations will end before the contract's scheduled expiration. Article 165 of the Finance Act for 2027, published in the Official Journal on December 31, 20...
+2026-12-31 15:02:32,436 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:02:45,588 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Panels: Which Power Purchase Agreements Will End in 20
+2026-12-31 15:02:45,588 [INFO] LLM extracted 1 deals | Solar Panels: Which Power Purchase Agreements Will
+2026-12-31 15:02:45,590 [INFO] Not a signed deal — skipping: Solar Panels: Which Power Purchase Agreements Will End in 20
+2026-12-31 15:02:45,590 [INFO] ------- Processing article n. 2: Enlight Buys Romania’s South Wind Project From OX2 - StockTitan -------
+2026-12-31 15:02:45,658 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVmxSa04tVEVVaDN0ZzBnZks1OXZzOEY3YV9BeTZoZ1JhNkJ4TWhiZTBUUTNDV181QmhxU2g5WDQ5OEtLZkIwVzFoY0RiM1YtdEZxWnEzaDBZQmdLQjVVX2lucGZYU3BHMWNjbGdHdjVwQ1BSRk96ekx5MlB6elA1ak5odXZseWx6TXBTM0FmYW9YZVFJRjhyY1hxV0t1Wk1vcDBPY3BVNWxGV0E?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:02:46,747 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:02:46,747 [INFO] Resolved Google News URL: https://www.stocktitan.net/news/ENLT/enlight-acquires-300-mw-wind-project-in-romania-from-e0612cbaya
+2026-12-31 15:02:46,747 [INFO] URL: https://www.stocktitan.net/news/ENLT/enlight-acquires-300-mw-wind-project-in-romania-from-e0612cbayaoo.html
+2026-12-31 15:02:46,883 [INFO] Text length: 298 chars | source: full
+2026-12-31 15:02:46,883 [INFO] Text preview: Opening the page
+One moment while we check your browser.
+This browser was refused. If you think this is a mistake, sign in or write to us and quote reference
+One moment while we check your browser.
+Th...
+2026-12-31 15:02:46,883 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:03:00,689 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Enlight Buys Romania’s South Wind Project From OX2 - StockTi
+2026-12-31 15:03:00,689 [INFO] LLM extracted 1 deals | Enlight Buys Romania’s South Wind Project From OX2
+2026-12-31 15:03:00,690 [INFO] Not a signed deal — skipping: Enlight Buys Romania’s South Wind Project From OX2 - StockTi
+2026-12-31 15:03:00,691 [INFO] ------- Processing article n. 2: Acwa and Italy's CDP line up to EUR150 million for Mauritania - energynews.pro -------
+2026-12-31 15:03:00,755 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2pkV0xFNUJSZWMtU1QwVmhkb2t1V3ZmM0JqdzZCV1JlUW9LRUF2eTdUOGg3dHdOR3NrNnl4V1pOQ3g5MndyaHRjb0tCUXBuT2JESXNKWnFSazZuVWNPRDRzMEFTWDZCdWpBQTc5blJsSl9MamVpRGtnZEhUeU9PSkdzZFFLNXVENUNn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:03:01,856 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:03:01,857 [INFO] Resolved Google News URL: https://energynews.pro/acwa-and-italys-cdp-line-up-to-eur150-million-for-mauritania
+2026-12-31 15:03:01,857 [INFO] URL: https://energynews.pro/acwa-and-italys-cdp-line-up-to-eur150-million-for-mauritania
+2026-12-31 15:03:02,041 [WARNING] discarding data: https://energynews.pro/acwa-and-italys-cdp-line-up-to-eur150-million-for-mauritania
+2026-12-31 15:03:02,041 [INFO] Full text extraction empty: https://energynews.pro/acwa-and-italys-cdp-line-up-to-eur150-million-for-maurita
+2026-12-31 15:03:02,041 [INFO] Text length: 169 chars | source: fallback
+2026-12-31 15:03:02,041 [INFO] Text preview: Acwa and Italy's CDP line up to EUR150 million for Mauritania - energynews.pro
+
+Acwa and Italy's CDP line up to EUR150 million for Mauritania &nbsp;&nbsp; energynews.pro...
+2026-12-31 15:03:02,041 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:03:15,649 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Acwa and Italy's CDP line up to EUR150 million for Mauritani
+2026-12-31 15:03:15,650 [INFO] LLM extracted 1 deals | Acwa and Italy's CDP line up to EUR150 million for
+2026-12-31 15:03:15,651 [INFO] Not a signed deal — skipping: Acwa and Italy's CDP line up to EUR150 million for Mauritani
+2026-12-31 15:03:15,651 [INFO] ------- Processing article n. 2: NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 Dec 2026 - Admirals -------
+2026-12-31 15:03:15,710 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxNR21RV1NkVGhfU3ZCWFJfNm10U3dpLTJNdkpNUTNuZ1RDZXJKTUt3T1hmajVXT1g4NlFJY2Y5QTBJYmxTR1ZiNjlRdGdpbjNGdkxidXR6UFJ5YkRIVVJFd1dLTlZxZEhiNVRJdHFnX0ZXMlNsSXhPMWRkNlpRenFnbThMUXFtNkZESGhzeGhOQ1dOZm1RLUZqUTB3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:03:16,803 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:03:16,804 [INFO] Resolved Google News URL: https://admiralmarkets.com/analytics/traders-blog/nrg-energy-ai-power-deal-texas-december-2026
+2026-12-31 15:03:16,804 [INFO] URL: https://admiralmarkets.com/analytics/traders-blog/nrg-energy-ai-power-deal-texas-december-2026
+2026-12-31 15:03:16,869 [INFO] Full text skipped (status 403): https://admiralmarkets.com/analytics/traders-blog/nrg-energy-ai-power-deal-texas
+2026-12-31 15:03:16,869 [INFO] Text length: 149 chars | source: fallback
+2026-12-31 15:03:16,869 [INFO] Text preview: NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 Dec 2026 - Admirals
+
+NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 Dec 2026 &nbsp;&nbsp; Admirals...
+2026-12-31 15:03:16,869 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:03:30,534 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 Dec 2026 - 
+2026-12-31 15:03:30,534 [INFO] LLM extracted 1 deals | NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 D
+2026-12-31 15:03:30,536 [INFO] Not a signed deal — skipping: NRG Energy AI Power Deal: $3.2bn Texas Plant, 30 Dec 2026 - 
+2026-12-31 15:03:30,536 [INFO] ------- Processing article n. 2: Energy markets in 2026: supply crisis and Azerbaijan's new projects - Report.az -------
+2026-12-31 15:03:30,621 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgFBVV95cUxQUy16Q21aMWFQOWFzbnRZMWd1cngtTTRFXzBnZ0g0dmprMDBMamxjQllRdHN4UUJhaERxaVNVa280NGptaHRHeWFZWl9zdlVUN1dNWWZtTjFZTHVZOElJd2JETjdYY1lzWU1SbFlZeGxrMGFINl9yUDlOU3JOX2ROV0dydUlSU2VBLVlHUFBndVk3MUZ3a2MxaUhR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:03:31,710 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:03:31,711 [INFO] Resolved Google News URL: https://report.az/en/energy/energy-markets-in-2026-supply-crisis-and-azerbaijan-s-new-projects
+2026-12-31 15:03:31,711 [INFO] URL: https://report.az/en/energy/energy-markets-in-2026-supply-crisis-and-azerbaijan-s-new-projects
+2026-12-31 15:03:31,843 [INFO] Full text skipped (status 403): https://report.az/en/energy/energy-markets-in-2026-supply-crisis-and-azerbaijan-
+2026-12-31 15:03:31,844 [INFO] Text length: 171 chars | source: fallback
+2026-12-31 15:03:31,844 [INFO] Text preview: Energy markets in 2026: supply crisis and Azerbaijan's new projects - Report.az
+
+Energy markets in 2026: supply crisis and Azerbaijan's new projects &nbsp;&nbsp; Report.az...
+2026-12-31 15:03:31,844 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:03:45,550 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energy markets in 2026: supply crisis and Azerbaijan's new p
+2026-12-31 15:03:45,551 [INFO] LLM extracted 1 deals | Energy markets in 2026: supply crisis and Azerbaij
+2026-12-31 15:03:45,552 [INFO] Not a signed deal — skipping: Energy markets in 2026: supply crisis and Azerbaijan's new p
+2026-12-31 15:03:45,552 [INFO] ------- Processing article n. 2: Discoms ink pact with Singareni for 800 MW power - The Times of India -------
+2026-12-31 15:03:45,619 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd3dEWnhkT3ZPNHhMa3VQeXdqRjFaVExUYTF3alJyMWlad2pXWU5Pd0RIaTVGeXM0Y1p1bl9kazlyTFp3dmhVN09HRy0xMzFJczhQLVJfWGVzVldvWGY3MTdEMUg0V0docFdIQmVKaEFPVzVHa3dZX2VISE9VbTFtSmQ1TXNvZmNjUjl6d3IxS2dQZVo2VnFtbnF6NmlmRksxenZsLWZEV2lZYmFya3FpZ2NfSTlXZmZsdENZSVNpd2lLdzDSAcgBQVVfeXFMUGZwcWtjWjFnMkplQ2hDU3hHaVlUa3ZXeGVzV0JaVWRoQ3F4RGZLVlNHZTIwZF9SYW9CTWhNakxFVWJzQlJ2ZU1jSHNYR0dTRXNvYjVOV19pZmJBQ1hZd01UdEM4WVRpYk9jN1lQNGY1VHVoRjU1S0t0RVBmeFB4UHlJNHRnYWIwSWl0SEhxcldldTM1STRRSVpLZkN2QkFfd1lENFpUYW5Za1VpR09Ra1BNdkZiSTVPR1U3NkhXclBwcWZNU3hPeXA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:03:46,726 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:03:46,727 [INFO] Resolved Google News URL: https://timesofindia.indiatimes.com/city/hyderabad/discoms-ink-pact-with-singareni-for-800-mw-power/
+2026-12-31 15:03:46,727 [INFO] URL: https://timesofindia.indiatimes.com/city/hyderabad/discoms-ink-pact-with-singareni-for-800-mw-power/articleshow/137203580.cms
+2026-12-31 15:03:46,807 [INFO] Full text skipped (status 403): https://timesofindia.indiatimes.com/city/hyderabad/discoms-ink-pact-with-singare
+2026-12-31 15:03:46,807 [INFO] Text length: 151 chars | source: fallback
+2026-12-31 15:03:46,807 [INFO] Text preview: Discoms ink pact with Singareni for 800 MW power - The Times of India
+
+Discoms ink pact with Singareni for 800 MW power &nbsp;&nbsp; The Times of India...
+2026-12-31 15:03:46,807 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:04:00,808 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Discoms ink pact with Singareni for 800 MW power - The Times
+2026-12-31 15:04:00,808 [INFO] LLM extracted 1 deals | Discoms ink pact with Singareni for 800 MW power -
+2026-12-31 15:04:00,810 [INFO] Not a European deal — skipping: Discoms (Indian distribution companies) / Singareni (India, 800 MW)
+2026-12-31 15:04:00,810 [INFO] ------- Processing article n. 2: OX2 sells 300 MW Romanian onshore wind project to Enlight - energynews.pro -------
+2026-12-31 15:04:00,873 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMihwFBVV95cUxPWV83WW9DVkJDeUxPQjg1cURTV0E4NTVqVlUtd3pUZy1rb3Z3RFdyUXRoV2c0am5HQ1lfSjl2Rml6SW9rcWZTZGdUbnRTWnJ4TF84a1hnRFp5TGpTekxqLWVBTHJ2NTdJVjNSeTM1UXNLd1ZHNldUWjdJeHBlVVNXamZ5a0x0ZlE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:04:01,969 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:04:01,970 [INFO] Resolved Google News URL: https://energynews.pro/ox2-sells-300-mw-romanian-onshore-wind-project-to-enlight
+2026-12-31 15:04:01,970 [INFO] URL: https://energynews.pro/ox2-sells-300-mw-romanian-onshore-wind-project-to-enlight
+2026-12-31 15:04:02,094 [WARNING] discarding data: https://energynews.pro/ox2-sells-300-mw-romanian-onshore-wind-project-to-enlight
+2026-12-31 15:04:02,095 [INFO] Full text extraction empty: https://energynews.pro/ox2-sells-300-mw-romanian-onshore-wind-project-to-enlight
+2026-12-31 15:04:02,095 [INFO] Text length: 161 chars | source: fallback
+2026-12-31 15:04:02,095 [INFO] Text preview: OX2 sells 300 MW Romanian onshore wind project to Enlight - energynews.pro
+
+OX2 sells 300 MW Romanian onshore wind project to Enlight &nbsp;&nbsp; energynews.pro...
+2026-12-31 15:04:02,095 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:04:15,583 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: OX2 sells 300 MW Romanian onshore wind project to Enlight - 
+2026-12-31 15:04:15,583 [INFO] LLM extracted 1 deals | OX2 sells 300 MW Romanian onshore wind project to 
+2026-12-31 15:04:15,585 [INFO] Not a signed deal — skipping: OX2 sells 300 MW Romanian onshore wind project to Enlight - 
+2026-12-31 15:04:15,585 [INFO] ------- Processing article n. 2: European Energy brings Korean partners into 130-MW Aussie hybrid - Renewables No -------
+2026-12-31 15:04:15,643 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVMyejV4QkNkWG84c002ekdFNTRINS1UdnR0OFFIdERmbTE0NGxob3cybU5sVUxJN0w0cG9pMlBJRTRuU19vcmF1SUtNMk1rMVZyT05jMmxOak9xN08tbHB6QS1FUkZFMzJIYkZDZngtX2J4bmZtcGJ1dC1UbmxmQzhqWDRNdWs5QnhHa0xVbjlqb1plUXFRbVlmTlVLNEJjbTMyLWRPZw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:04:16,748 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:04:16,749 [INFO] Resolved Google News URL: https://renewablesnow.com/news/european-energy-brings-korean-partners-into-130-mw-aussie-hybrid-1307
+2026-12-31 15:04:16,749 [INFO] URL: https://renewablesnow.com/news/european-energy-brings-korean-partners-into-130-mw-aussie-hybrid-1307673/
+2026-12-31 15:04:16,826 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/european-energy-brings-korean-partners-into-130-m
+2026-12-31 15:04:16,826 [INFO] Text length: 175 chars | source: fallback
+2026-12-31 15:04:16,826 [INFO] Text preview: European Energy brings Korean partners into 130-MW Aussie hybrid - Renewables Now
+
+European Energy brings Korean partners into 130-MW Aussie hybrid &nbsp;&nbsp; Renewables Now...
+2026-12-31 15:04:16,826 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:04:30,576 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: European Energy brings Korean partners into 130-MW Aussie hy
+2026-12-31 15:04:30,577 [INFO] LLM extracted 1 deals | European Energy brings Korean partners into 130-MW
+2026-12-31 15:04:30,578 [INFO] Not a signed deal — skipping: European Energy brings Korean partners into 130-MW Aussie hy
+2026-12-31 15:04:30,578 [INFO] ------- Processing article n. 2: Energy trading platform Enmacc pulls in EUR 75m in fresh funds - Renewables Now -------
+2026-12-31 15:04:30,641 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxPeW41Z3g4elE0SV9yaW9ucG5aTk5IcUJrczlqSEZUN2hWSzlfNWE5c1VwbndLdXBqdmhJZDJTRS1reTBwVTJDOVFkNVNHSjhtMVpPMU1qOE8wTWxxb093MFJOWTZlVTQ1WVdZQXdFVUgzTWdLYi1GQ0tIZzZiSDk1VkMtejNJN0k5WWpva3RlTW1MZkxwLVA0THAwYnVZQldHaGVDSw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:04:31,757 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:04:31,758 [INFO] Resolved Google News URL: https://renewablesnow.com/news/energy-trading-platform-enmacc-pulls-in-eur-75m-in-fresh-funds-130766
+2026-12-31 15:04:31,758 [INFO] URL: https://renewablesnow.com/news/energy-trading-platform-enmacc-pulls-in-eur-75m-in-fresh-funds-1307665/
+2026-12-31 15:04:31,799 [INFO] Full text skipped (status 403): https://renewablesnow.com/news/energy-trading-platform-enmacc-pulls-in-eur-75m-i
+2026-12-31 15:04:31,799 [INFO] Text length: 171 chars | source: fallback
+2026-12-31 15:04:31,799 [INFO] Text preview: Energy trading platform Enmacc pulls in EUR 75m in fresh funds - Renewables Now
+
+Energy trading platform Enmacc pulls in EUR 75m in fresh funds &nbsp;&nbsp; Renewables Now...
+2026-12-31 15:04:31,800 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:04:45,642 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Energy trading platform Enmacc pulls in EUR 75m in fresh fun
+2026-12-31 15:04:45,642 [INFO] LLM extracted 1 deals | Energy trading platform Enmacc pulls in EUR 75m in
+2026-12-31 15:04:45,643 [INFO] Not a signed deal — skipping: Energy trading platform Enmacc pulls in EUR 75m in fresh fun
+2026-12-31 15:04:45,643 [INFO] ------- Processing article n. 2: Xcel Energy unterzeichnet 20-jährigen Stromliefervertrag für ein Rechenzentrum u -------
+2026-12-31 15:04:45,708 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMid0FVX3lxTE9xVEJKa0NRcGdFLVR3cExnMTEyMU9KYVdjal9oSGRncnFtU0JQMkE5V0QwWEdwWFVHWVJHdXVvR3lfM1M2VncxSE9adVhqR3pOT3pma1IyemJxSTN5NjI5UmFmdmxOS1ZvZl9kVFBxNkpYdVQ3aWNz?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:04:46,796 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:04:46,797 [INFO] Resolved Google News URL: https://de.tradingview.com/news/reuters.com,2026:newsml_L8N4860EN:0/
+2026-12-31 15:04:46,797 [INFO] URL: https://de.tradingview.com/news/reuters.com,2026:newsml_L8N4860EN:0/
+2026-12-31 15:04:47,031 [INFO] Text length: 285 chars | source: full
+2026-12-31 15:04:47,031 [INFO] Text preview: Xcel Energy unterzeichnet 20-jährigen Stromliefervertrag für ein Rechenzentrum und plant Investition in Höhe von 8 Milliarden Dollar
+Den vollständigen Artikel lesen
+Erhalten Sie einen unbegrenzten Zug...
+2026-12-31 15:04:47,031 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:05:00,699 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy unterzeichnet 20-jährigen Stromliefervertrag für
+2026-12-31 15:05:00,700 [INFO] LLM extracted 1 deals | Xcel Energy unterzeichnet 20-jährigen Stromlieferv
+2026-12-31 15:05:00,701 [INFO] Non-electricity energy deal — skipping: Xcel Energy unterzeichnet 20-jährigen Stromliefervertrag für
+2026-12-31 15:05:00,701 [INFO] ------- Processing article n. 2: Xcel Energy unterzeichnet Stromliefervertrag für Rechenzentrum über 20 Jahre und -------
+2026-12-31 15:05:01,202 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFVLSjRBZHdxMlN4WWppaHBGcmlxeFQ4cm03ZjY2Zkk2MmlZWHR3RmVrMlUzZTVCN0pjakFTYjYyMWR1RTBqbTY4MGFMSDJPbk1BbE9obzhRTENYQ2lMZE10OG4yc1NDdWRVSEtNWUMxQmNRWDNyQ1lEcDNsaHM1SE9Nd1ZxVjZKRUVreTlfVnpIT3cwWG1FYXFPVmJOMmxDOHFfWHM0ZklJcUV0UUxYLXVPRUp5Z3RnTTgtaEotR2k0N3BhLVRiUUlENTVQS2lfVEN1VzZXUFBIM1RPcWlHMGpNd0padkdrRksyMnJWM1NYaEVHV2lYMTBRR0U?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 429 Too Many Requests"
+2026-12-31 15:05:01,202 [WARNING] URL decoding failed: Failed to fetch data attributes from Google News. | https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFVLSjRBZHdxMlN4WWppaHBGcmlxeFQ4cm03ZjY2Zkk2Mml
+2026-12-31 15:05:01,202 [INFO] URL: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFVLSjRBZHdxMlN4WWppaHBGcmlxeFQ4cm03ZjY2Zkk2MmlZWHR3RmVrMlUzZTVCN0pjakFTYjYyMWR1RTBqbTY4MGFMSDJPbk1BbE9obzhRTENYQ2lMZE10OG4yc1NDdWRVSEtNWUMxQmNRWDNyQ1lEcDNsaHM1SE9Nd1ZxVjZKRUVreTlfVnpIT3cwWG1FYXFPVmJOMmxDOHFfWHM0ZklJcUV0UUxYLXVPRUp5Z3RnTTgtaEotR2k0N3BhLVRiUUlENTVQS2lfVEN1VzZXUFBIM1RPcWlHMGpNd0padkdrRksyMnJWM1NYaEVHV2lYMTBRR0U?oc=5
+2026-12-31 15:05:01,396 [WARNING] discarding data: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFVLSjRBZHdxMlN4WWppaHBGcmlxeFQ4cm03ZjY2Zkk2MmlZWHR3RmVrMlUzZTVCN0pjakFTYjYyMWR1RTBqbTY4MGFMSDJPbk1BbE9obzhRTENYQ2lMZE10OG4yc1NDdWRVSEtNWUMxQmNRWDNyQ1lEcDNsaHM1SE9Nd1ZxVjZKRUVreTlfVnpIT3cwWG1FYXFPVmJOMmxDOHFfWHM0ZklJcUV0UUxYLXVPRUp5Z3RnTTgtaEotR2k0N3BhLVRiUUlENTVQS2lfVEN1VzZXUFBIM1RPcWlHMGpNd0padkdrRksyMnJWM1NYaEVHV2lYMTBRR0U?oc=5
+2026-12-31 15:05:01,396 [INFO] Full text extraction empty: https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSFVLSjRBZHdxMlN4WWppaHBGcml
+2026-12-31 15:05:01,396 [INFO] Text length: 301 chars | source: fallback
+2026-12-31 15:05:01,396 [INFO] Text preview: Xcel Energy unterzeichnet Stromliefervertrag für Rechenzentrum über 20 Jahre und plant Investitionen von 8 Mrd. USD - MarketScreener Deutschland
+
+Xcel Energy unterzeichnet Stromliefervertrag für Reche...
+2026-12-31 15:05:01,396 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:05:15,715 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy unterzeichnet Stromliefervertrag für Rechenzentr
+2026-12-31 15:05:15,716 [INFO] LLM extracted 1 deals | Xcel Energy unterzeichnet Stromliefervertrag für R
+2026-12-31 15:05:15,717 [INFO] Not a European deal — skipping: Xcel Energy / None (United States, None MW)
+2026-12-31 15:05:15,717 [INFO] ------- Processing article n. 2: NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 30.12.2026 - Admirals -------
+2026-12-31 15:05:15,777 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjBMYTR3by1fODJqUEpxMTR0YnB3Z2pwWDBXNHhNR0RaZlpUQVowZkRxOUZmOUtuclZ6T1N4UE1uVC1FQ3FBS0lsX3VQamNkdlJaYUNxVDdFYUdiZTVWN2NKNHNPNUxWTFBHbEpBb1l4RUdOUDB0UXk0aVh3UXVVRjRuc2hsWFU4VlEwbXJEX3Z4b2xjZVd4RlE4eVZJaS14M09IWllyOVR4MHkwNDlKUA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:05:16,884 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:05:16,885 [INFO] Resolved Google News URL: https://admiralmarkets.com/de/analysen/traders-blog/nrg-energy-ki-stromvertrag-gaskraftwerk-texas-de
+2026-12-31 15:05:16,885 [INFO] URL: https://admiralmarkets.com/de/analysen/traders-blog/nrg-energy-ki-stromvertrag-gaskraftwerk-texas-dezember-2026
+2026-12-31 15:05:16,980 [INFO] Full text skipped (status 403): https://admiralmarkets.com/de/analysen/traders-blog/nrg-energy-ki-stromvertrag-g
+2026-12-31 15:05:16,980 [INFO] Text length: 153 chars | source: fallback
+2026-12-31 15:05:16,980 [INFO] Text preview: NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 30.12.2026 - Admirals
+
+NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 30.12.2026 &nbsp;&nbsp; Admirals...
+2026-12-31 15:05:16,980 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:05:30,904 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 30.12.2026 
+2026-12-31 15:05:30,904 [INFO] LLM extracted 1 deals | NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 3
+2026-12-31 15:05:30,906 [INFO] Not a signed deal — skipping: NRG: KI-Stromvertrag für 3,2-Mrd.-$-Kraftwerk am 30.12.2026 
+2026-12-31 15:05:30,906 [INFO] ------- Processing article n. 2: Schweizer Stromkonzern sichert sich spanischen Solarstrom - Energynewsmagazine -------
+2026-12-31 15:05:30,996 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3VTTERrT0ZIZlg1LW5GVk5WLXJyTC15ZlBHa3dvMTE1QmdwYVl0RkpRa3c2ajJTRnBIZ09taWJFdWdFMTZ6NXJJNWZER0dYQ2l4aWpLeXpzbmY2eFJGbVJWRGNGRGV1RUZHempzczQ5MXVKeEZUbjNZeTd2Y2phaS1xdE9NTTV1TXZWVWVXc2g2eU1fYlVRRHBKcXBKaDFWODRteUpB?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:05:32,105 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:05:32,106 [INFO] Resolved Google News URL: https://www.energynewsmagazine.at/2026/12/31/schweizer-stromkonzern-sichert-sich-spanischen-solarstr
+2026-12-31 15:05:32,106 [INFO] URL: https://www.energynewsmagazine.at/2026/12/31/schweizer-stromkonzern-sichert-sich-spanischen-solarstrom/
+2026-12-31 15:05:32,762 [INFO] Text length: 1067 chars | source: full
+2026-12-31 15:05:32,762 [INFO] Text preview: Der Schweizer Energiekonzern Axpo hat mit dem spanischen Stromproduzenten Zelestra drei Verträge über Solarenergie und Batteriespeicher in Spanien abgeschlossen. Sie umfassen 291 Megawatt Solarleistun...
+2026-12-31 15:05:32,762 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:05:46,403 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Schweizer Stromkonzern sichert sich spanischen Solarstrom - 
+2026-12-31 15:05:46,404 [INFO] LLM extracted 2 deals | Schweizer Stromkonzern sichert sich spanischen Sol
+2026-12-31 15:05:46,421 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2026-12-31 15:05:51,437 [INFO] UPDATE: Axpo / Zelestra (Spain, 152 MW) — canonical ID: 2288
+2026-12-31 15:05:56,439 [INFO] ------- Processing article n. 4: Trump unterzeichnet US-Gesetz: Mehr Gewicht für Griechenland und Zypern - GRland -------
+2026-12-31 15:05:56,514 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1RsTzRYZXFsandTd1BERk5EdGV2aGlWVngtbTNFX0hIeXRjUmxjazI1Q1RBQnR5enVfZ1k3bG1KcUprYTd3clhmSXVLVGVBSEhWUldRc213MXExaFBkV01jS182cGZfQUxTVF96R3B0VU9SZDhBa0x1cmlyQlNjZXhwZmFXNVpUdFNFMGYwbUg?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:05:57,636 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:05:57,637 [INFO] Resolved Google News URL: https://www.grland.com/de/aktuelles/us-gesetz-oestliches-mittelmeer-energiekooperation/
+2026-12-31 15:05:57,637 [INFO] URL: https://www.grland.com/de/aktuelles/us-gesetz-oestliches-mittelmeer-energiekooperation/
+2026-12-31 15:05:58,258 [INFO] Text length: 3994 chars | source: full
+2026-12-31 15:05:58,258 [INFO] Text preview: Griechenland – Die USA wollen ihre Zusammenarbeit mit Griechenland und Zypern in der Energie- und Verteidigungspolitik ausbauen. US-Präsident Donald Trump hat den Eastern Mediterranean Gateway Act unt...
+2026-12-31 15:05:58,258 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:06:00,411 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Trump unterzeichnet US-Gesetz: Mehr Gewicht für Griechenland
+2026-12-31 15:06:00,411 [INFO] LLM extracted 1 deals | Trump unterzeichnet US-Gesetz: Mehr Gewicht für Gr
+2026-12-31 15:06:00,412 [INFO] Not a signed deal — skipping: Trump unterzeichnet US-Gesetz: Mehr Gewicht für Griechenland
+2026-12-31 15:06:00,412 [INFO] ------- Processing article n. 4: Les contrats solaires signés de 2006 à 2010 s'arrêteront en 2027, le Conseil con -------
+2026-12-31 15:06:00,476 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDFFaDJud3BwOUxqaDBRdFo5a01TTlNqSHlfdk9qYUVRZzhrRUF4V0ZRWG5VSDJaemVZd002aGVOaWxzYWJ1Unkxb3BRZHJHV2RhYW5icWJ4dnFYRkpyUTN6UTBzalhUSjQ1TER2RmJsanp1LTcwV05ncDM0bmZWN0RiaDUyRTBDc2prRFV5LVNQSmIyeXdVMHZPRHc0ZzRSeDI2aU1iYkhhLXkzelVYMF93cEdSdE5VYm15QTFR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:06:01,575 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:06:01,575 [INFO] Resolved Google News URL: https://www.jechange.fr/energie/electricite/news/contrats-solaires-2006-2010-resilies-2027-conseil-c
+2026-12-31 15:06:01,575 [INFO] URL: https://www.jechange.fr/energie/electricite/news/contrats-solaires-2006-2010-resilies-2027-conseil-constitutionnel-valide
+2026-12-31 15:06:01,691 [INFO] Text length: 5091 chars | source: full
+2026-12-31 15:06:01,691 [INFO] Text preview: Les toitures de particuliers sont concernées le 1er novembre 2027
+Ces contrats de 20 ans garantissaient un prix d'achat fixé par l'État, bien au-dessus de celui du marché. Ils s'arrêteront en 3 étapes...
+2026-12-31 15:06:01,691 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:06:15,669 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Les contrats solaires signés de 2006 à 2010 s'arrêteront en 
+2026-12-31 15:06:15,669 [INFO] LLM extracted 1 deals | Les contrats solaires signés de 2006 à 2010 s'arrê
+2026-12-31 15:06:15,671 [INFO] Not a signed deal — skipping: Les contrats solaires signés de 2006 à 2010 s'arrêteront en 
+2026-12-31 15:06:15,671 [INFO] ------- Processing article n. 4: Acwa et l'italien CDP préparent jusqu'à 150 millions d'euros pour la Mauritanie  -------
+2026-12-31 15:06:15,730 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxOWmhhV3o3MGlKN1hTS3NDc2FVNjJCMEtLUkNEalRjX2p5aHgyME1sVWhrRUplZzgxWHVMMkVVbi02bXU1VEZxWDIwbDNzU3BUVUVLUUZSa3FXQ1ZPQUk2LXp2SmtFVjdqV0NDUWstcENfVF9oajFSS1pCaURNZEVRb2Vwb0c2QWVEM0hBbndiVlEtak94QzhOcFR2Vk1WVm1jYVppOQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:06:16,818 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:06:16,819 [INFO] Resolved Google News URL: https://energynews.pro/fr/acwa-et-litalien-cdp-preparent-jusqua-150-millions-deuros-pour-la-mauritan
+2026-12-31 15:06:16,819 [INFO] URL: https://energynews.pro/fr/acwa-et-litalien-cdp-preparent-jusqua-150-millions-deuros-pour-la-mauritanie
+2026-12-31 15:06:16,960 [WARNING] discarding data: https://energynews.pro/fr/acwa-et-litalien-cdp-preparent-jusqua-150-millions-deuros-pour-la-mauritanie
+2026-12-31 15:06:16,961 [INFO] Full text extraction empty: https://energynews.pro/fr/acwa-et-litalien-cdp-preparent-jusqua-150-millions-deu
+2026-12-31 15:06:16,961 [INFO] Text length: 205 chars | source: fallback
+2026-12-31 15:06:16,961 [INFO] Text preview: Acwa et l'italien CDP préparent jusqu'à 150 millions d'euros pour la Mauritanie - energynews.pro
+
+Acwa et l'italien CDP préparent jusqu'à 150 millions d'euros pour la Mauritanie &nbsp;&nbsp; energynew...
+2026-12-31 15:06:16,961 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:06:30,560 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Acwa et l'italien CDP préparent jusqu'à 150 millions d'euros
+2026-12-31 15:06:30,561 [INFO] LLM extracted 1 deals | Acwa et l'italien CDP préparent jusqu'à 150 millio
+2026-12-31 15:06:30,562 [INFO] Not a signed deal — skipping: Acwa et l'italien CDP préparent jusqu'à 150 millions d'euros
+2026-12-31 15:06:30,563 [INFO] ------- Processing article n. 4: NRG Energy : contrat IA et centrale de 3,2 Md$, 30/12/2026 - Admirals -------
+2026-12-31 15:06:30,633 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXJIUFVGakxsUmZ5RFhsMWRRX3U2U3ppLUo5Tk84S2d1Vmt1aEpTLXFXOU9SZVNsUTM3XzBmSUJNaXVuUExkZTJ3TzFPUE1kSFdRSW9xLXE3SEdpc2xxMW9GandRS19sOXZKRjY0NUN6QUU1eXlsWmF0WFlkNG5rc2JoSERHSHFWZXlPbnVaVHdYOWUwNWJjdzNNVHZneHRreU5hQndhdjlLYU9vRUh3?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:06:31,729 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:06:31,729 [INFO] Resolved Google News URL: https://admiralmarkets.com/fr/analyses/actualite-marches/nrg-energy-contrat-electricite-ia-texas-dec
+2026-12-31 15:06:31,729 [INFO] URL: https://admiralmarkets.com/fr/analyses/actualite-marches/nrg-energy-contrat-electricite-ia-texas-decembre-2026
+2026-12-31 15:06:31,815 [INFO] Full text skipped (status 403): https://admiralmarkets.com/fr/analyses/actualite-marches/nrg-energy-contrat-elec
+2026-12-31 15:06:31,815 [INFO] Text length: 151 chars | source: fallback
+2026-12-31 15:06:31,815 [INFO] Text preview: NRG Energy : contrat IA et centrale de 3,2 Md$, 30/12/2026 - Admirals
+
+NRG Energy : contrat IA et centrale de 3,2 Md$, 30/12/2026 &nbsp;&nbsp; Admirals...
+2026-12-31 15:06:31,815 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:06:45,503 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NRG Energy : contrat IA et centrale de 3,2 Md$, 30/12/2026 -
+2026-12-31 15:06:45,503 [INFO] LLM extracted 1 deals | NRG Energy : contrat IA et centrale de 3,2 Md$, 30
+2026-12-31 15:06:45,505 [INFO] Not a signed deal — skipping: NRG Energy : contrat IA et centrale de 3,2 Md$, 30/12/2026 -
+2026-12-31 15:06:45,505 [INFO] ------- Processing article n. 4: Contrats d’achat d’électricité photovoltaïque « S06-S10 » : le Conseil constitut -------
+2026-12-31 15:06:45,589 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimgJBVV95cUxPOG50THZxdUlIODJ3akxuQTNuMG56MHNRUXJicURKcWlzeHVPcWdCOXEwTHF6Tklxdk9URER1eEZxcUNTQnQ0LWdKbkhPdDFkWUpZTGhJTmpReXZaVmczVzV6WWtKdkpubHJYWWg4WTBlRXhaQ2xZc3JEay1DcWR6ekJLZ0xkN0k1cWs4VXlySk4ySk5nSWFFYlFKc1BIVjBJS2puRGJyRm1YVlJVS2FBTFo0SnJCT2x0dEtYTW4zNXJMTWRWaXVDcllmdEw3QkVnSlQ3VE5qRC1HRnBIMkVNdUQ1M29OVnBPZHJQd3ZkZ2VuaW41VnplY01UeVViQmp4Zl9BbVl3Z2tDLUNCVmRVSW9wRDVORlNjVUE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:06:46,681 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:06:46,682 [INFO] Resolved Google News URL: https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-consei
+2026-12-31 15:06:46,682 [INFO] URL: https://www.gossement-avocats.com/blog/contrats-dachat-delectricite-photovoltaique-s06-s10-le-conseil-constitutionnel-valide-leur-resiliation-et-la-loi-de-finances-pour-2027-est-publiee-que/
+2026-12-31 15:06:46,938 [INFO] Text length: 23913 chars | source: full
+2026-12-31 15:06:46,938 [INFO] Text preview: En bref
+Contrats d’achat d’électricité photovoltaïque « S06-S10 » : le Conseil constitutionnel valide leur résiliation et la loi de finances pour 2027 est publiée. Quelles suites à lui donner par les ...
+2026-12-31 15:06:46,939 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:07:00,507 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Contrats d’achat d’électricité photovoltaïque « S06-S10 » : 
+2026-12-31 15:07:00,507 [INFO] LLM extracted 1 deals | Contrats d’achat d’électricité photovoltaïque « S0
+2026-12-31 15:07:00,509 [INFO] Not a signed deal — skipping: Contrats d’achat d’électricité photovoltaïque « S06-S10 » : 
+2026-12-31 15:07:00,509 [INFO] ------- Processing article n. 4: Xcel Energy signe un accord d’approvisionnement en électricité pour un centre de -------
+2026-12-31 15:07:00,569 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUXBPNmFtS0lSc1hwU2E2a19HSTdENUF2MnRtZmM3NHkxM0ZWdHROT2pFenJmNl96OHREWkpOLUVzZGgzdGxXS3FnRWZfSmNmRzY5YWVCYkRwU0ZNN05PZndJdTg4YzhWQTZGaEdNblk4MjZUTUxEMXBFVWJDb1N2aEppV0RCZWZ3SzU4UndSU0hlblZxYTdPQkowbFdYZU5kT25WeFlTci1IZGRCaWU4Y2R0ZW55amdOd01UUFc4SUlRMTVjLVV4NWRpQnhGSWpFWURhVFRVQ1pJOXhiQVN2SkxYOGd3djMxTUt5SFdudw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:07:01,677 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:07:01,677 [INFO] Resolved Google News URL: https://ch.zonebourse.com/actualite-bourse/xcel-energy-signe-un-accord-da-approvisionnement-en-elect
+2026-12-31 15:07:01,677 [INFO] URL: https://ch.zonebourse.com/actualite-bourse/xcel-energy-signe-un-accord-da-approvisionnement-en-electricite-pour-un-centre-de-donnees-da-ia-av-ce7959d9db8af224
+2026-12-31 15:07:01,802 [INFO] Full text skipped (status 403): https://ch.zonebourse.com/actualite-bourse/xcel-energy-signe-un-accord-da-approv
+2026-12-31 15:07:01,802 [INFO] Text length: 369 chars | source: fallback
+2026-12-31 15:07:01,803 [INFO] Text preview: Xcel Energy signe un accord d’approvisionnement en électricité pour un centre de données d’IA avec un hyperscaler et prévoit d’investir 8 milliards de dollars - Zonebourse Suisse
+
+Xcel Energy signe un...
+2026-12-31 15:07:01,803 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:07:15,581 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy signe un accord d’approvisionnement en électrici
+2026-12-31 15:07:15,581 [INFO] LLM extracted 1 deals | Xcel Energy signe un accord d’approvisionnement en
+2026-12-31 15:07:15,585 [INFO] Not a European deal — skipping: Xcel Energy / None (United States, None MW)
+2026-12-31 15:07:15,585 [INFO] ------- Processing article n. 4: Xcel Energy signe un accord d'approvisionnement en électricité pour un centre de -------
+2026-12-31 15:07:15,650 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi1wJBVV95cUxPNXU5OUVHZnVFamNTa0hRb0l1TTJJc1BjbHF6OU1oc1VoOE5WRXFHQkNCWHk4ZklTYVpsUXVNcXp6bXNsV29KRXZjZmZwN21PTEdvVWVUMkR4SFYxSWt6ZU4xcWFPX184YXVOQm54RGNmaEZ0dVZJRjdDVnMxbTlqSTY3MllZWlZmYnZEZWtpY05tbVJKWnBLNEE2UVkwTmV1VG5jT1Npb3dkUklrTDI2Y2NWWGlmeXdIWnBvWTVrM3pNamVCbVZxQ2w2TDc5M2xDNVRQVnM3dEtHM0JEaG4zWnV1eGl4UWJtQWZoT3JsWjFpSHZNTFVBb1RnVzBNTG1IaEhnWVQ5NTBrVm95c2VZeUppSkM0c1BkUlg2MVg2MEVyVzJOLTJvZEkxMzNpRHFKUUJWLW52MW16dEtYOTdETjZveExfRzNyUXItU1ljWmhwSHNqb3dN0gHcAkFVX3lxTE91NGdJWEhhSXo1ZGUzeVo5SkdETHcyTFBRMlk3d1NONFFwRThvWkJtOHlMX0llbEZ4a0dGNzQySEtUN3Q2VWdxSEE0VUVtQ2tDVGJMY01zb2RKaF8tdzlkUTIwem5zSzAtN3dJVi1lQ0RWOGZNSjFhYm5NcUdwOENSLWFxZFVudk44RWJjbXgzMVlyaHBleUNzUzBLS01FMWZhZTh1RWg0cS1CY1psc1RvZF9HUVhHUW9STHRPcS0wWEZOUTRSaFo0dWRIeUI3ZFpiTDlGZkZoQ0V5eDh6VGN4enhQSHJIMXl0cmRqMmVOb3dYTjMwMGQxemN2eWxNOWJuNXJDYWg2UjJtd3lQVjRCOFNkeEhXOVpjWWwxV3VaSTJ4OE95aGs1ZmVmLWRMTGxQNWlHUGttYnhuRkp1MnhQMnp4dzBaU2k4amRJRm9jOW9jbUJCeFdMMzBzRQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:07:16,765 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:07:16,765 [INFO] Resolved Google News URL: https://www.boursorama.com/bourse/actualites/xcel-energy-signe-un-accord-d-approvisionnement-en-elec
+2026-12-31 15:07:16,766 [INFO] URL: https://www.boursorama.com/bourse/actualites/xcel-energy-signe-un-accord-d-approvisionnement-en-electricite-pour-un-centre-de-donnees-d-ia-avec-un-hyperscaler-et-prevoit-d-investir-8-milliards-de-dollars-1bf0da3c91e9a354bdeb4ddd8ad323cf
+2026-12-31 15:07:17,467 [INFO] Text length: 1812 chars | source: full
+2026-12-31 15:07:17,467 [INFO] Text preview: Le fournisseur d'énergie américain Xcel Energy XEL.O a indiqué jeudi dans un document réglementaire avoir conclu un contrat de fourniture d'électricité d'une durée de 20 ans avec un hyperscaler pour u...
+2026-12-31 15:07:17,467 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:07:30,947 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy signe un accord d'approvisionnement en électrici
+2026-12-31 15:07:30,948 [INFO] LLM extracted 2 deals | Xcel Energy signe un accord d'approvisionnement en
+2026-12-31 15:07:30,949 [INFO] Not a European deal — skipping: hyperscaler (unnamed) / Xcel Energy (United States, 4400 MW)
+2026-12-31 15:07:30,949 [INFO] Not a European deal — skipping: hyperscaler (cloud and AI) / NRG Energy (United States, 1000 MW)
+2026-12-31 15:07:30,949 [INFO] ------- Processing article n. 4: Xcel Energy signe un accord de fourniture d'énergie de 20 ans pour un centre de  -------
+2026-12-31 15:07:31,014 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMidkFVX3lxTFBuT2FnMmYzN0JHRU5jdkFST0pXZExwNkRFNEVuRGxaN2JDZUdFaUFsTUd1ejhqcjU3X0FGb1BGSWdwOHhrTF9BcVlDUXh0SUR4RHVZS1JvNmF6WjgzbTQ3NE9SMjliX2tzYWNBaEM5N0ZCenZHS3c?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:07:32,116 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:07:32,117 [INFO] Resolved Google News URL: https://fr.qz.com/xcel-energy-20-year-data-center-power-deal-123126
+2026-12-31 15:07:32,117 [INFO] URL: https://fr.qz.com/xcel-energy-20-year-data-center-power-deal-123126
+2026-12-31 15:07:32,310 [INFO] Text length: 302 chars | source: full
+2026-12-31 15:07:32,310 [INFO] Text preview: Xcel Energy $XEL a révélé dans un dépôt réglementaire que ce mois-ci il a conclu un accord de service électrique de 20 ans pour alimenter le centre de données d'un hyperscaler. Le dépôt ne nomme pas l...
+2026-12-31 15:07:32,310 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:07:45,683 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy signe un accord de fourniture d'énergie de 20 an
+2026-12-31 15:07:45,683 [INFO] LLM extracted 1 deals | Xcel Energy signe un accord de fourniture d'énergi
+2026-12-31 15:07:45,685 [INFO] Not a European deal — skipping: hyperscaler (unnamed) / Xcel Energy (United States, None MW)
+2026-12-31 15:07:45,685 [INFO] ------- Processing article n. 4: La Syrie annonce la reprise des équipements endommagés à Tichrine - energynews.p -------
+2026-12-31 15:07:45,750 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilgFBVV95cUxOTlRLQW1LTVpkaWNJLU5zemx3STU1V2o3S01pSkFkdEkxVGQ5V3I0Q1R1VTBkQUJadlpvTnprUE9TOVRUOTY4VDZ2ZnRYR1pfaTJJd2c2M3ktZTBGQTg4ZzhwTjRCX0lzRXFNZHZQMVlJTXk0VElYMnB4Q21KX3ZTcTVub3Q4MUt3b19sVlRQRmZlbC13N3c?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:07:46,858 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:07:46,859 [INFO] Resolved Google News URL: https://energynews.pro/fr/la-syrie-annonce-la-reprise-des-equipements-endommages-a-tichrine
+2026-12-31 15:07:46,859 [INFO] URL: https://energynews.pro/fr/la-syrie-annonce-la-reprise-des-equipements-endommages-a-tichrine
+2026-12-31 15:07:47,032 [WARNING] discarding data: https://energynews.pro/fr/la-syrie-annonce-la-reprise-des-equipements-endommages-a-tichrine
+2026-12-31 15:07:47,033 [INFO] Full text extraction empty: https://energynews.pro/fr/la-syrie-annonce-la-reprise-des-equipements-endommages
+2026-12-31 15:07:47,033 [INFO] Text length: 177 chars | source: fallback
+2026-12-31 15:07:47,033 [INFO] Text preview: La Syrie annonce la reprise des équipements endommagés à Tichrine - energynews.pro
+
+La Syrie annonce la reprise des équipements endommagés à Tichrine &nbsp;&nbsp; energynews.pro...
+2026-12-31 15:07:47,033 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:08:00,524 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: La Syrie annonce la reprise des équipements endommagés à Tic
+2026-12-31 15:08:00,525 [INFO] LLM extracted 1 deals | La Syrie annonce la reprise des équipements endomm
+2026-12-31 15:08:00,526 [INFO] Not a signed deal — skipping: La Syrie annonce la reprise des équipements endommagés à Tic
+2026-12-31 15:08:00,526 [INFO] ------- Processing article n. 4: Xcel Energy firma un acuerdo de suministro eléctrico para un centro de datos por -------
+2026-12-31 15:08:00,580 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMibEFVX3lxTE9mMGZBOWZ3akRWZDRTdHlnbkEtc2FIX09RT0ZqUy1kNmtUWEd0aWpyZ3NScS1nWmRfR2hpajgzSVZfel8taXVsSVF1SHE4TWtLY2FXQ2h6R3ZQSWpyZ1A5UFRkWlNadHFMaEpSbA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:08:01,680 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:08:01,680 [INFO] Resolved Google News URL: https://es.tradingview.com/news/tradingview:7f2750e1d105a:0/
+2026-12-31 15:08:01,680 [INFO] URL: https://es.tradingview.com/news/tradingview:7f2750e1d105a:0/
+2026-12-31 15:08:01,999 [INFO] Text length: 954 chars | source: full
+2026-12-31 15:08:01,999 [INFO] Text preview: Xcel Energy firma un acuerdo de suministro eléctrico para un centro de datos por 20 años y prevé invertir $8 mil millones
+Xcel Energy firmó un acuerdo de suministro eléctrico por 20 años para abastece...
+2026-12-31 15:08:01,999 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:08:15,725 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy firma un acuerdo de suministro eléctrico para un
+2026-12-31 15:08:15,725 [INFO] LLM extracted 1 deals | Xcel Energy firma un acuerdo de suministro eléctri
+2026-12-31 15:08:15,727 [INFO] Not a European deal — skipping: None / Xcel Energy (United States, 4400 MW)
+2026-12-31 15:08:15,727 [INFO] ------- Processing article n. 4: Xcel Energy firma un acuerdo de 20 años para el suministro de energía a un centr -------
+2026-12-31 15:08:15,791 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMidkFVX3lxTE1acC1JclN2c2V0ZUZWX2JjVWVlNUZCUUE1UTNVSmV2eEhtRDVEc3FpcEpLOUlyTk5ZQXptSDM0dmVPS1pEcHB6V2gwMVZoMVlCUnZYaDB2TEFPM0x3bjFKNnB1cllDS3ZaTkJid0QydXdrR1BPVVE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:08:16,892 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:08:16,893 [INFO] Resolved Google News URL: https://es.qz.com/xcel-energy-20-year-data-center-power-deal-123126
+2026-12-31 15:08:16,893 [INFO] URL: https://es.qz.com/xcel-energy-20-year-data-center-power-deal-123126
+2026-12-31 15:08:17,010 [INFO] Text length: 1567 chars | source: full
+2026-12-31 15:08:17,010 [INFO] Text preview: Xcel Energy $XEL reveló en una presentación reglamentaria que este mes entró en un acuerdo de servicio eléctrico por 20 años para alimentar el centro de datos de un hiperescalador. La presentación no ...
+2026-12-31 15:08:17,010 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:08:30,871 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy firma un acuerdo de 20 años para el suministro d
+2026-12-31 15:08:30,872 [INFO] LLM extracted 1 deals | Xcel Energy firma un acuerdo de 20 años para el su
+2026-12-31 15:08:30,873 [INFO] Not a European deal — skipping: Data center operator (unnamed) / Xcel Energy (United States, 1400 MW)
+2026-12-31 15:08:30,873 [INFO] ------- Processing article n. 4: Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador para un -------
+2026-12-31 15:08:30,947 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdkl4d0F3R2d2WTRuWjFNUDg3WDAwN3hKMGFIbG9ESlZZRzBzSFFhemg4aTg5R2REcjlybkdHa2VGVFFFczc1MERmajlGUU9IMWdGbFVpV2NUWGpJWktDRE5WbmNhQVo1OWVXY1hSc081QmNzMUQya2EtRjdEOHQ3NFZ2elUtNnlUeU5TN2FoTkVIQnJIWi0zS0QtU0V4V3V0WkFVdk52T3dLem9xbE5kUlBLcG9vQjNzNFJydFVGbXNrbGZVRXM3c2Y1QjdGSDgzSnZxNDdsZEd4X3R0U0FEcGV1NVpJZ3R5VVZ4UA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:08:32,043 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:08:32,044 [INFO] Resolved Google News URL: https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetico-de-20-anos-con-un-
+2026-12-31 15:08:32,044 [INFO] URL: https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetico-de-20-anos-con-un-hiperescalador-para-un-gran-centro-de-datos-93CH-3976548
+2026-12-31 15:08:32,118 [INFO] Full text skipped (status 403): https://es.investing.com/news/sec-filings/xcel-energy-firma-un-acuerdo-energetic
+2026-12-31 15:08:32,119 [INFO] Text length: 261 chars | source: fallback
+2026-12-31 15:08:32,119 [INFO] Text preview: Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador para un gran centro de datos - Investing.com España
+
+Xcel Energy firma un acuerdo energético de 20 años con un hiperescalador p...
+2026-12-31 15:08:32,119 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:08:45,660 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Xcel Energy firma un acuerdo energético de 20 años con un hi
+2026-12-31 15:08:45,660 [INFO] LLM extracted 1 deals | Xcel Energy firma un acuerdo energético de 20 años
+2026-12-31 15:08:45,662 [INFO] Not a European deal — skipping: Xcel Energy / hyper-scaler (United States, None MW)
+2026-12-31 15:08:45,662 [INFO] ------- Processing article n. 4: Evercore ISI reitera su calificación de Mejor Rendimiento en Xcel Energy - Inves -------
+2026-12-31 15:08:45,733 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxPUjRhLUR5eTUxRnZacTRlbEhaeGpmc0M5ZU9iTzU3ZUJ2VGZ5c1NoWjN3VlRyZlVlZGZBeUh4VHR6ODltUE5EUnZPVS1NdlpHYl9nUjF6b2gwZEU0QzlnZFdfZUt4dkNmejJyS1NvdjZFMjMxNGVpdXZWamtIZUpya0QtXzRPekY3X0dzZ2NMRXhiMEI5UDlCc2h3SXN5aVpvZGxvNndUamFGZ2l0blZVM0lOaFBoOGRKRi1FbXNlS3A5SGd4ekIzRm5DOA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:08:46,851 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:08:46,851 [INFO] Resolved Google News URL: https://es.investing.com/news/analyst-ratings/evercore-isi-reitera-su-calificacion-de-mejor-rendimie
+2026-12-31 15:08:46,852 [INFO] URL: https://es.investing.com/news/analyst-ratings/evercore-isi-reitera-su-calificacion-de-mejor-rendimiento-en-xcel-energy-93CH-3976609
+2026-12-31 15:08:46,880 [INFO] Full text skipped (status 403): https://es.investing.com/news/analyst-ratings/evercore-isi-reitera-su-calificaci
+2026-12-31 15:08:46,880 [INFO] Text length: 203 chars | source: fallback
+2026-12-31 15:08:46,880 [INFO] Text preview: Evercore ISI reitera su calificación de Mejor Rendimiento en Xcel Energy - Investing.com España
+
+Evercore ISI reitera su calificación de Mejor Rendimiento en Xcel Energy &nbsp;&nbsp; Investing.com Esp...
+2026-12-31 15:08:46,881 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:09:00,520 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Evercore ISI reitera su calificación de Mejor Rendimiento en
+2026-12-31 15:09:00,520 [INFO] LLM extracted 1 deals | Evercore ISI reitera su calificación de Mejor Rend
+2026-12-31 15:09:00,522 [INFO] Not a signed deal — skipping: Evercore ISI reitera su calificación de Mejor Rendimiento en
+2026-12-31 15:09:00,522 [INFO] ------- Processing article n. 4: Solaria lanza su propia comercializadora eléctrica para centros de - Dosya Haber -------
+2026-12-31 15:09:00,587 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMirgFBVV95cUxOeThDSDB6em5lX2NmNWJ2ajBVU2c4bU1TTXBLNFRYU0VNMnpzWTY5VV94QS04d3hkdVN0Mkl4SWo1UGZYbXR5cDUxcEswR1NWeUhPZWltWTZmRi0wVjV3Z19xek9tWjRjOVNadXZSNUVZQVdneEFndXJXS1VXWnEtTmxnYm1rcjUyS3ZoRkVvN1JlUXp3MWhHWmJVQkNBYk9GWnZZeWh1T2IyazYtWVE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:09:01,673 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:09:01,674 [INFO] Resolved Google News URL: https://dosyahaber.com/post/solaria-lanza-su-propia-comercializadora-electrica-para-centros-de-17537
+2026-12-31 15:09:01,674 [INFO] URL: https://dosyahaber.com/post/solaria-lanza-su-propia-comercializadora-electrica-para-centros-de-17537384633189
+2026-12-31 15:09:01,988 [INFO] Text length: 2736 chars | source: full
+2026-12-31 15:09:01,988 [INFO] Text preview: MADRID — Solaria ha dado un nuevo paso en su giro estratégico hacia los grandes consumidores tecnológicos con la constitución de SLR Comercializadora de Energía. Según recoge el Boletín Oficial del Re...
+2026-12-31 15:09:01,988 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:09:16,028 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solaria lanza su propia comercializadora eléctrica para cent
+2026-12-31 15:09:16,028 [INFO] LLM extracted 2 deals | Solaria lanza su propia comercializadora eléctrica
+2026-12-31 15:09:16,036 [INFO] UPDATE: Merlin Properties / Solaria (Spain, 225 MW) — canonical ID: 836
+2026-12-31 15:09:21,043 [INFO] UPDATE: Merlin Properties / Solaria (Spain, 213 MW) — canonical ID: 836
+2026-12-31 15:09:26,045 [INFO] ------- Processing article n. 6: Edenor recibió el aval para comprar el 70% de Metrogas por US$780 millones - Neu -------
+2026-12-31 15:09:26,118 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxOVVFZRGw1d0t5UUZhVE1OUl9JX1N5MVotRmFBaUJjUF9DS0xqbDZDV0pWbmQ3dVg5ZTRweGxKY1M3T21pUmZYbThyTmRJZW1SemJqMjduYU1KcWN5YTFjWXVCQkNXOU9RcXBiZDlyVno0YXlDWEhpb2Zxc3NmM0tSdTVNcmpNakVDZlFZSFJpV0JMTXVXemJDT1NpbWowQQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:09:27,228 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:09:27,229 [INFO] Resolved Google News URL: https://neuquenpost.com/edenor-recibio-el-aval-para-comprar-el-70-de-metrogas-por-us780-millones/
+2026-12-31 15:09:27,229 [INFO] URL: https://neuquenpost.com/edenor-recibio-el-aval-para-comprar-el-70-de-metrogas-por-us780-millones/
+2026-12-31 15:09:27,410 [INFO] Text length: 4391 chars | source: full
+2026-12-31 15:09:27,410 [INFO] Text preview: Edenor podrá avanzar con la adquisición del 70% de Metrogas, luego de que el Ente Nacional Regulador del Gas y la Electricidad (ENReGE) aprobara la transferencia accionaria por US$780 millones. La aut...
+2026-12-31 15:09:27,410 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:09:30,499 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Edenor recibió el aval para comprar el 70% de Metrogas por U
+2026-12-31 15:09:30,499 [INFO] LLM extracted 1 deals | Edenor recibió el aval para comprar el 70% de Metr
+2026-12-31 15:09:30,501 [INFO] Not a signed deal — skipping: Edenor recibió el aval para comprar el 70% de Metrogas por U
+2026-12-31 15:09:30,501 [INFO] ------- Processing article n. 6: AleaSoft: 2027, un año clave para avanzar hacia un sistema eléctrico más flexibl -------
+2026-12-31 15:09:30,565 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiigFBVV95cUxPRU1RZlBTR2tlR0lQZDVsZHkzOWtoSm1YVU5vSVpNcHFudFlLR0tjTGN2b29XRzRXY1VXUVlHR0w3ZE5IVTQ4Mk5NREE4SXFwRlJRcG4yY01vWnptTXJyMU9TUnJOckhqZFdiMDRlMzFPNzJZUWN0UTNyX1ZrWDh0TDRVVGdUWS1hUVE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:09:31,665 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:09:31,666 [INFO] Resolved Google News URL: https://comunicae.es/notas-de-prensa/aleasoft-2027-un-ano-clave-para-avanzar-hacia
+2026-12-31 15:09:31,666 [INFO] URL: https://comunicae.es/notas-de-prensa/aleasoft-2027-un-ano-clave-para-avanzar-hacia
+2026-12-31 15:09:32,189 [INFO] Text length: 5897 chars | source: full
+2026-12-31 15:09:32,189 [INFO] Text preview: AleaSoft: 2027, un año clave para avanzar hacia un sistema eléctrico más flexible, equilibrado y competitivo
+El sector de la energía inicia 2027 con unos precios todavía condicionados por el gas y la ...
+2026-12-31 15:09:32,189 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:09:45,543 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: AleaSoft: 2027, un año clave para avanzar hacia un sistema e
+2026-12-31 15:09:45,543 [INFO] LLM extracted 1 deals | AleaSoft: 2027, un año clave para avanzar hacia un
+2026-12-31 15:09:45,545 [INFO] Not a signed deal — skipping: AleaSoft: 2027, un año clave para avanzar hacia un sistema e
+2026-12-31 15:09:45,545 [INFO] ------- Processing article n. 6: Justiça recebe 81,4 milhões para reforçar a eficiência energética dos seus edifí -------
+2026-12-31 15:09:45,622 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXNVdm9tVGdvazNjY084RGozRHZZcjlVQy1lb0plS203MElYUHZVdTNUZjdrYWVjSmU3RzdVNTdLOW5MSmVvb1A5SFdTVWp4ZjhySFZQQWtRVENKX3VyVWV1YzlDa0VfUnZUWU9LQjlVRXVydHNuYWVKNVdac1pmXzVDVUlIOG9iV2w3b0dWczgwdnVmaGRyRFZEcVI0YTFnMTBaT3ZBaElzMmg4MGh2V2JCUXZoNlNObjMxN0NxRQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:09:46,708 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:09:46,709 [INFO] Resolved Google News URL: https://edificioseenergia.pt/noticias/justica-recebe-814-milhoes-para-reforcar-a-eficiencia-energeti
+2026-12-31 15:09:46,709 [INFO] URL: https://edificioseenergia.pt/noticias/justica-recebe-814-milhoes-para-reforcar-a-eficiencia-energetica-dos-seus-edificios/
+2026-12-31 15:09:47,389 [INFO] Text length: 3037 chars | source: full
+2026-12-31 15:09:47,389 [INFO] Text preview: A Polícia Judiciária e o Instituto Nacional de Medicina Legal e Ciências Forenses assinaram com a Agência para o Clima dois contratos financiados pelo Fundo de Modernização. O investimento global dos ...
+2026-12-31 15:09:47,389 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:10:00,489 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Justiça recebe 81,4 milhões para reforçar a eficiência energ
+2026-12-31 15:10:00,489 [INFO] LLM extracted 1 deals | Justiça recebe 81,4 milhões para reforçar a eficiê
+2026-12-31 15:10:00,491 [INFO] Not a signed deal — skipping: Justiça recebe 81,4 milhões para reforçar a eficiência energ
+2026-12-31 15:10:00,491 [INFO] ------- Processing article n. 6: Paraguai lança licitação para 140 MW de energia solar no Chaco - energynews.pro -------
+2026-12-31 15:10:00,550 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0hwdlRkLU1UZ1JtUGd5ZEE3Y1JSVUU4c291amRlREY3THRIMWpoOHpuZjg0R2RjdG44R3hZNVFrOEZkQ2VlU3BrQzEwcGVTT2JKanZEQ195LUZkbGdCLWVmS1dZb2tpOW0teUtKV2dsQWNEU3E5RElCaFh4LWQ5VVd3TnN3RVBtTVpTSFpsQTdpUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:10:01,633 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:10:01,634 [INFO] Resolved Google News URL: https://energynews.pro/pt/paraguai-lanca-licitacao-para-140-mw-de-energia-solar-no-chaco
+2026-12-31 15:10:01,634 [INFO] URL: https://energynews.pro/pt/paraguai-lanca-licitacao-para-140-mw-de-energia-solar-no-chaco
+2026-12-31 15:10:01,789 [WARNING] discarding data: https://energynews.pro/pt/paraguai-lanca-licitacao-para-140-mw-de-energia-solar-no-chaco
+2026-12-31 15:10:01,789 [INFO] Full text extraction empty: https://energynews.pro/pt/paraguai-lanca-licitacao-para-140-mw-de-energia-solar-
+2026-12-31 15:10:01,789 [INFO] Text length: 171 chars | source: fallback
+2026-12-31 15:10:01,789 [INFO] Text preview: Paraguai lança licitação para 140 MW de energia solar no Chaco - energynews.pro
+
+Paraguai lança licitação para 140 MW de energia solar no Chaco &nbsp;&nbsp; energynews.pro...
+2026-12-31 15:10:01,790 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:10:15,552 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Paraguai lança licitação para 140 MW de energia solar no Cha
+2026-12-31 15:10:15,552 [INFO] LLM extracted 1 deals | Paraguai lança licitação para 140 MW de energia so
+2026-12-31 15:10:15,554 [INFO] Not a signed deal — skipping: Paraguai lança licitação para 140 MW de energia solar no Cha
+2026-12-31 15:10:15,554 [INFO] ------- Processing article n. 6: J&F compra mais 30% da Âmbar Energia Amazonas por R$ 1 e chega a 94% da empresa  -------
+2026-12-31 15:10:15,620 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU3VxR2VWT25hSlJxeHRVdE00QVVVYU56TnFEMFlzU19mSzdxOGJrZS1EeUhMenVQQ2dhZHRfOFhOcUh4WXdReV9UREMyS3p5SVlZRnNxUndnYlZHV0ZNbHk0UDhBaE1OYWd2dW1acDhSa1BzREU2MVVMeGpfekZEX1duN2VaVnpmOW1tVUJHRENaTldMTlVTYmxhbDh5eEpTd3JEelozTjFCMnc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:10:16,718 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:10:16,719 [INFO] Resolved Google News URL: https://ampost.com.br/amazonas/jf-compra-mais-30-da-ambar-energia-amazonas-por-r-1-e-chega-a-94-da-e
+2026-12-31 15:10:16,719 [INFO] URL: https://ampost.com.br/amazonas/jf-compra-mais-30-da-ambar-energia-amazonas-por-r-1-e-chega-a-94-da-empresa/
+2026-12-31 15:10:16,909 [INFO] Full text skipped (status 403): https://ampost.com.br/amazonas/jf-compra-mais-30-da-ambar-energia-amazonas-por-r
+2026-12-31 15:10:16,909 [INFO] Text length: 191 chars | source: fallback
+2026-12-31 15:10:16,909 [INFO] Text preview: J&F compra mais 30% da Âmbar Energia Amazonas por R$ 1 e chega a 94% da empresa - AM POST
+
+J&F compra mais 30% da Âmbar Energia Amazonas por R$ 1 e chega a 94% da empresa &nbsp;&nbsp; AM POST...
+2026-12-31 15:10:16,909 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:10:30,674 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: J&F compra mais 30% da Âmbar Energia Amazonas por R$ 1 e che
+2026-12-31 15:10:30,675 [INFO] LLM extracted 1 deals | J&F compra mais 30% da Âmbar Energia Amazonas por 
+2026-12-31 15:10:30,676 [INFO] Not a signed deal — skipping: J&F compra mais 30% da Âmbar Energia Amazonas por R$ 1 e che
+2026-12-31 15:10:30,676 [INFO] ------- Processing article n. 6: Coelce assina aditivo que prorroga concessão de distribuição de energia por 30 a -------
+2026-12-31 15:10:30,753 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDR2M2tQSW44OTdrejdEZEgzN1dFbmN3cFRoX2dtU1JIazFrUTVIQms3OGlSY0Y4d1RSanhHWmZJTWFrQW9fWEV2aGtHaXg3ZzBubW1PSjN3Tld3T1cwbUJ3bHY1M0JyUXF0c3dBRjVvLXp2YTB6SVpwZEp4R090UDRMeklEMTZDNEdYa0ZjVlVpb2l5UWtmNkEtVQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2026-12-31 15:10:31,886 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2026-12-31 15:10:31,887 [INFO] Resolved Google News URL: https://atlaspublico.com.br/cvm/noticias/coelce-assina-aditivo-que-prorroga-concessao-de-116460
+2026-12-31 15:10:31,887 [INFO] URL: https://atlaspublico.com.br/cvm/noticias/coelce-assina-aditivo-que-prorroga-concessao-de-116460
+2026-12-31 15:10:32,033 [INFO] Full text skipped (status 403): https://atlaspublico.com.br/cvm/noticias/coelce-assina-aditivo-que-prorroga-conc
+2026-12-31 15:10:32,033 [INFO] Text length: 223 chars | source: fallback
+2026-12-31 15:10:32,033 [INFO] Text preview: Coelce assina aditivo que prorroga concessão de distribuição de energia por 30 anos - atlaspublico.com.br
+
+Coelce assina aditivo que prorroga concessão de distribuição de energia por 30 anos &nbsp;&nb...
+2026-12-31 15:10:32,033 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2026-12-31 15:10:45,571 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Coelce assina aditivo que prorroga concessão de distribuição
+2026-12-31 15:10:45,571 [INFO] LLM extracted 1 deals | Coelce assina aditivo que prorroga concessão de di
+2026-12-31 15:10:45,573 [INFO] Not a signed deal — skipping: Coelce assina aditivo que prorroga concessão de distribuição
+2026-12-31 15:10:45,573 [INFO] Run complete. New deals: 0, Updates: 6
+2026-12-31 15:10:45,590 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1631 deals)
+2026-12-31 15:11:00,501 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2026-12-31 15:11:00,502 [INFO] Email log summary generated by groq-120b
+2026-12-31 15:11:01,338 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
