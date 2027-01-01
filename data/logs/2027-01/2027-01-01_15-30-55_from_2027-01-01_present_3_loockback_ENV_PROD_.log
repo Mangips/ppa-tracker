@@ -1,0 +1,231 @@
+2027-01-01 15:30:55,411 [INFO] === PPA Tracker pipeline starting (env: PROD) ===
+2027-01-01 15:30:55,421 [INFO] Loaded 1847 existing deals for dedup matching
+2027-01-01 15:30:55,421 [INFO] Searching from 2027-01-01 to present with 3 loockback days
+2027-01-01 15:30:55,560 [INFO] NewsAPI 'PPA signed Europe renewable': 0 results
+2027-01-01 15:30:56,683 [INFO] NewsAPI 'power purchase agreement signed Europe': 0 results
+2027-01-01 15:30:57,790 [INFO] NewsAPI 'corporate PPA Europe signed deal': 0 results
+2027-01-01 15:30:59,194 [INFO] Google News RSS [en] https://news.google.com/rss/search?q=power%20purchase%20agreement%20signed%20Europe%20after%3A2027-01-01&hl=en&gl=US&ceid=US:en: 9 results
+2027-01-01 15:31:01,669 [WARNING] Google News RSS error [en] 'corporate PPA Europe renewable energy': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=corporate%20PPA%20Europe%20renewable%20energy%20after%3A2027-01-01&hl=en&gl=US&ceid=US:en
+2027-01-01 15:31:04,129 [WARNING] Google News RSS error [de] 'Stromliefervertrag unterzeichnet': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Stromliefervertrag%20unterzeichnet%20after%3A2027-01-01&hl=de&gl=DE&ceid=DE:de
+2027-01-01 15:31:06,363 [INFO] Google News RSS [de] https://news.google.com/rss/search?q=PPA%20erneuerbare%20Energie%20Deutschland%20after%3A2027-01-01&hl=de&gl=DE&ceid=DE:de: 0 results
+2027-01-01 15:31:08,654 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=contrat%20d%27achat%20d%27%C3%A9lectricit%C3%A9%20sign%C3%A9%20after%3A2027-01-01&hl=fr&gl=FR&ceid=FR:fr: 5 results
+2027-01-01 15:31:10,871 [INFO] Google News RSS [fr] https://news.google.com/rss/search?q=PPA%20%C3%A9nergie%20renouvelable%20France%20after%3A2027-01-01&hl=fr&gl=FR&ceid=FR:fr: 0 results
+2027-01-01 15:31:13,092 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=acuerdo%20de%20compra%20de%20energ%C3%ADa%20firmado%20after%3A2027-01-01&hl=es&gl=ES&ceid=ES:es: 0 results
+2027-01-01 15:31:15,324 [INFO] Google News RSS [es] https://news.google.com/rss/search?q=PPA%20energ%C3%ADa%20renovable%20Espa%C3%B1a%20after%3A2027-01-01&hl=es&gl=ES&ceid=ES:es: 1 results
+2027-01-01 15:31:17,681 [WARNING] Google News RSS error [it] 'accordo di acquisto energia rinnovabile': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=accordo%20di%20acquisto%20energia%20rinnovabile%20after%3A2027-01-01&hl=it&gl=IT&ceid=IT:it
+2027-01-01 15:31:19,903 [INFO] Google News RSS [it] https://news.google.com/rss/search?q=PPA%20firmato%20energia%20rinnovabile%20Italia%20after%3A2027-01-01&hl=it&gl=IT&ceid=IT:it: 0 results
+2027-01-01 15:31:22,221 [INFO] Google News RSS [pl] https://news.google.com/rss/search?q=umowa%20zakupu%20energii%20podpisana%20after%3A2027-01-01&hl=pl&gl=PL&ceid=PL:pl: 0 results
+2027-01-01 15:31:24,608 [WARNING] Google News RSS error [nl] 'stroomafnameovereenkomst ondertekend': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=stroomafnameovereenkomst%20ondertekend%20after%3A2027-01-01&hl=nl&gl=NL&ceid=NL:nl
+2027-01-01 15:31:26,796 [INFO] Google News RSS [nl] https://news.google.com/rss/search?q=PPA%20hernieuwbare%20energie%20Nederland%20after%3A2027-01-01&hl=nl&gl=NL&ceid=NL:nl: 0 results
+2027-01-01 15:31:29,139 [INFO] Google News RSS [pt] https://news.google.com/rss/search?q=acordo%20de%20compra%20de%20energia%20assinado%20after%3A2027-01-01&hl=pt&gl=PT&ceid=PT:pt: 2 results
+2027-01-01 15:31:31,657 [WARNING] Google News RSS error [pt] 'PPA energia renovável Portugal': 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=PPA+energia+renov%C3%A1vel+Portugal+after:2027-01-01&hl=pt-PT&gl=PT&ceid=PT:pt-150
+2027-01-01 15:31:33,658 [INFO] Total raw articles collected: 17
+2027-01-01 15:31:33,856 [INFO] Extra RSS [energymonitor.ai]: 0 results
+2027-01-01 15:31:35,599 [INFO] Extra RSS [elperiodicodelaenergia.com]: 6 results
+2027-01-01 15:31:36,609 [INFO] Unique unseen articles: 17
+2027-01-01 15:31:36,609 [INFO] ------- Processing article n. 0: AI Race Drove $700B Capex, 17% Data-Center Power Jump - shattered.io -------
+2027-01-01 15:31:36,701 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFiME1QdVlCeVJZdW5sc2FZeXBRYmd2TmRJWmhSYlVWRmRmWVdiRDlGOGc4a25qN3M3R3hha25pVkpfaDVVa0hXNTBaNHV6NEEwZmF1QjREMDFsRnlFZ1JUUURHYzRVT3V2VEV1LVpCZUVLRVVXTkJPVmpGOWlFVm9QVm96ZXVSaFIteXgxaTF3R01jVUlEMk5fb3VsUQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:31:37,791 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:31:37,792 [INFO] Resolved Google News URL: https://shattered.io/ai-race-700-billion-capex-data-center-power-17-percent-year-in-review-jan-1/
+2027-01-01 15:31:37,792 [INFO] URL: https://shattered.io/ai-race-700-billion-capex-data-center-power-17-percent-year-in-review-jan-1/
+2027-01-01 15:31:38,261 [INFO] Text length: 17121 chars | source: full
+2027-01-01 15:31:38,261 [INFO] Text preview: The AI race in 2026 came down to three scarce things: money, electricity, and chips. The International Energy Agency estimated that the world’s largest data-center operators would spend more than $700...
+2027-01-01 15:31:38,261 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:31:39,057 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: AI Race Drove $700B Capex, 17% Data-Center Power Jump - shat
+2027-01-01 15:31:39,057 [INFO] LLM extracted 1 deals | AI Race Drove $700B Capex, 17% Data-Center Power J
+2027-01-01 15:31:39,061 [INFO] Not a European deal — skipping: Xcel Energy / None (United States, None MW)
+2027-01-01 15:31:39,061 [INFO] ------- Processing article n. 0: Solar Yearbook 2026: Mexico revives utility-scale PV development - pv magazine G -------
+2027-01-01 15:31:39,107 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHk3UW1EU0NlbHNpRjNWWHdwMU9qWkRPN1JsZkRoaUpwcFlXQ2NHdzdzTkpvd3E2bDgySXVTTmJPcmRRVER2bE5lNHFUSmExZC1BbXlWVjR0OUlFdjREZUctNXBoeHIzRGsyS0JFLXlycTljaXV6X1VDNTVmZTZudXFCeGFIQ1NpYkY3cy1Kd1lnLTVpV0ZIR0ZMLWdTYTVieDVlX3Zn?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:31:40,201 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:31:40,202 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-developme
+2027-01-01 15:31:40,202 [INFO] URL: https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/
+2027-01-01 15:31:40,460 [INFO] Text length: 9075 chars | source: full
+2027-01-01 15:31:40,460 [INFO] Text preview: Mexico made significant progress in reviving its utility-scale solar market in 2026, following several years of regulatory uncertainty and restrictions on private investment. The turning point came wi...
+2027-01-01 15:31:40,460 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:31:54,149 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Yearbook 2026: Mexico revives utility-scale PV develop
+2027-01-01 15:31:54,150 [INFO] LLM extracted 1 deals | Solar Yearbook 2026: Mexico revives utility-scale 
+2027-01-01 15:31:54,152 [INFO] Not a signed deal — skipping: Solar Yearbook 2026: Mexico revives utility-scale PV develop
+2027-01-01 15:31:54,152 [INFO] ------- Processing article n. 0: Türkiye expands energy partnerships across four continents in 2026 - Anadolu Aja -------
+2027-01-01 15:31:54,203 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMisgFBVV95cUxQdWJaNS1xbm5uU3JaeklzMmlNUExyazBFNHhtU1dVeG9xVTR1Q05ka3YxTmkxbnNSd3g0aVl3T0pGN0ZNRG15UWN6MUN2NGxCZGlMOVYyS1M0THVJQVktTDRXVXRBTktUNDk3ZFNpY3ZwMW9ibmI2VjN4X3NROVk0YV84aDFoN2Rvck9QU2FZaVFGRU15UVRRRjRWRjVOd2Z0ek8zWUtEempQcmhzQko4UV9B?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:31:55,281 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:31:55,282 [INFO] Resolved Google News URL: https://www.aa.com.tr/en/energy/general/turkiye-expands-energy-partnerships-across-four-continents-i
+2027-01-01 15:31:55,282 [INFO] URL: https://www.aa.com.tr/en/energy/general/turkiye-expands-energy-partnerships-across-four-continents-in-2026/62008
+2027-01-01 15:31:57,937 [INFO] Text length: 6689 chars | source: full
+2027-01-01 15:31:57,937 [INFO] Text preview: Türkiye expanded its energy and mining partnerships across four continents in 2026, seeking to strengthen energy security, attract investment and gain access to new technologies.
+Aiming to reach daily...
+2027-01-01 15:31:57,937 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:32:08,923 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Türkiye expands energy partnerships across four continents i
+2027-01-01 15:32:08,924 [INFO] LLM extracted 1 deals | Türkiye expands energy partnerships across four co
+2027-01-01 15:32:08,926 [INFO] Not a European deal — skipping: Electricity Generation Corporation (EUAS) / Acwa (Turkey, 2000 MW)
+2027-01-01 15:32:08,926 [INFO] ------- Processing article n. 0: Europe’s defence in 2027: Targets outrun machinery - EU Perspectives -------
+2027-01-01 15:32:08,984 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUJMMUxIQVBtTnRiY21ZYU1fUXZtV1BmNm8yZVpSOERvQ0ZBNkVpdm5mR3lpRERhNGxqQTlvWHBoZHJreVd0SVczV0RWWkd5RGxsSkZnZG92eDRuWnlWQ3h4QV9XQUJPeXliVFVndmZza0NHTmtaMS04MVp6dXY1Z0pXYUxQVjloaEJN?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:32:10,073 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:32:10,074 [INFO] Resolved Google News URL: https://euperspectives.eu/2027/01/europes-defence-in-2027-targets-outrun-machinery/
+2027-01-01 15:32:10,074 [INFO] URL: https://euperspectives.eu/2027/01/europes-defence-in-2027-targets-outrun-machinery/
+2027-01-01 15:32:10,532 [INFO] Text length: 10913 chars | source: full
+2027-01-01 15:32:10,532 [INFO] Text preview: Brussels has spent two years building defence instruments. It must now turn them into drones, ammunition, and usable rail routes. A roadmap target is not a funded capability; the gap between the two w...
+2027-01-01 15:32:10,532 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:32:23,721 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Europe’s defence in 2027: Targets outrun machinery - EU Pers
+2027-01-01 15:32:23,722 [INFO] LLM extracted 1 deals | Europe’s defence in 2027: Targets outrun machinery
+2027-01-01 15:32:23,724 [INFO] Not a signed deal — skipping: Europe’s defence in 2027: Targets outrun machinery - EU Pers
+2027-01-01 15:32:23,724 [INFO] ------- Processing article n. 0: ELP leases two Euro9000 locomotives to ecco-rail - RAILMARKET.com -------
+2027-01-01 15:32:23,771 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXZ2VUMzRVgxV2Z3Z09pejFRRlBMemMweG1QMTAtYm9OWDhtM2FDa3JhcFVIaVp1VUFLMW1QRGtLaDlzX1A1R2xBMFhrQktjdlVVUlpZUjdHYnRLb3J3M2RkWlJ3RmdHc0pSWTAwSjFNenF2TDA3Ql9hS2U2ajByNHNoWVM5bjhzbmJFbUVHWklaczQtODAxbUIzWEVnblhSUmNFX0YtY2NzUlNFVW9yMWZLNVhUX2Za?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:32:24,871 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:32:24,871 [INFO] Resolved Google News URL: https://railmarket.com/news/business/68615-european-loc-pool-completes-deployment-of-its-initial-124
+2027-01-01 15:32:24,871 [INFO] URL: https://railmarket.com/news/business/68615-european-loc-pool-completes-deployment-of-its-initial-124-locomotive-fleet
+2027-01-01 15:32:25,293 [INFO] Text length: 1499 chars | source: full
+2027-01-01 15:32:25,293 [INFO] Text preview: With delivery of two Euro9000 locomotives to Austrian freight carrier ecco-rail, ELP's entire initial fleet of 124 locomotives is now in operation with European rail freight operators. It comprises 84...
+2027-01-01 15:32:25,293 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:32:38,671 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: ELP leases two Euro9000 locomotives to ecco-rail - RAILMARKE
+2027-01-01 15:32:38,671 [INFO] LLM extracted 1 deals | ELP leases two Euro9000 locomotives to ecco-rail -
+2027-01-01 15:32:38,673 [INFO] Not a signed deal — skipping: ELP leases two Euro9000 locomotives to ecco-rail - RAILMARKE
+2027-01-01 15:32:38,673 [INFO] ------- Processing article n. 0: Digi Power X secures $21.4M deposit for AI compute expansion ... - eeNews Europe -------
+2027-01-01 15:32:38,724 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG93ZTI1U2JCUUNiRmRrc0R3akJJZWl4U0tNX3pyVzBkbXhNTUVMQ0JlejlRQ3h1Z08tQUtCOGJJMHo4ME55R3NzUEZOX3JqQnljalFJVGJPODFMdlJzT0xPRWxqX1pOdThEZ2oyeEYzT2wzdG9qbnA0TGU5WVZoZmloZmtXc1pzdG8tNEZEbU1iRjl4c0Iw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:32:39,818 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:32:39,819 [INFO] Resolved Google News URL: https://www.eenewseurope.com/en/digi-power-x-secures-21-4m-deposit-for-ai-compute-expansion/
+2027-01-01 15:32:39,819 [INFO] URL: https://www.eenewseurope.com/en/digi-power-x-secures-21-4m-deposit-for-ai-compute-expansion/
+2027-01-01 15:32:40,260 [INFO] Text length: 3102 chars | source: full
+2027-01-01 15:32:40,260 [INFO] Text preview: Digi Power X has received a $21.4 million customer deposit under its five-year, $171.6 million AI compute contract. The AI data center infrastructure operator has also made a purchase commitment of ap...
+2027-01-01 15:32:40,260 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:32:53,601 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Digi Power X secures $21.4M deposit for AI compute expansion
+2027-01-01 15:32:53,601 [INFO] LLM extracted 1 deals | Digi Power X secures $21.4M deposit for AI compute
+2027-01-01 15:32:53,603 [INFO] Not a signed deal — skipping: Digi Power X secures $21.4M deposit for AI compute expansion
+2027-01-01 15:32:53,603 [INFO] ------- Processing article n. 0: Solar Yearbook 2026: India’s PV market hits record installations as manufacturin -------
+2027-01-01 15:32:53,669 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ3hBSGJwT2dFVGt4aFB3SHNJZzBhcHR2bzRCcGdkR09jSmdHSjJhVzJDa3VWLUNnWkhKYUVkMHhIY0FFQml6QjZfLVphM0U4aWhpOEhCdHRoSVFtYWN3eVdUcktidnhLM2prd2xLaTh5NjFEUnNaSmV3VVB2SmNqeWhZLTh0VzlSa3BWTjVrcXlNckIxeVpQcFJTdFh3eUJBaHJIWmZNeHZkaXZNN2lMem9XVmxGUWowMzdBaVRVdlJnVXdCNVE?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:32:54,764 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:32:54,764 [INFO] Resolved Google News URL: https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installation
+2027-01-01 15:32:54,764 [INFO] URL: https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/
+2027-01-01 15:32:55,000 [INFO] Text length: 9300 chars | source: full
+2027-01-01 15:32:55,000 [INFO] Text preview: Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands
+India’s solar market continued its rapid expansion in 2026, driven by strong utility-scale deployment, governm...
+2027-01-01 15:32:55,000 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:33:08,983 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Solar Yearbook 2026: India’s PV market hits record installat
+2027-01-01 15:33:08,983 [INFO] LLM extracted 1 deals | Solar Yearbook 2026: India’s PV market hits record
+2027-01-01 15:33:08,985 [INFO] Not a European deal — skipping: SJVN / ACME Solar (India, 450 MW)
+2027-01-01 15:33:08,985 [INFO] ------- Processing article n. 0: EU stops importing Russian LNG - EXPRO Consulting -------
+2027-01-01 15:33:09,035 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMib0FVX3lxTE1kMjkyT2ZiQzhxdmJfVFI2Qm1VQUlSNEd1X1lhMjNPTzVhWDR0aXZWcl8xdF9ZRmg1QW9MSlBDclJuZzFpakw0ZTM2eTQyVC1GU1ZSLTRuUzJPY1VZZU1xVTRMaHFnT3pXd3liRVVacw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:33:10,133 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:33:10,134 [INFO] Resolved Google News URL: https://expro.com.ua/en/tidings/eu-stops-importing-russian-lng
+2027-01-01 15:33:10,134 [INFO] URL: https://expro.com.ua/en/tidings/eu-stops-importing-russian-lng
+2027-01-01 15:33:10,771 [INFO] Text length: 3421 chars | source: full
+2027-01-01 15:33:10,772 [INFO] Text preview: EU stops importing Russian LNG
+The European Union’s full ban on Russian LNG imports took effect on January 1, 2027. EU countries can no longer buy Russian LNG even under existing long-term contracts.
+...
+2027-01-01 15:33:10,772 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:33:23,625 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: EU stops importing Russian LNG - EXPRO Consulting
+2027-01-01 15:33:23,626 [INFO] LLM extracted 1 deals | EU stops importing Russian LNG - EXPRO Consulting
+2027-01-01 15:33:23,628 [INFO] Not a signed deal — skipping: EU stops importing Russian LNG - EXPRO Consulting
+2027-01-01 15:33:23,628 [INFO] ------- Processing article n. 0: Act of defiance, fierce clash over Ukraine's leadership - They ask for 100 F-16s -------
+2027-01-01 15:33:23,688 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQlczRHdEWURmQUtNd0pmdUlLeUU3bkFFOWJHRzJkUVd4NVJQQzRiNlQtLUc2NnBjZnVOVzVvNFA3VDB3cGtULW9NQ2VKRXZiYUFpMGFMazVuMXBjUktHam13TTNMV0tOMER0QjhlS2UzQ2QwV29GeTVsdUR4TVgtb1dUeEtXSXY4SEs0VGlBcXlCOElja252MzdqQTlOazM0RGFiSHdETXVuQmg3a2hKeXc2elV6dUx2M29NMUVqTkppdEhSUXRrQWNWQXBHTHNUTGdVR1QybmtsckltLWtIeDBrMjZYNURnS0N0VkhKbGpuQWN3NHpWNEhR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:33:24,776 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:33:24,777 [INFO] Resolved Google News URL: https://www.bankingnews.gr/diethni/articles/920338/act-of-defiance-fierce-clash-over-ukraines-leader
+2027-01-01 15:33:24,777 [INFO] URL: https://www.bankingnews.gr/diethni/articles/920338/act-of-defiance-fierce-clash-over-ukraines-leadership-they-ask-for-100-f-16s-europe-completely-cuts-off-russian-lng
+2027-01-01 15:33:25,697 [INFO] Text length: 8726 chars | source: full
+2027-01-01 15:33:25,697 [INFO] Text preview: A fierce clash has erupted in Ukraine centered on current President Volodymyr Zelensky and potential presidential candidate and former Ukrainian army chief Valeriy Zaluzhny. In fact, Zelensky dismisse...
+2027-01-01 15:33:25,697 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:33:38,642 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Act of defiance, fierce clash over Ukraine's leadership - Th
+2027-01-01 15:33:38,642 [INFO] LLM extracted 1 deals | Act of defiance, fierce clash over Ukraine's leade
+2027-01-01 15:33:38,644 [INFO] Not a signed deal — skipping: Act of defiance, fierce clash over Ukraine's leadership - Th
+2027-01-01 15:33:38,644 [INFO] ------- Processing article n. 0: Budget 2027 : résiliation des contrats de rachat d'électricité photovoltaïque pa -------
+2027-01-01 15:33:38,701 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMi4AJBVV95cUxNV2RuM1Vsald2X3k0QlZIX0x2Y1oxVnQyLWdncm1Ka0VYQ0o2Z25Tc044b0VCQXRlWVVRTWg4Y2dGamd3TTVYRGJGTXRlT2xCZmk0bUJJR3dESWZxb3puYkhmLW9VOFRqT3dxX2Q5NFFtREFLR3h2dWZabGdlckF1bHlta0Y4aEZ6R1A0TmJaOWNnR0pRMFNHWS1ad0YxMTZxMV8xRnBiOHJLa19RdjBBbXNFT25DS0J5SGRaTFRwU2h5cVp1SnpRb0dRSGUxWTFDdnpGcDE0cURzSnZIelVPQ3YyNUU2a09CdG56MlI5Z2ptU3dOalFUUG83SnRsZGo5dE9jdjZHVm84dlhrMVVGbHdoT24xWXRTaUJhNEU3TnpERDZkN3RzYzZIUU9NTm9VQl93RWNISFBmQmVyQTYzTk1PTWY1aHJHeVZxd2dUQVF0Y0Q4TjJtWEZBNVY4R0hR?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:33:39,779 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:33:39,780 [INFO] Resolved Google News URL: https://france3-regions.franceinfo.fr/bourgogne-franche-comte/territoire-de-belfort/budget-2027-resi
+2027-01-01 15:33:39,780 [INFO] URL: https://france3-regions.franceinfo.fr/bourgogne-franche-comte/territoire-de-belfort/budget-2027-resiliation-des-contrats-de-rachat-d-electricite-photovoltaique-par-l-etat-profonde-colere-et-vive-inquietude-de-certains-agriculteurs-3473846.html
+2027-01-01 15:33:40,005 [INFO] Text length: 4382 chars | source: full
+2027-01-01 15:33:40,005 [INFO] Text preview: Les budgets 2027 ont été publiés au Journal officiel le 31 décembre. Parmi les textes validés la veille par le Conseil constitutionnel figure la résiliation de contrats de rachat d'électricité photovo...
+2027-01-01 15:33:40,005 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:33:54,010 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Budget 2027 : résiliation des contrats de rachat d'électrici
+2027-01-01 15:33:54,010 [INFO] LLM extracted 1 deals | Budget 2027 : résiliation des contrats de rachat d
+2027-01-01 15:33:54,012 [INFO] Not a signed deal — skipping: Budget 2027 : résiliation des contrats de rachat d'électrici
+2027-01-01 15:33:54,012 [INFO] ------- Processing article n. 0: Photovoltaïque : les anciens contrats d’achat d’électricité résiliés en 2027 - h -------
+2027-01-01 15:33:54,062 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMipAFBVV95cUxPMXNCWmlIaVBSZUg0Mkl1bzZXamFBWTBnTHY1bzlmRXluQ01XdlJ1UWtiV2t6VGxGeUd1WTJXaHlydVU5bE5LdjdYSzZBaUdBYi16VzBJbmI2Uks3WGxxS3dPZHNvTjcxb2hmVG9OOGpYVFNXZWJuV2lSNXBCSEdGejdlclhUN1NDSGtDZ3ZMNk45M3A5QklLcENTU3NnVGJWQVY2Yw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:33:55,155 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:33:55,156 [INFO] Resolved Google News URL: https://infos-media-nantes.fr/loire-atlantique-photovoltaique-anciens-contrats-achat-resiliation-202
+2027-01-01 15:33:55,156 [INFO] URL: https://infos-media-nantes.fr/loire-atlantique-photovoltaique-anciens-contrats-achat-resiliation-2027/
+2027-01-01 15:33:55,906 [INFO] Text length: 3204 chars | source: full
+2027-01-01 15:33:55,906 [INFO] Text preview: Panneaux solaires de la maison du jardinier du château de Bois-Briand à Nantes, janvier 2010 (archive documentaire, sans présumer du régime contractuel). Photo : Eric Delalonde / Wikimedia Commons, CC...
+2027-01-01 15:33:55,906 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:34:08,764 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Photovoltaïque : les anciens contrats d’achat d’électricité 
+2027-01-01 15:34:08,764 [INFO] LLM extracted 1 deals | Photovoltaïque : les anciens contrats d’achat d’él
+2027-01-01 15:34:08,767 [INFO] Not a signed deal — skipping: Photovoltaïque : les anciens contrats d’achat d’électricité 
+2027-01-01 15:34:08,767 [INFO] ------- Processing article n. 0: Environnement, Energie, Urbanisme : notre agenda des dates à retenir pour 2027 - -------
+2027-01-01 15:34:08,814 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkhubjFjcnhlREVRN0R6NU1kN0FCWVhBR1ZveFZaUFE1UHY3SmQ4Y1NaWVRucGNoS0F6NmN1MHJ5QVpyQ3BvMTZUYjlqSWdDdmNVZ3ZGc01iSmxzTVNvSmJKZ3ZlWkJfc05yNE1xOFU4a0t6MzFUUHlyX1ZOSEVJMUFIR1NsY0ZHM2x0R2RzMi1XQnNzcy1LWlM2ajctS2FQRlk1eDNQWEExYU5vM1ZVd2w3WGc?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:34:09,905 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:34:09,905 [INFO] Resolved Google News URL: https://www.gossement-avocats.com/blog/environnement-energie-urbanisme-notre-agenda-des-dates-a-rete
+2027-01-01 15:34:09,905 [INFO] URL: https://www.gossement-avocats.com/blog/environnement-energie-urbanisme-notre-agenda-des-dates-a-retenir-pour-2027/
+2027-01-01 15:34:10,170 [INFO] Text length: 25417 chars | source: full
+2027-01-01 15:34:10,170 [INFO] Text preview: En bref Environnement, Energie, Urbanisme : notre agenda des dates à retenir pour 2027 Le présent article a un double objet : présenter ce qui change le 1er janvier 2027 et ce qui est attendu au cours...
+2027-01-01 15:34:10,171 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:34:23,670 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Environnement, Energie, Urbanisme : notre agenda des dates à
+2027-01-01 15:34:23,671 [INFO] LLM extracted 1 deals | Environnement, Energie, Urbanisme : notre agenda d
+2027-01-01 15:34:23,673 [INFO] Not a signed deal — skipping: Environnement, Energie, Urbanisme : notre agenda des dates à
+2027-01-01 15:34:23,673 [INFO] ------- Processing article n. 0: NBA. « Un accord d’achat définitif » : la vente des Los Angeles Lakers pour 11,8 -------
+2027-01-01 15:34:23,726 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqAJBVV95cUxOOENWYTR4RGh2YjhBTFZZbVZBQ2ZqcEVzYmdsalBNdTBzbm0tLUJVNjV1THhISnk2dl81TURiVjlVc1psZ2dlcjJTcFpmTlprOWhnSzFmbDZXelhldVJIOUNwaExDOXhkMTFvOVpDRXJVTW40UnZMSXlQeDNNWVI0cjI0YWRlWURJQTNHVWQzdS10M3FiYnhDUUJOYUV3dUNDTkxpRmhDYTFxeDQyejdaQWlZZzQwR0pETXFoZjFRTTZxYlJQWXVicEtJeVk5Y2VwSWJqVHNROW9QYXlwU3M1bkRNZTlQTUVYTGxUSlBCa2lDeDdCVng3T0lIbGJCYzRocmFpWTlDUWRyYzY2cUhPVUdSRDZKcDg3YnBiSUtwdEpVZGFSWXVETA?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:34:24,810 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:34:24,811 [INFO] Resolved Google News URL: https://www.ouest-france.fr/sport/basket/nba/los-angeles-lakers/nba-un-accord-dachat-definitif-la-ve
+2027-01-01 15:34:24,811 [INFO] URL: https://www.ouest-france.fr/sport/basket/nba/los-angeles-lakers/nba-un-accord-dachat-definitif-la-vente-des-los-angeles-lakers-pour-11-8-milliards-deuros-se-precise-a7f1648c-05c2-11f2-8d15-f9bf5d599aa3
+2027-01-01 15:34:25,640 [INFO] Full text skipped (status 403): https://www.ouest-france.fr/sport/basket/nba/los-angeles-lakers/nba-un-accord-da
+2027-01-01 15:34:25,641 [INFO] Text length: 261 chars | source: fallback
+2027-01-01 15:34:25,641 [INFO] Text preview: NBA. « Un accord d’achat définitif » : la vente des Los Angeles Lakers pour 11,8 milliards d’euros se précise - Ouest-France
+
+NBA. « Un accord d’achat définitif » : la vente des Los Angeles Lakers pou...
+2027-01-01 15:34:25,641 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:34:38,655 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NBA. « Un accord d’achat définitif » : la vente des Los Ange
+2027-01-01 15:34:38,655 [INFO] LLM extracted 1 deals | NBA. « Un accord d’achat définitif » : la vente de
+2027-01-01 15:34:38,657 [INFO] Not a signed deal — skipping: NBA. « Un accord d’achat définitif » : la vente des Los Ange
+2027-01-01 15:34:38,658 [INFO] ------- Processing article n. 0: Peugeot E-5008 électrique : essai par la police norvégienne - KarloBag.eu -------
+2027-01-01 15:34:38,700 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMivwFBVV95cUxON3FXZ0RuMWtxYUhmTktJWDB5N1hZY2dQQUMyXzJ4SzZ6SGhIZk10ek5Sd1hiSGdTa3V4Nm50RW5lVGNoSWVZVVI5N09OMWUydVVmSlI0V1lhRTNjVVliZlhrTk91b3ByMTFiZWxEbmR6YmtBcHRQd0JwUGJPZGw1cGYwSmFRci1LN3VuSk5lRld0MVhjbm5KNUZwSTVNOWpTMXkySlRjdVZBRi0yOTI2ZWJXanB2dFBMZ29oY3RORQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:34:39,799 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:34:39,800 [INFO] Resolved Google News URL: https://karlobag.eu/fr/technologie/police-norvegienne-le-peugeot-e-5008-electrique-en-patrouille-tan
+2027-01-01 15:34:39,800 [INFO] URL: https://karlobag.eu/fr/technologie/police-norvegienne-le-peugeot-e-5008-electrique-en-patrouille-tandis-que-volvo-e-p16v8/
+2027-01-01 15:34:40,643 [INFO] Text length: 8671 chars | source: full
+2027-01-01 15:34:40,643 [INFO] Text preview: La police norvégienne va tester la Peugeot E-5008, des contrats majeurs attribués à Volvo et Mercedes
+La police norvégienne lance un programme d'essais de véhicules de patrouille électriques auquel pa...
+2027-01-01 15:34:40,643 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:34:53,663 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Peugeot E-5008 électrique : essai par la police norvégienne 
+2027-01-01 15:34:53,663 [INFO] LLM extracted 1 deals | Peugeot E-5008 électrique : essai par la police no
+2027-01-01 15:34:53,665 [INFO] Not a signed deal — skipping: Peugeot E-5008 électrique : essai par la police norvégienne 
+2027-01-01 15:34:53,665 [INFO] ------- Processing article n. 0: Almacenamiento de energía: 291 MW y 1.000 MWh de Axpo y Zelestra - Renovables Ve -------
+2027-01-01 15:34:53,719 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiywFBVV95cUxOc0U2cEh5b1NIQURneDduU2JmMWdjNm5Ia01aMlRyUzBOMEdWdHJ3ZWxxM3NfaGZySXA1U0d1VlA2LXpUMVJsZlFTV0ZpUWZGalVIZUdlY1dPQ2FQSkpUNFVnREhoQ2tybm8wVVllTDRSZnhXb2ZTTGpiY0hQLXpiUVlqdF9aY0Y5blZiM29HMW1leUZQMFB5cXhOVUgxSXNmZHEtNk9oV3hmUXhaRVVrbXZoMU9VM1EyWWlJS1V6a2RDdjkzM2hrMi13WQ?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:34:54,824 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:34:54,824 [INFO] Resolved Google News URL: https://www.renovablesverdes.com/axpo-y-zelestra-firman-tres-acuerdos-de-solar-con-baterias-en-espan
+2027-01-01 15:34:54,824 [INFO] URL: https://www.renovablesverdes.com/axpo-y-zelestra-firman-tres-acuerdos-de-solar-con-baterias-en-espana-291-mw-y-1-000-mwh-para-2029/
+2027-01-01 15:34:55,418 [INFO] Text length: 5021 chars | source: full
+2027-01-01 15:34:55,418 [INFO] Text preview: La comercializadora Axpo y la promotora Zelestra han cerrado tres acuerdos híbridos de energía solar con almacenamiento en España que suman 291 megavatios (MW) fotovoltaicos y cerca de 1.000 megavatio...
+2027-01-01 15:34:55,418 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:35:09,100 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Almacenamiento de energía: 291 MW y 1.000 MWh de Axpo y Zele
+2027-01-01 15:35:09,101 [INFO] LLM extracted 1 deals | Almacenamiento de energía: 291 MW y 1.000 MWh de A
+2027-01-01 15:35:09,117 [INFO] UPDATE: Axpo / Zelestra (Spain, 139 MW) — canonical ID: 2288
+2027-01-01 15:35:14,119 [INFO] ------- Processing article n. 1: NNPC e Indorama miram 1,75 milhão de toneladas de metanol em Eleme - energynews. -------
+2027-01-01 15:35:14,167 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnlsVHlxWDUxTjViTG56RHhnMjY4VGFiSDRWUVF6VHRxQTFMLUtKRVdlekNsaTBkQS1fX09Fd3pRel9LY0J1QWk0YWw1dHJjeFZDMDEtRFF3Yk5BQk1PYmtweklQOE0yNGllUHV1Wkp6Nkc3RUxwQzlkcFFQWU80Z24xS1JERW8zQlZ2Yy1QQ1VWWEhwNEZV?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:35:15,263 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:35:15,264 [INFO] Resolved Google News URL: https://energynews.pro/pt/nnpc-e-indorama-miram-1-75-milhao-de-toneladas-de-metanol-em-eleme
+2027-01-01 15:35:15,264 [INFO] URL: https://energynews.pro/pt/nnpc-e-indorama-miram-1-75-milhao-de-toneladas-de-metanol-em-eleme
+2027-01-01 15:35:15,512 [WARNING] discarding data: https://energynews.pro/pt/nnpc-e-indorama-miram-1-75-milhao-de-toneladas-de-metanol-em-eleme
+2027-01-01 15:35:15,512 [INFO] Full text extraction empty: https://energynews.pro/pt/nnpc-e-indorama-miram-1-75-milhao-de-toneladas-de-meta
+2027-01-01 15:35:15,513 [INFO] Text length: 179 chars | source: fallback
+2027-01-01 15:35:15,513 [INFO] Text preview: NNPC e Indorama miram 1,75 milhão de toneladas de metanol em Eleme - energynews.pro
+
+NNPC e Indorama miram 1,75 milhão de toneladas de metanol em Eleme &nbsp;&nbsp; energynews.pro...
+2027-01-01 15:35:15,513 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:35:23,671 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: NNPC e Indorama miram 1,75 milhão de toneladas de metanol em
+2027-01-01 15:35:23,671 [INFO] LLM extracted 1 deals | NNPC e Indorama miram 1,75 milhão de toneladas de 
+2027-01-01 15:35:23,673 [INFO] Not a signed deal — skipping: NNPC e Indorama miram 1,75 milhão de toneladas de metanol em
+2027-01-01 15:35:23,673 [INFO] ------- Processing article n. 1: Prefeitura assina acordo para regularização do Altos da S... - Prefeitura Munici -------
+2027-01-01 15:35:23,733 [INFO] HTTP Request: GET https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1VBdmdVdWRqeUowZXNSQUNNQWV1MkwyYmE2QkNBaUpJQmxHTFR1bXVPSGJZQy1rWmdZQkNLRGx1a0k5ZHllRFNkZHdqS24tZDNBRXVJRDNBeEFUREN6ajVNdDJXTE45MVZkUWtlRlZqVVFwZzY5NmpYS3labFJrcjM2LTYzSXVjaThISXhVLVo4MHR2S2RnVEloUWprR0RZbFk4SlJtR2d4dw?hl=en-US&gl=US&ceid=US%3Aen "HTTP/2 200 OK"
+2027-01-01 15:35:24,810 [INFO] HTTP Request: POST https://news.google.com/_/DotsSplashUi/data/batchexecute "HTTP/2 200 OK"
+2027-01-01 15:35:24,811 [INFO] Resolved Google News URL: https://www.botucatu.sp.gov.br/noticia/3571/prefeitura-assina-acordo-para-regularizacao-do-altos-da-
+2027-01-01 15:35:24,811 [INFO] URL: https://www.botucatu.sp.gov.br/noticia/3571/prefeitura-assina-acordo-para-regularizacao-do-altos-da-serra/
+2027-01-01 15:35:26,056 [INFO] Text length: 1001 chars | source: full
+2027-01-01 15:35:26,056 [INFO] Text preview: .
+Empreendimento estava embargado há mais de 15 anos e não recebia melhorias e infraestrutura básica.
+O Prefeito Mário Pardini assinou nesta quinta-feira, 05, um acordo judicial para regularização do ...
+2027-01-01 15:35:26,056 [INFO] Trying LLM provider: groq-120b (model=openai/gpt-oss-120b)
+2027-01-01 15:35:38,597 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: Prefeitura assina acordo para regularização do Altos da S...
+2027-01-01 15:35:38,597 [INFO] LLM extracted 1 deals | Prefeitura assina acordo para regularização do Alt
+2027-01-01 15:35:38,599 [INFO] Not a signed deal — skipping: Prefeitura assina acordo para regularização do Altos da S...
+2027-01-01 15:35:38,599 [INFO] Run complete. New deals: 0, Updates: 1
+2027-01-01 15:35:38,616 [INFO] CSV exported: /home/runner/work/ppa-tracker/ppa-tracker/data/ppa_deals.csv (1631 deals)
+2027-01-01 15:35:53,718 [INFO] LLM [groq-120b/openai/gpt-oss-120b] HTTP 200 for: daily email log summary
+2027-01-01 15:35:53,719 [INFO] Email log summary generated by groq-120b
+2027-01-01 15:35:54,487 [INFO] Run summary email sent to andrea.mangipinto@gmail.com
